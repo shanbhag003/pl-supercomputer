@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T11:37:40",
+  "updated": "2026-11-30T17:55:03",
   "gameweek": 12,
   "matches_played": 120,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW12 settled at 2026-11-29 21:30 UTC, 14.1h ago",
+  "gate": "GW12 already published",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
@@ -28,7 +28,7 @@
     "Everton": -0.118,
     "Liverpool": -0.101,
     "Brighton": -0.081,
-    "Sunderland": -0.039,
+    "Sunderland": -0.041,
     "Coventry": 0.0,
     "Hull": 0.0,
     "Ipswich": 0.0,
@@ -65,9 +65,9 @@
     },
     {
       "team": "Manchester United",
-      "d_xPts": -3.48,
+      "d_xPts": -3.47,
       "d_title": -0.01,
-      "d_releg": 10.33,
+      "d_releg": 10.34,
       "reason": "lost 0-4 at home to Brentford"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "team": "Brighton",
-      "d_xPts": -3.04,
+      "d_xPts": -3.03,
       "d_title": -2.66,
       "d_releg": 0.04,
       "reason": "lost 0-1 at home to Newcastle United"
