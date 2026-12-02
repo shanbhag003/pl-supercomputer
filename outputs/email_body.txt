@@ -13,7 +13,7 @@ TOP OF THE TABLE
 2  Manchester City           69    12.9%    71.9%
 3  Liverpool                 68     9.3%    65.0%
 4  Bournemouth               65     4.9%    50.8%
-5  Brighton                  63     2.9%    38.5%
+5  Brighton                  63     2.9%    38.4%
 6  Brentford                 63     4.0%    37.8%
 
 MOST LIKELY TO GO DOWN
