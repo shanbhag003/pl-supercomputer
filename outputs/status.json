@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:55:03",
+  "updated": "2026-12-02T00:47:59",
   "gameweek": 12,
   "matches_played": 120,
   "drift": 0.04,
@@ -20,14 +20,14 @@
     "Manchester United": -0.258,
     "Manchester City": -0.246,
     "Leeds": -0.204,
-    "Brentford": -0.192,
+    "Brentford": -0.196,
     "Arsenal": -0.17,
-    "Crystal Palace": -0.139,
+    "Crystal Palace": -0.138,
     "Bournemouth": -0.136,
+    "Everton": -0.119,
     "Aston Villa": -0.118,
-    "Everton": -0.118,
-    "Liverpool": -0.101,
-    "Brighton": -0.081,
+    "Liverpool": -0.114,
+    "Brighton": -0.083,
     "Sunderland": -0.041,
     "Coventry": 0.0,
     "Hull": 0.0,
@@ -51,23 +51,23 @@
   "biggest_moves": [
     {
       "team": "Brentford",
-      "d_xPts": 4.17,
-      "d_title": 2.83,
+      "d_xPts": 4.14,
+      "d_title": 2.8,
       "d_releg": -0.18,
       "reason": "beat Manchester United 4-0 away"
     },
     {
       "team": "Hull",
-      "d_xPts": 3.51,
+      "d_xPts": 3.52,
       "d_title": 0.04,
-      "d_releg": -14.4,
+      "d_releg": -14.38,
       "reason": "beat Crystal Palace 3-2 away"
     },
     {
       "team": "Manchester United",
       "d_xPts": -3.47,
       "d_title": -0.01,
-      "d_releg": 10.34,
+      "d_releg": 10.42,
       "reason": "lost 0-4 at home to Brentford"
     },
     {
@@ -78,11 +78,11 @@
       "reason": "beat Brighton 1-0 away"
     },
     {
-      "team": "Brighton",
-      "d_xPts": -3.03,
-      "d_title": -2.66,
-      "d_releg": 0.04,
-      "reason": "lost 0-1 at home to Newcastle United"
+      "team": "Tottenham",
+      "d_xPts": 3.05,
+      "d_title": 0.08,
+      "d_releg": -2.92,
+      "reason": "beat Sunderland 2-0 away"
     }
   ],
   "model_note": null
