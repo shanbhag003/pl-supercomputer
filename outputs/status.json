@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:47:59",
+  "updated": "2026-12-02T06:40:02",
   "gameweek": 12,
   "matches_played": 120,
   "drift": 0.04,
@@ -52,7 +52,7 @@
     {
       "team": "Brentford",
       "d_xPts": 4.14,
-      "d_title": 2.8,
+      "d_title": 2.79,
       "d_releg": -0.18,
       "reason": "beat Manchester United 4-0 away"
     },
@@ -67,7 +67,7 @@
       "team": "Manchester United",
       "d_xPts": -3.47,
       "d_title": -0.01,
-      "d_releg": 10.42,
+      "d_releg": 10.41,
       "reason": "lost 0-4 at home to Brentford"
     },
     {
