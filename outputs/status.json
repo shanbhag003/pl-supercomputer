@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:22:54",
+  "updated": "2026-12-03T05:58:15",
   "gameweek": 12,
   "matches_played": 120,
   "drift": 0.04,
@@ -17,22 +17,22 @@
   "squad_delta": {
     "Newcastle United": -0.354,
     "Chelsea": -0.282,
-    "Manchester United": -0.258,
-    "Manchester City": -0.246,
-    "Leeds": -0.204,
-    "Brentford": -0.196,
+    "Manchester United": -0.255,
+    "Manchester City": -0.23,
+    "Leeds": -0.198,
+    "Brentford": -0.194,
     "Arsenal": -0.17,
     "Crystal Palace": -0.138,
-    "Bournemouth": -0.136,
-    "Everton": -0.119,
-    "Aston Villa": -0.118,
+    "Bournemouth": -0.135,
+    "Everton": -0.12,
+    "Aston Villa": -0.119,
     "Liverpool": -0.114,
+    "Sunderland": -0.099,
     "Brighton": -0.083,
-    "Sunderland": -0.041,
     "Coventry": 0.0,
     "Hull": 0.0,
     "Ipswich": 0.0,
-    "Nottingham Forest": 0.01,
+    "Nottingham Forest": 0.011,
     "Fulham": 0.025,
     "Tottenham": 0.13
   },
@@ -51,8 +51,8 @@
   "biggest_moves": [
     {
       "team": "Brentford",
-      "d_xPts": 4.14,
-      "d_title": 2.8,
+      "d_xPts": 4.16,
+      "d_title": 2.83,
       "d_releg": -0.18,
       "reason": "beat Manchester United 4-0 away"
     },
@@ -60,29 +60,29 @@
       "team": "Hull",
       "d_xPts": 3.52,
       "d_title": 0.04,
-      "d_releg": -14.38,
+      "d_releg": -14.62,
       "reason": "beat Crystal Palace 3-2 away"
     },
     {
       "team": "Manchester United",
-      "d_xPts": -3.47,
+      "d_xPts": -3.42,
       "d_title": -0.01,
-      "d_releg": 10.42,
+      "d_releg": 10.15,
       "reason": "lost 0-4 at home to Brentford"
     },
     {
       "team": "Newcastle United",
-      "d_xPts": 3.23,
+      "d_xPts": 3.25,
       "d_title": 0.02,
-      "d_releg": -6.42,
+      "d_releg": -6.49,
       "reason": "beat Brighton 1-0 away"
     },
     {
-      "team": "Tottenham",
-      "d_xPts": 3.05,
-      "d_title": 0.08,
-      "d_releg": -2.92,
-      "reason": "beat Sunderland 2-0 away"
+      "team": "Sunderland",
+      "d_xPts": -3.09,
+      "d_title": 0.0,
+      "d_releg": 11.15,
+      "reason": "lost 0-2 at home to Tottenham"
     }
   ],
   "model_note": null

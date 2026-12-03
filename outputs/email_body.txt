@@ -1,7 +1,7 @@
 PREMIER LEAGUE PREDICTIONS — AFTER GAMEWEEK 12  ·  TEAM NEWS UPDATE
 ==========================================================
 
-Arsenal are favourites for the title, with a 64.5% chance.
+Arsenal are favourites for the title, with a 64.4% chance.
 
 We simulated the rest of the season 20,000 times. These are the
 percentages of those runs in which each thing happened.
@@ -9,31 +9,31 @@ percentages of those runs in which each thing happened.
 TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
-1  Arsenal                   79    64.5%    96.3%
-2  Manchester City           69    12.9%    71.9%
-3  Liverpool                 68     9.3%    65.0%
-4  Bournemouth               65     4.9%    50.8%
-5  Brighton                  63     2.9%    38.4%
-6  Brentford                 63     4.0%    37.8%
+1  Arsenal                   79    64.4%    96.3%
+2  Manchester City           70    13.0%    72.6%
+3  Liverpool                 68     9.2%    64.9%
+4  Bournemouth               65     4.9%    50.6%
+5  Brighton                  63     2.9%    38.3%
+6  Brentford                 63     4.1%    37.7%
 
 MOST LIKELY TO GO DOWN
 ----------------------------------------------------------
-   Crystal Palace          71.2%
-   Ipswich                 65.2%
-   Coventry                53.6%
+   Crystal Palace          71.0%
+   Ipswich                 65.0%
+   Coventry                53.4%
 
 WHAT CHANGED SINCE LAST GAMEWEEK
 ----------------------------------------------------------
-  Brentford: 4.1 expected points up, title chance +2.8 points, relegation risk -0.2 points
+  Brentford: 4.2 expected points up, title chance +2.8 points, relegation risk -0.2 points
       beat Manchester United 4-0 away
-  Hull: 3.5 expected points up, relegation risk -14.4 points
+  Hull: 3.5 expected points up, relegation risk -14.6 points
       beat Crystal Palace 3-2 away
-  Manchester United: 3.5 expected points down, relegation risk +10.4 points
+  Manchester United: 3.4 expected points down, relegation risk +10.2 points
       lost 0-4 at home to Brentford
-  Newcastle United: 3.2 expected points up, relegation risk -6.4 points
+  Newcastle United: 3.2 expected points up, relegation risk -6.5 points
       beat Brighton 1-0 away
-  Tottenham: 3.0 expected points up, relegation risk -2.9 points
-      beat Sunderland 2-0 away
+  Sunderland: 3.1 expected points down, relegation risk +11.2 points
+      lost 0-2 at home to Tottenham
 
   Numbers move for three reasons: results, how well teams
   actually played underneath those results, and any change
