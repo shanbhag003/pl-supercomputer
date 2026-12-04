@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T05:58:15",
+  "updated": "2026-12-04T06:38:27",
   "gameweek": 12,
-  "matches_played": 120,
+  "matches_played": 129,
   "drift": 0.04,
   "n_sims": 20000,
   "gate": "GW12 already published",
@@ -19,7 +19,7 @@
     "Chelsea": -0.282,
     "Manchester United": -0.255,
     "Manchester City": -0.23,
-    "Leeds": -0.198,
+    "Leeds": -0.199,
     "Brentford": -0.194,
     "Arsenal": -0.17,
     "Crystal Palace": -0.138,
@@ -27,7 +27,7 @@
     "Everton": -0.12,
     "Aston Villa": -0.119,
     "Liverpool": -0.114,
-    "Sunderland": -0.099,
+    "Sunderland": -0.098,
     "Brighton": -0.083,
     "Coventry": 0.0,
     "Hull": 0.0,
@@ -37,52 +37,52 @@
     "Tottenham": 0.13
   },
   "validation": {
-    "n": 120,
-    "rps": 0.20887628977207384,
-    "logloss": 1.0277881160047597,
-    "hit": 0.4583333333333333,
-    "n_close": 16,
-    "drawn": 33,
+    "n": 129,
+    "rps": 0.2044104502355744,
+    "logloss": 1.0176899762580918,
+    "hit": 0.4728682170542636,
+    "n_close": 17,
+    "drawn": 36,
     "picked_draw": 0,
-    "bookie_rps": 0.2121118012837981,
-    "bookie_n": 120,
-    "model_rps_same": 0.20887628977207384
+    "bookie_rps": 0.2073322066266108,
+    "bookie_n": 128,
+    "model_rps_same": 0.2045580585099004
   },
   "biggest_moves": [
     {
-      "team": "Brentford",
-      "d_xPts": 4.16,
-      "d_title": 2.83,
-      "d_releg": -0.18,
-      "reason": "beat Manchester United 4-0 away"
-    },
-    {
-      "team": "Hull",
-      "d_xPts": 3.52,
-      "d_title": 0.04,
-      "d_releg": -14.62,
-      "reason": "beat Crystal Palace 3-2 away"
-    },
-    {
       "team": "Manchester United",
-      "d_xPts": -3.42,
+      "d_xPts": -5.21,
       "d_title": -0.01,
-      "d_releg": 10.15,
-      "reason": "lost 0-4 at home to Brentford"
+      "d_releg": 16.52,
+      "reason": "lost 1-2 away at Newcastle United"
     },
     {
       "team": "Newcastle United",
-      "d_xPts": 3.25,
-      "d_title": 0.02,
-      "d_releg": -6.49,
-      "reason": "beat Brighton 1-0 away"
+      "d_xPts": 4.79,
+      "d_title": 0.03,
+      "d_releg": -7.79,
+      "reason": "beat Manchester United 2-1 at home"
+    },
+    {
+      "team": "Brentford",
+      "d_xPts": 3.71,
+      "d_title": 1.91,
+      "d_releg": -0.19,
+      "reason": "drew 1-1 at home to Arsenal"
     },
     {
       "team": "Sunderland",
-      "d_xPts": -3.09,
+      "d_xPts": -3.71,
       "d_title": 0.0,
-      "d_releg": 11.15,
-      "reason": "lost 0-2 at home to Tottenham"
+      "d_releg": 13.12,
+      "reason": "lost 1-2 away at Liverpool"
+    },
+    {
+      "team": "Hull",
+      "d_xPts": 3.26,
+      "d_title": 0.02,
+      "d_releg": -15.7,
+      "reason": "drew 1-1 at home to Nottingham Forest"
     }
   ],
   "model_note": null
