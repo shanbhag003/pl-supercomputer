@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T17:31:04",
-  "gameweek": 12,
+  "updated": "2026-12-04T19:04:55",
+  "gameweek": 13,
   "matches_played": 130,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW13 settled at 2026-12-04 01:00 UTC, 16.5h ago",
+  "gate": "GW13 settled at 2026-12-04 01:00 UTC, 18.1h ago",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
@@ -15,7 +15,7 @@
     "Nottingham Forest: V\u00edtor Pereira -> Oliver Glasner (+0.05)"
   ],
   "squad_delta": {
-    "Newcastle United": -0.353,
+    "Newcastle United": -0.36,
     "Chelsea": -0.283,
     "Manchester United": -0.255,
     "Manchester City": -0.229,
@@ -50,39 +50,39 @@
   },
   "biggest_moves": [
     {
-      "team": "Manchester United",
-      "d_xPts": -5.09,
-      "d_title": -0.01,
-      "d_releg": 16.07,
-      "reason": "lost 1-2 away at Newcastle United"
-    },
-    {
-      "team": "Newcastle United",
-      "d_xPts": 4.77,
-      "d_title": 0.02,
-      "d_releg": -7.98,
-      "reason": "beat Manchester United 2-1 at home"
-    },
-    {
-      "team": "Sunderland",
-      "d_xPts": -3.77,
+      "team": "Coventry",
+      "d_xPts": 2.8,
       "d_title": 0.0,
-      "d_releg": 13.65,
-      "reason": "lost 1-2 away at Liverpool"
+      "d_releg": -17.67,
+      "reason": "beat Ipswich 2-0 at home"
     },
     {
-      "team": "Brentford",
-      "d_xPts": 3.74,
-      "d_title": 2.11,
-      "d_releg": -0.19,
-      "reason": "drew 1-1 at home to Arsenal"
+      "team": "Ipswich",
+      "d_xPts": -2.31,
+      "d_title": 0.0,
+      "d_releg": 11.22,
+      "reason": "lost 0-2 away at Coventry"
     },
     {
-      "team": "Hull",
-      "d_xPts": 3.18,
-      "d_title": 0.01,
-      "d_releg": -15.8,
-      "reason": "drew 1-1 at home to Nottingham Forest"
+      "team": "Manchester City",
+      "d_xPts": 2.01,
+      "d_title": 6.53,
+      "d_releg": 0.0,
+      "reason": "beat Leeds 2-0 at home"
+    },
+    {
+      "team": "Leeds",
+      "d_xPts": -1.82,
+      "d_title": -0.71,
+      "d_releg": 0.0,
+      "reason": "lost 0-2 away at Manchester City"
+    },
+    {
+      "team": "Aston Villa",
+      "d_xPts": 1.61,
+      "d_title": -0.04,
+      "d_releg": -1.74,
+      "reason": "beat Everton 2-1 at home"
     }
   ],
   "model_note": null
