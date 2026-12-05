@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:53:29",
+  "updated": "2026-12-05T14:57:53",
   "gameweek": 13,
   "matches_played": 130,
   "drift": 0.04,
@@ -19,14 +19,14 @@
     "Chelsea": -0.283,
     "Manchester United": -0.255,
     "Manchester City": -0.229,
-    "Leeds": -0.199,
+    "Leeds": -0.198,
     "Brentford": -0.195,
     "Arsenal": -0.171,
     "Crystal Palace": -0.139,
     "Bournemouth": -0.135,
+    "Liverpool": -0.122,
     "Aston Villa": -0.12,
     "Everton": -0.119,
-    "Liverpool": -0.116,
     "Sunderland": -0.099,
     "Brighton": -0.083,
     "Coventry": 0.0,
@@ -53,35 +53,35 @@
       "team": "Coventry",
       "d_xPts": 2.8,
       "d_title": 0.0,
-      "d_releg": -17.67,
+      "d_releg": -17.69,
       "reason": "beat Ipswich 2-0 at home"
     },
     {
       "team": "Ipswich",
-      "d_xPts": -2.31,
+      "d_xPts": -2.3,
       "d_title": 0.0,
-      "d_releg": 11.22,
+      "d_releg": 11.12,
       "reason": "lost 0-2 away at Coventry"
     },
     {
       "team": "Manchester City",
       "d_xPts": 2.01,
-      "d_title": 6.53,
+      "d_title": 6.48,
       "d_releg": 0.0,
       "reason": "beat Leeds 2-0 at home"
     },
     {
       "team": "Leeds",
-      "d_xPts": -1.82,
-      "d_title": -0.71,
+      "d_xPts": -1.81,
+      "d_title": -0.7,
       "d_releg": 0.0,
       "reason": "lost 0-2 away at Manchester City"
     },
     {
       "team": "Aston Villa",
-      "d_xPts": 1.61,
-      "d_title": -0.04,
-      "d_releg": -1.74,
+      "d_xPts": 1.62,
+      "d_title": -0.03,
+      "d_releg": -1.75,
       "reason": "beat Everton 2-1 at home"
     }
   ],
