@@ -1,7 +1,7 @@
 PREMIER LEAGUE PREDICTIONS — AFTER GAMEWEEK 13  ·  TEAM NEWS UPDATE
 ==========================================================
 
-Arsenal are favourites for the title, with a 60.8% chance.
+Arsenal are favourites for the title, with a 60.7% chance.
 
 We simulated the rest of the season 20,000 times. These are the
 percentages of those runs in which each thing happened.
@@ -9,26 +9,26 @@ percentages of those runs in which each thing happened.
 TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
-1  Arsenal                   78    60.8%    96.6%
-2  Manchester City           71    19.4%    82.0%
+1  Arsenal                   78    60.7%    96.6%
+2  Manchester City           71    19.5%    82.0%
 3  Liverpool                 69     9.8%    69.2%
-4  Bournemouth               64     3.0%    43.8%
+4  Bournemouth               64     2.9%    43.8%
 5  Brighton                  63     2.9%    39.6%
 6  Brentford                 62     3.4%    36.3%
 
 MOST LIKELY TO GO DOWN
 ----------------------------------------------------------
-   Ipswich                 76.3%
+   Ipswich                 76.2%
    Crystal Palace          74.5%
-   Sunderland              46.9%
+   Sunderland              46.8%
 
 WHAT CHANGED SINCE LAST GAMEWEEK
 ----------------------------------------------------------
-  Coventry: 2.8 expected points up, relegation risk -17.6 points
+  Coventry: 2.8 expected points up, relegation risk -17.5 points
       beat Ipswich 2-0 at home
-  Ipswich: 2.3 expected points down, relegation risk +11.1 points
+  Ipswich: 2.3 expected points down, relegation risk +11.0 points
       lost 0-2 away at Coventry
-  Manchester City: 2.0 expected points up, title chance +6.5 points
+  Manchester City: 2.0 expected points up, title chance +6.6 points
       beat Leeds 2-0 at home
   Leeds: 1.8 expected points down, title chance -0.7 points
       lost 0-2 away at Manchester City

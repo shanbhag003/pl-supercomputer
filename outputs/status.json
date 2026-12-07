@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:56:53",
+  "updated": "2026-12-07T17:59:18",
   "gameweek": 13,
   "matches_played": 130,
   "drift": 0.04,
@@ -17,7 +17,7 @@
   "squad_delta": {
     "Newcastle United": -0.36,
     "Chelsea": -0.283,
-    "Manchester United": -0.256,
+    "Manchester United": -0.253,
     "Manchester City": -0.229,
     "Leeds": -0.199,
     "Brentford": -0.195,
@@ -25,8 +25,8 @@
     "Crystal Palace": -0.139,
     "Bournemouth": -0.135,
     "Liverpool": -0.124,
-    "Aston Villa": -0.12,
-    "Everton": -0.119,
+    "Everton": -0.122,
+    "Aston Villa": -0.121,
     "Sunderland": -0.099,
     "Brighton": -0.083,
     "Coventry": 0.0,
@@ -53,20 +53,20 @@
       "team": "Coventry",
       "d_xPts": 2.81,
       "d_title": 0.0,
-      "d_releg": -17.64,
+      "d_releg": -17.52,
       "reason": "beat Ipswich 2-0 at home"
     },
     {
       "team": "Ipswich",
       "d_xPts": -2.29,
       "d_title": 0.0,
-      "d_releg": 11.12,
+      "d_releg": 11.0,
       "reason": "lost 0-2 away at Coventry"
     },
     {
       "team": "Manchester City",
       "d_xPts": 2.01,
-      "d_title": 6.52,
+      "d_title": 6.57,
       "d_releg": 0.0,
       "reason": "beat Leeds 2-0 at home"
     },
