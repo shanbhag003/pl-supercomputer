@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T05:02:36",
+  "updated": "2026-12-08T17:29:41",
   "gameweek": 14,
   "matches_played": 140,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW14 settled at 2026-12-06 21:30 UTC, 31.5h ago",
+  "gate": "GW14 already published",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
@@ -24,7 +24,7 @@
     "Arsenal": -0.171,
     "Crystal Palace": -0.14,
     "Bournemouth": -0.136,
-    "Liverpool": -0.126,
+    "Liverpool": -0.128,
     "Everton": -0.122,
     "Aston Villa": -0.121,
     "Sunderland": -0.1,
@@ -65,8 +65,8 @@
     },
     {
       "team": "Liverpool",
-      "d_xPts": -3.32,
-      "d_title": -4.14,
+      "d_xPts": -3.33,
+      "d_title": -4.15,
       "d_releg": 0.01,
       "reason": "lost 0-3 away at Chelsea"
     },
@@ -81,7 +81,7 @@
       "team": "Newcastle United",
       "d_xPts": -3.08,
       "d_title": -0.01,
-      "d_releg": 2.34,
+      "d_releg": 2.35,
       "reason": "lost 0-1 at home to Sunderland"
     }
   ],
