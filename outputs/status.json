@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:29:41",
+  "updated": "2026-12-08T21:13:23",
   "gameweek": 14,
   "matches_played": 140,
   "drift": 0.04,
@@ -81,7 +81,7 @@
       "team": "Newcastle United",
       "d_xPts": -3.08,
       "d_title": -0.01,
-      "d_releg": 2.35,
+      "d_releg": 2.34,
       "reason": "lost 0-1 at home to Sunderland"
     }
   ],
