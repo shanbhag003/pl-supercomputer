@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T17:59:18",
-  "gameweek": 13,
-  "matches_played": 130,
+  "updated": "2026-12-08T05:02:36",
+  "gameweek": 14,
+  "matches_played": 140,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW13 already published",
+  "gate": "GW14 settled at 2026-12-06 21:30 UTC, 31.5h ago",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
@@ -15,74 +15,74 @@
     "Nottingham Forest: V\u00edtor Pereira -> Oliver Glasner (+0.05)"
   ],
   "squad_delta": {
-    "Newcastle United": -0.36,
+    "Newcastle United": -0.359,
     "Chelsea": -0.283,
     "Manchester United": -0.253,
     "Manchester City": -0.229,
     "Leeds": -0.199,
-    "Brentford": -0.195,
+    "Brentford": -0.196,
     "Arsenal": -0.171,
-    "Crystal Palace": -0.139,
-    "Bournemouth": -0.135,
-    "Liverpool": -0.124,
+    "Crystal Palace": -0.14,
+    "Bournemouth": -0.136,
+    "Liverpool": -0.126,
     "Everton": -0.122,
     "Aston Villa": -0.121,
-    "Sunderland": -0.099,
+    "Sunderland": -0.1,
     "Brighton": -0.083,
     "Coventry": 0.0,
     "Hull": 0.0,
     "Ipswich": 0.0,
     "Nottingham Forest": 0.005,
-    "Fulham": 0.022,
-    "Tottenham": 0.13
+    "Fulham": 0.021,
+    "Tottenham": 0.131
   },
   "validation": {
-    "n": 130,
-    "rps": 0.2039249211953189,
-    "logloss": 1.0198089948204663,
-    "hit": 0.46923076923076923,
+    "n": 140,
+    "rps": 0.20503263290347473,
+    "logloss": 1.0339101710602896,
+    "hit": 0.45,
     "n_close": 17,
-    "drawn": 37,
+    "drawn": 42,
     "picked_draw": 0,
-    "bookie_rps": 0.20704777536031202,
-    "bookie_n": 129,
-    "model_rps_same": 0.20406762142844662
+    "bookie_rps": 0.20883687431658643,
+    "bookie_n": 139,
+    "model_rps_same": 0.20517303608175982
   },
   "biggest_moves": [
     {
-      "team": "Coventry",
-      "d_xPts": 2.81,
-      "d_title": 0.0,
-      "d_releg": -17.52,
-      "reason": "beat Ipswich 2-0 at home"
+      "team": "Hull",
+      "d_xPts": 5.57,
+      "d_title": 0.21,
+      "d_releg": -4.91,
+      "reason": "beat Bournemouth 2-0 away"
     },
     {
-      "team": "Ipswich",
-      "d_xPts": -2.29,
-      "d_title": 0.0,
-      "d_releg": 11.0,
-      "reason": "lost 0-2 away at Coventry"
+      "team": "Bournemouth",
+      "d_xPts": -3.67,
+      "d_title": -1.56,
+      "d_releg": 0.01,
+      "reason": "lost 0-2 at home to Hull"
     },
     {
-      "team": "Manchester City",
-      "d_xPts": 2.01,
-      "d_title": 6.57,
-      "d_releg": 0.0,
-      "reason": "beat Leeds 2-0 at home"
+      "team": "Liverpool",
+      "d_xPts": -3.32,
+      "d_title": -4.14,
+      "d_releg": 0.01,
+      "reason": "lost 0-3 away at Chelsea"
     },
     {
-      "team": "Leeds",
-      "d_xPts": -1.81,
-      "d_title": -0.7,
-      "d_releg": -0.01,
-      "reason": "lost 0-2 away at Manchester City"
+      "team": "Chelsea",
+      "d_xPts": 3.32,
+      "d_title": 0.36,
+      "d_releg": -0.78,
+      "reason": "beat Liverpool 3-0 at home"
     },
     {
-      "team": "Aston Villa",
-      "d_xPts": 1.62,
-      "d_title": -0.03,
-      "d_releg": -1.7,
-      "reason": "beat Everton 2-1 at home"
+      "team": "Newcastle United",
+      "d_xPts": -3.08,
+      "d_title": -0.01,
+      "d_releg": 2.34,
+      "reason": "lost 0-1 at home to Sunderland"
     }
   ],
   "model_note": null
