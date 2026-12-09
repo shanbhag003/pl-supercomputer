@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:31:22",
+  "updated": "2026-12-09T19:45:55",
   "gameweek": 14,
   "matches_played": 140,
   "drift": 0.04,
@@ -66,7 +66,7 @@
     {
       "team": "Liverpool",
       "d_xPts": -3.33,
-      "d_title": -4.13,
+      "d_title": -4.12,
       "d_releg": 0.01,
       "reason": "lost 0-3 away at Chelsea"
     },
