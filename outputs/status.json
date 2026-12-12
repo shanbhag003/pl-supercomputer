@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:42:31",
+  "updated": "2026-12-12T01:58:45",
   "gameweek": 14,
   "matches_played": 140,
   "drift": 0.04,
@@ -51,9 +51,9 @@
   "biggest_moves": [
     {
       "team": "Hull",
-      "d_xPts": 5.55,
-      "d_title": 0.2,
-      "d_releg": -4.9,
+      "d_xPts": 5.54,
+      "d_title": 0.19,
+      "d_releg": -4.91,
       "reason": "beat Bournemouth 2-0 away"
     },
     {
@@ -66,22 +66,22 @@
     {
       "team": "Liverpool",
       "d_xPts": -3.36,
-      "d_title": -4.16,
+      "d_title": -4.14,
       "d_releg": 0.01,
       "reason": "lost 0-3 away at Chelsea"
     },
     {
       "team": "Chelsea",
-      "d_xPts": 3.36,
-      "d_title": 0.36,
-      "d_releg": -0.81,
+      "d_xPts": 3.35,
+      "d_title": 0.35,
+      "d_releg": -0.8,
       "reason": "beat Liverpool 3-0 at home"
     },
     {
       "team": "Newcastle United",
       "d_xPts": -3.06,
       "d_title": -0.01,
-      "d_releg": 2.4,
+      "d_releg": 2.41,
       "reason": "lost 0-1 at home to Sunderland"
     }
   ],

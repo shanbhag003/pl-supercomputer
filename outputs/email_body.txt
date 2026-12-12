@@ -1,7 +1,7 @@
 PREMIER LEAGUE PREDICTIONS — AFTER GAMEWEEK 14  ·  TEAM NEWS UPDATE
 ==========================================================
 
-Arsenal are favourites for the title, with a 63.5% chance.
+Arsenal are favourites for the title, with a 63.4% chance.
 
 We simulated the rest of the season 20,000 times. These are the
 percentages of those runs in which each thing happened.
@@ -9,16 +9,16 @@ percentages of those runs in which each thing happened.
 TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
-1  Arsenal                   77    63.5%    97.0%
+1  Arsenal                   77    63.4%    97.0%
 2  Manchester City           71    21.3%    84.5%
-3  Liverpool                 65     5.7%    56.8%
+3  Liverpool                 65     5.7%    56.7%
 4  Brighton                  63     3.2%    43.9%
-5  Brentford                 62     3.3%    40.2%
-6  Bournemouth               61     1.3%    28.7%
+5  Brentford                 62     3.3%    40.1%
+6  Bournemouth               61     1.4%    28.6%
 
 MOST LIKELY TO GO DOWN
 ----------------------------------------------------------
-   Ipswich                 80.1%
+   Ipswich                 80.2%
    Crystal Palace          74.9%
    Coventry                49.5%
 
@@ -28,9 +28,9 @@ WHAT CHANGED SINCE LAST GAMEWEEK
       beat Bournemouth 2-0 away
   Bournemouth: 3.7 expected points down, title chance -1.6 points
       lost 0-2 at home to Hull
-  Liverpool: 3.4 expected points down, title chance -4.2 points
+  Liverpool: 3.4 expected points down, title chance -4.1 points
       lost 0-3 away at Chelsea
-  Chelsea: 3.4 expected points up, title chance +0.4 points, relegation risk -0.8 points
+  Chelsea: 3.4 expected points up, title chance +0.3 points, relegation risk -0.8 points
       beat Liverpool 3-0 at home
   Newcastle United: 3.1 expected points down, relegation risk +2.4 points
       lost 0-1 at home to Sunderland
