@@ -3,14 +3,14 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,83,Valdimarsson,Brentford,GKP,Newcastle United,True,2026-12-19 12:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
 16,84,Collins,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,5.4,0.7,i,1,0,0.005362,0.004973,0,0.006262,0,0.1432,0
 16,85,Van den Berg,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.9,0.3,a,1,1,0.09542,0.09958,0.3498,0.3613,0.6007,4.939,5
-16,86,Lewis-Potter,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.6,3.1,a,1,0.8939,0.1452,0.1427,0.3127,0.2664,0.03769,3.665,6.4
+16,86,Lewis-Potter,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.6,3.2,a,1,0.8939,0.1452,0.1427,0.3127,0.2664,0.03769,3.665,6.4
 16,87,Ajer,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.7,6.1,d,0.75,0.75,0.0469,0.04109,0.2623,0.2226,0.6401,3.508,3.6
 16,88,Kayode,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.5,6.7,a,1,1,0.06332,0.1066,0.3498,0.3344,0.1976,4.238,5
 16,89,Henry,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.3,0.1,i,0,0,0,0,0,0,0,0,0
 16,90,Hickey,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.4,0,i,1,0.075,0.008795,0.009464,0.02623,0.02381,0.0231,0.522,0
 16,92,Ji-soo,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 16,93,Schuster,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-16,94,Schade,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.8,7.5,a,1,0.4487,0.1972,0.08439,0.1569,0.267,0.01786,2.96,2
+16,94,Schade,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.8,7.4,a,1,0.4487,0.1972,0.08439,0.1569,0.267,0.01786,2.96,2
 16,95,O.Dango,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,6.3,2.3,a,1,0.8309,0.2602,0.2305,0.2906,0.4445,0.1161,4.675,7
 16,96,Damsgaard,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.2,0.3,a,1,0.6667,0.08302,0.2178,0.2332,0.2126,0.2246,3.299,2.6
 16,97,Jensen,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.4,0.1,a,1,0.1642,0.02354,0.08224,0.05743,0.02935,0.04386,1.659,1.6
@@ -32,7 +32,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,442,Pope,Newcastle United,GKP,Brentford,False,2026-12-19 12:30:00+00:00,4.8,0.8,a,1,0,0,0,0,0,0,0,0
 16,443,Gillespie,Newcastle United,GKP,Brentford,False,2026-12-19 12:30:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
 16,444,Jaouen,Newcastle United,GKP,Brentford,False,2026-12-19 12:30:00+00:00,4.4,0,i,0,0,0,0,0,0,0,0,0
-16,445,Thiaw,Newcastle United,DEF,Brentford,False,2026-12-19 12:30:00+00:00,4.9,2.1,a,1,0.8358,0.06592,0.02018,0.131,0.1458,0.5829,2.826,6
+16,445,Thiaw,Newcastle United,DEF,Brentford,False,2026-12-19 12:30:00+00:00,4.9,2.2,a,1,0.8358,0.06592,0.02018,0.131,0.1458,0.5829,2.826,6
 16,446,Schär,Newcastle United,DEF,Brentford,False,2026-12-19 12:30:00+00:00,4.8,0.2,a,1,0.1642,0.007063,0.005888,0.02573,0.02192,0.1817,0.4146,0
 16,447,Botman,Newcastle United,DEF,Brentford,False,2026-12-19 12:30:00+00:00,5,0.6,a,1,0.06307,0.002663,0.002818,0.009884,0.006673,0.07132,0.2872,0.4
 16,448,Burn,Newcastle United,DEF,Brentford,False,2026-12-19 12:30:00+00:00,4.8,0.9,a,1,0.9369,0.03659,0.02517,0.1468,0.1287,0.7503,2.631,4
@@ -49,7 +49,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,461,Touré,Newcastle United,MID,Brentford,False,2026-12-19 12:30:00+00:00,5.6,0.1,a,1,0,0.002628,0.002623,0,0,0,0.1733,0.2
 16,462,Steur,Newcastle United,MID,Brentford,False,2026-12-19 12:30:00+00:00,4.6,0,a,1,0.1061,0.02525,0.01444,0.01662,0.02656,0.019,0.7342,0.2
 16,463,Woltemade,Newcastle United,FWD,Brentford,False,2026-12-19 12:30:00+00:00,5.9,0.4,u,0,0,0,0,0,0,0,0,0
-16,464,Wissa,Newcastle United,FWD,Brentford,False,2026-12-19 12:30:00+00:00,5.8,6.1,a,1,0.1691,0.07729,0.02089,0.02651,0.09997,0.000916,1.217,0.6
+16,464,Wissa,Newcastle United,FWD,Brentford,False,2026-12-19 12:30:00+00:00,5.7,6.1,a,1,0.1691,0.07729,0.02089,0.02651,0.09997,0.000916,1.217,0.6
 16,465,Osula,Newcastle United,FWD,Brentford,False,2026-12-19 12:30:00+00:00,5.8,0.5,a,1,0.9369,0.2703,0.06152,0.1468,0.4107,0.004712,3.377,2.2
 16,466,Neave,Newcastle United,FWD,Brentford,False,2026-12-19 12:30:00+00:00,4.5,0.3,u,0,0,0,0,0,0,,,0
 16,559,Bamba,Newcastle United,MID,Brentford,False,2026-12-19 12:30:00+00:00,4.7,0.1,a,1,0,0.001154,0.001175,0,0,0,0.3377,0.6
@@ -66,7 +66,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,57,Petrović,Bournemouth,GKP,Coventry,True,2026-12-19 15:00:00+00:00,4.5,3.7,a,1,1,0,0.002898,0.4225,0.1557,0,3.722,3.4
 16,58,Forster,Bournemouth,GKP,Coventry,True,2026-12-19 15:00:00+00:00,3.9,2.9,a,1,0,0,0,0,0,0,0,0
 16,59,Dennis,Bournemouth,GKP,Coventry,True,2026-12-19 15:00:00+00:00,4,0.1,u,0,0,0,0,0,0,0,0,0
-16,60,Hill,Bournemouth,DEF,Coventry,True,2026-12-19 15:00:00+00:00,5.9,10.5,a,1,1,0.0457,0.1306,0.4225,0.3771,1.18,5.687,7
+16,60,Hill,Bournemouth,DEF,Coventry,True,2026-12-19 15:00:00+00:00,5.9,10.7,a,1,1,0.0457,0.1306,0.4225,0.3771,1.18,5.687,7
 16,61,Truffert,Bournemouth,DEF,Coventry,True,2026-12-19 15:00:00+00:00,5.4,3.4,a,1,1,0.07129,0.243,0.4225,0.4825,0.4338,5.209,2.6
 16,62,Diakité,Bournemouth,DEF,Coventry,True,2026-12-19 15:00:00+00:00,4.9,0.1,a,1,0,0.001954,0.003099,0,0,0,0.6206,0.4
 16,63,Milosavljević,Bournemouth,DEF,Coventry,True,2026-12-19 15:00:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
@@ -85,7 +85,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,76,Tóth.A,Bournemouth,MID,Coventry,True,2026-12-19 15:00:00+00:00,4.8,0,i,0,0,0,0,0,0,,,0
 16,77,Adli,Bournemouth,MID,Coventry,True,2026-12-19 15:00:00+00:00,4.8,0,a,1,0.1784,0.08864,0.04324,0.07537,0.1061,0.04627,1.703,1
 16,78,Kroupi.Jr,Bournemouth,MID,Coventry,True,2026-12-19 15:00:00+00:00,7.3,0.8,a,1,0.1784,0.1996,0.09735,0.07537,0.2573,0.01278,2.601,1.2
-16,79,Evanilson,Bournemouth,FWD,Coventry,True,2026-12-19 15:00:00+00:00,6.7,31,a,1,1,0.4973,0.2229,0.4225,0.7762,0.0022,5.436,3.8
+16,79,Evanilson,Bournemouth,FWD,Coventry,True,2026-12-19 15:00:00+00:00,6.7,31.1,a,1,1,0.4973,0.2229,0.4225,0.7762,0.0022,5.436,3.8
 16,80,Enes Ünal,Bournemouth,FWD,Coventry,True,2026-12-19 15:00:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 16,81,Rodríguez,Bournemouth,FWD,Coventry,True,2026-12-19 15:00:00+00:00,6,0.2,a,1,0,0.03202,0.012,0,0.03186,0,0.7827,0.4
 16,566,Silva,Bournemouth,DEF,Coventry,True,2026-12-19 15:00:00+00:00,5.2,6.4,a,1,1,0.1978,0.04159,0.4225,0.465,1.272,6.344,4.8
@@ -93,7 +93,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,608,Jebbison,Bournemouth,FWD,Coventry,True,2026-12-19 15:00:00+00:00,4.9,0.1,a,1,0,0,0,0,0,0,0,0
 16,615,Di Gregorio,Bournemouth,GKP,Coventry,True,2026-12-19 15:00:00+00:00,4.5,0,a,1,0,0,0,0,0,0,0,0
 16,91,Pinnock,Coventry,DEF,Bournemouth,False,2026-12-19 15:00:00+00:00,4.5,0.1,a,1,1,0.02466,0.02271,0.0739,0.0726,1.154,2.472,2.2
-16,104,Onyeka,Coventry,MID,Bournemouth,False,2026-12-19 15:00:00+00:00,4.8,0.1,a,1,0.15,0.01049,0.0136,0.01109,0.002019,,,0.8
+16,104,Onyeka,Coventry,MID,Bournemouth,False,2026-12-19 15:00:00+00:00,4.7,0.1,a,1,0.15,0.01049,0.0136,0.01109,0.002019,,,0.8
 16,110,Rushworth,Coventry,GKP,Bournemouth,False,2026-12-19 15:00:00+00:00,4.4,0.8,a,1,1,0,0.02449,0.0739,0.6037,0,3.765,2.4
 16,171,Dovin,Coventry,GKP,Bournemouth,False,2026-12-19 15:00:00+00:00,4,0.6,u,0,0,0,0,0,0,0,0,0
 16,172,Wilson,Coventry,GKP,Bournemouth,False,2026-12-19 15:00:00+00:00,4.4,0.3,a,1,0,0,0,0,0,0,0,0
@@ -135,9 +135,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,329,Rodon,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.2,0.4,a,1,0.1784,0.01007,0.007612,0.06787,0.04789,0.09869,1.04,0.4
 16,330,Bogle,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.9,11.8,a,1,0.8216,0.08506,0.09339,0.3126,0.3267,0.09437,3.535,3.4
 16,331,Gudmundsson,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.5,0.2,a,1,0.7155,0.02063,0.08458,0.2722,0.2311,0.09588,2.945,4.4
-16,332,Justin,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.6,3.2,a,1,0.8216,0.07832,0.1453,0.3126,0.3525,0.4303,4.315,3.4
+16,332,Justin,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.6,3.3,a,1,0.8216,0.07832,0.1453,0.3126,0.3525,0.4303,4.315,3.4
 16,333,Bornauw,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-16,334,Muharemović,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,5.3,12.8,a,1,1,0.07913,0.1488,0.3804,0.3983,1.154,5.726,4.6
+16,334,Muharemović,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,5.4,12.9,a,1,1,0.07913,0.1488,0.3804,0.3983,1.154,5.726,4.6
 16,335,Stach,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5.9,1.3,a,1,0.06307,0.04563,0.07245,0.02399,0.04923,0.04583,1.522,0.8
 16,336,Okafor,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5.7,1.2,i,0,0,0,0,0,0,0,0,0
 16,337,Aaronson,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -146,14 +146,14 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,341,Gnonto,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,342,Harrison,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,343,James,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,4.9,0.1,a,1,0.08919,0.02389,0.01917,0.03393,0.03171,0.01743,0.6168,0.2
-16,344,Gruev,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5,0,a,1,0,9.935e-05,0.0001828,0,0,0,0.1071,0.2
+16,344,Gruev,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5,0,a,1,0,9.934e-05,0.0001828,0,0,0,0.1071,0.2
 16,345,Tanaka,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,4.9,0.3,a,1,0.8216,0.09922,0.1121,0.3126,0.1886,0.2496,3.405,2.2
-16,346,Calvert-Lewin,Leeds,FWD,Fulham,True,2026-12-19 15:00:00+00:00,6.4,26.6,a,1,1,0.5089,0.05831,0.3804,0.7469,0.0022,4.96,6.6
+16,346,Calvert-Lewin,Leeds,FWD,Fulham,True,2026-12-19 15:00:00+00:00,6.4,26.7,a,1,1,0.5089,0.05831,0.3804,0.7469,0.0022,4.96,6.6
 16,347,Nmecha,Leeds,FWD,Fulham,True,2026-12-19 15:00:00+00:00,5.2,0.3,a,1,0.1061,0.1223,0.06537,0.04035,0.1691,0.0008786,1.835,1.4
 16,348,Piroe,Leeds,FWD,Fulham,True,2026-12-19 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,349,Mateo Joseph,Leeds,FWD,Fulham,True,2026-12-19 15:00:00+00:00,4.4,0,i,0,0,0,0,0,0,,,0
-16,385,Trafford,Leeds,GKP,Fulham,True,2026-12-19 15:00:00+00:00,5.2,10.4,a,1,1,0,0.00437,0.3804,0.1554,0,3.571,4.6
-16,598,Elvedi,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.5,0.4,a,1,0.925,0.06521,0.1057,0.3519,0.3378,0.8998,4.872,5.4
+16,385,Trafford,Leeds,GKP,Fulham,True,2026-12-19 15:00:00+00:00,5.2,10.5,a,1,1,0,0.00437,0.3804,0.1554,0,3.571,4.6
+16,598,Elvedi,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.5,0.4,a,1,0.925,0.0652,0.1057,0.3519,0.3378,0.8998,4.872,5.4
 16,603,Lienou,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4,0.1,a,1,0,0,0,0,0,,,0
 16,604,Cresswell,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,4.4,0.1,a,1,0,0,0,0,0,,,0
 16,625,Cairns,Leeds,GKP,Fulham,True,2026-12-19 15:00:00+00:00,4,0.2,a,1,0,0,0,0,0,0,0,0
@@ -206,7 +206,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,396,Vitor Reis,Manchester City,DEF,Hull,True,2026-12-19 15:00:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 16,397,Semenyo,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,8.1,5.3,a,1,0.2121,0.04904,0.03814,0.07547,0.07195,0.03144,1.204,1
 16,398,Foden,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,6.8,1.5,a,1,0.1892,0.08781,0.09129,0.06731,0.124,0.04283,1.958,0.8
-16,399,Cherki,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,7.5,19.4,a,1,0.1061,0.0565,0.09262,0.03774,0.09044,0.02039,1.349,0.6
+16,399,Cherki,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,7.5,19.3,a,1,0.1061,0.0565,0.09262,0.03774,0.09044,0.02039,1.349,0.6
 16,400,Doku,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,7.4,3.2,a,1,0.7879,0.1203,0.2596,0.2803,0.2824,0.04458,3.775,3.2
 16,402,Rodrigo,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,6.5,0,u,0,0,0,0,0,0,0,0,0
 16,404,Reijnders,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,6,0,u,0,0,0,0,0,0,0,0,0
@@ -215,7 +215,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,408,Phillips,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 16,409,Mukasa,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,4.5,0.1,u,0,0,0,0,0,0,,,0
 16,410,Monga,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,4.9,0,u,0,0,0,0,0,0,0,0,0
-16,411,Haaland,Manchester City,FWD,Hull,True,2026-12-19 15:00:00+00:00,15.8,77.9,a,1,1,0.614,0.1565,0.3558,0.9182,0.002102,5.846,6.2
+16,411,Haaland,Manchester City,FWD,Hull,True,2026-12-19 15:00:00+00:00,15.8,78,a,1,1,0.614,0.1565,0.3558,0.9182,0.002102,5.846,6.2
 16,481,Anderson,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,6.2,3.5,a,1,0.9369,0.07992,0.1983,0.3333,0.2156,0.8982,4.091,4.8
 16,587,Rulli,Manchester City,GKP,Hull,True,2026-12-19 15:00:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 16,616,Bouaddi,Manchester City,MID,Hull,True,2026-12-19 15:00:00+00:00,5.5,0.3,a,1,0.5176,0.04942,0.06183,0.1841,0.08918,0.07949,2.122,2.8
@@ -246,7 +246,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,292,Ömür,Hull,MID,Manchester City,False,2026-12-19 15:00:00+00:00,4.8,0,a,1,0,0,0,0,0,0,0,0
 16,293,Kamara,Hull,MID,Manchester City,False,2026-12-19 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,294,Zambrano,Hull,MID,Manchester City,False,2026-12-19 15:00:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
-16,295,McBurnie,Hull,FWD,Manchester City,False,2026-12-19 15:00:00+00:00,5.6,3.5,d,0.75,0.5909,0.142,0.06396,0.1016,0.2277,0.0026,2.038,5.2
+16,295,McBurnie,Hull,FWD,Manchester City,False,2026-12-19 15:00:00+00:00,5.6,3.4,d,0.75,0.5909,0.142,0.06396,0.1016,0.2277,0.0026,2.038,5.2
 16,296,Akintola,Hull,MID,Manchester City,False,2026-12-19 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,297,Gyabi,Hull,MID,Manchester City,False,2026-12-19 15:00:00+00:00,4.4,0,d,0.75,0,0,0,0,0,,,0
 16,298,Destan,Hull,FWD,Manchester City,False,2026-12-19 15:00:00+00:00,4.5,0.1,u,0,0,0,0,0,0,0,0,0
@@ -272,7 +272,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,353,Pecsi,Liverpool,GKP,Tottenham,True,2026-12-19 17:30:00+00:00,4,0,u,0,0,0,0,0,0,0,0,0
 16,354,Jaros,Liverpool,GKP,Tottenham,True,2026-12-19 17:30:00+00:00,4,0,i,0,0,0,0,0,0,0,0,0
 16,355,Davies,Liverpool,GKP,Tottenham,True,2026-12-19 17:30:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
-16,356,Virgil,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,6.5,14,d,0.5,0.5,0.04875,0.01312,0.1855,0.1619,0.4391,2.491,1.3
+16,356,Virgil,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,6.5,13.9,d,0.5,0.5,0.04875,0.01312,0.1855,0.1619,0.4391,2.491,1.3
 16,357,Frimpong,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,5.1,1.1,a,1,0.15,0.006741,0.03465,0.05567,0.05358,0.02206,1.068,0.4
 16,358,Kerkez,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,5.2,1.8,a,1,0.8216,0.03945,0.07129,0.3049,0.2567,0.08117,3.499,3.6
 16,359,Gomez,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,4.9,0,a,1,0,0.001731,0.004517,0,0,0,0.5223,1.4
@@ -282,9 +282,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,363,Leoni,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,3.9,0,i,0,0,0,0,0,0,,,0
 16,364,Tsimikas,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,4.8,0.1,a,1,0.1784,0.009808,0.009349,0.0662,0.04954,,,0.4
 16,365,Ramsay,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,4,0.1,u,0,0,0,0,0,0,,,0
-16,366,Wirtz,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,8,36.4,a,1,1,0.2189,0.2083,0.3711,0.396,0.06803,4.555,7.2
-16,367,Gakpo,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,7,4.8,a,1,0.2703,0.05529,0.05533,0.1003,0.1018,0.04319,1.228,0.6
-16,368,Szoboszlai,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,6.9,17.7,a,1,0.7727,0.1147,0.2269,0.2868,0.2624,0.3259,3.827,5.2
+16,366,Wirtz,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,8.1,36.4,a,1,1,0.2189,0.2083,0.3711,0.396,0.06803,4.555,7.2
+16,367,Gakpo,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,7,4.7,a,1,0.2703,0.05529,0.05533,0.1003,0.1018,0.04319,1.228,0.6
+16,368,Szoboszlai,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,6.9,17.6,a,1,0.7727,0.1147,0.2269,0.2868,0.2624,0.3259,3.827,5.2
 16,369,Ngumoha,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,5.7,0.8,a,1,0.3045,0.07261,0.09548,0.113,0.1071,0.03851,2.213,3.6
 16,370,Chiesa,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,5.3,0,a,1,0,0,0,0,0,0,0,0
 16,371,Gravenberch,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,5.8,0.7,i,0,0,0,0,0,0,0,0,0
@@ -295,7 +295,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,376,Bajcetic,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 16,377,Munoz,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,6.4,0.6,a,1,0.4536,0.09269,0.062,0.1683,0.1317,0.05418,2.064,3.2
 16,378,McConnell,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,4.3,0.2,a,1,0,0.000371,0.0003738,0,0,,,0.2
-16,379,Isak,Liverpool,FWD,Tottenham,True,2026-12-19 17:30:00+00:00,9.3,27,a,1,1,0.4398,0.09365,0.3711,0.6608,0.00352,4.704,2.6
+16,379,Isak,Liverpool,FWD,Tottenham,True,2026-12-19 17:30:00+00:00,9.3,26.9,a,1,1,0.4398,0.09365,0.3711,0.6608,0.00352,4.704,2.6
 16,380,Ekitiké,Liverpool,FWD,Tottenham,True,2026-12-19 17:30:00+00:00,7.4,0.1,i,0,0,0,0,0,0,0,0,0
 16,381,Koumas,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,4.9,0,a,1,0,0.02377,0.01682,0,0,0,1.169,1
 16,382,Danns,Liverpool,FWD,Tottenham,True,2026-12-19 17:30:00+00:00,4.5,0.2,a,1,0,0,0,0,0,,,0
@@ -304,7 +304,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,627,Barcola,Liverpool,MID,Tottenham,True,2026-12-19 17:30:00+00:00,8,2.6,a,1,0.6095,0.1517,0.1612,0.2262,0.2599,0.0546,3.008,2.4
 16,678,Chambers,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,4,0,a,1,0,0,0,0,0,0,0,0
 16,682,Ndiaye,Liverpool,DEF,Tottenham,True,2026-12-19 17:30:00+00:00,4,0,a,1,0,0,0,0,0,,,1.3
-16,112,Van Hecke,Tottenham,DEF,Liverpool,False,2026-12-19 17:30:00+00:00,5.3,24,d,0.75,0.6162,0.06099,0.02061,0.122,0.137,0.4099,2.306,2.2
+16,112,Van Hecke,Tottenham,DEF,Liverpool,False,2026-12-19 17:30:00+00:00,5.3,23.7,d,0.75,0.6162,0.06099,0.02061,0.122,0.137,0.4099,2.306,2.2
 16,147,Tosin,Tottenham,DEF,Liverpool,False,2026-12-19 17:30:00+00:00,4.3,0.1,d,0.75,0.0473,0.0007723,0.001538,0.009367,0.006858,0.02913,0.1564,0
 16,401,Marmoush,Tottenham,FWD,Liverpool,False,2026-12-19 17:30:00+00:00,7,1.7,a,1,0.6617,0.1041,0.06079,0.131,0.1675,0.003006,2.431,2
 16,403,Sávio,Tottenham,MID,Liverpool,False,2026-12-19 17:30:00+00:00,6.4,0.3,i,0,0,0,0,0,0,0,0,0
@@ -351,7 +351,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,199,Benitez,Crystal Palace,GKP,Sunderland,False,2026-12-20 14:00:00+00:00,4.4,0.1,a,1,0.1381,0,0.0008882,0.02727,0.02263,0,0.3372,0
 16,202,Richards,Crystal Palace,DEF,Sunderland,False,2026-12-20 14:00:00+00:00,4.8,0.5,a,1,1,0.04093,0.02065,0.1975,0.1607,1.065,3.574,2.2
 16,203,Canvot,Crystal Palace,DEF,Sunderland,False,2026-12-20 14:00:00+00:00,4.7,0.1,a,1,0.6178,0.03059,0.01656,0.122,0.1041,0.5751,2.109,1.6
-16,204,Mitchell,Crystal Palace,DEF,Sunderland,False,2026-12-20 14:00:00+00:00,4.3,3,d,0.75,0.4571,0.03176,0.04556,0.09027,0.1088,0.1634,1.706,0.4
+16,204,Mitchell,Crystal Palace,DEF,Sunderland,False,2026-12-20 14:00:00+00:00,4.2,3,d,0.75,0.4571,0.03176,0.04556,0.09027,0.1088,0.1634,1.706,0.4
 16,205,Sosa,Crystal Palace,DEF,Sunderland,False,2026-12-20 14:00:00+00:00,4.5,0,u,0,0,0,0,0,0,,,0
 16,206,Chadi Riad,Crystal Palace,DEF,Sunderland,False,2026-12-20 14:00:00+00:00,4.3,0,i,0,0,0,0,0,0,0,0,0
 16,207,Mingueza,Crystal Palace,DEF,Sunderland,False,2026-12-20 14:00:00+00:00,4.2,0,d,0.75,0.3512,0.02129,0.02349,0.06935,0.0732,0.09469,1.137,1.2
@@ -448,7 +448,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,469,N.Williams,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,4.8,4.4,a,1,1,0.07582,0.1457,0.3376,0.3674,0.2829,4.535,2.2
 16,470,Morato,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,471,Milenković,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,5.4,0.7,a,1,0.5464,0.01535,0.01525,0.1845,0.1291,0.3448,2.178,0.4
-16,472,Murillo,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,5.5,2.1,s,0,0,0,0,0,0,0,0,0
+16,472,Murillo,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,5.5,2,s,0,0,0,0,0,0,0,0,0
 16,473,Aina,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,4.1,1.1,a,1,0,0.001692,0.002934,0,0,0,0.2163,0.2
 16,474,Jair Cunha,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,4.4,0.3,a,1,1,0.05411,0.05172,0.3376,0.279,0.3893,4.178,2.6
 16,475,Savona,Nottingham Forest,DEF,Everton,True,2026-12-20 14:00:00+00:00,4.5,0,i,0,0,0,0,0,0,0,0,0
@@ -494,7 +494,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,317,Hirst,Ipswich,FWD,Brighton,False,2026-12-20 14:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,318,Philogene,Ipswich,MID,Brighton,False,2026-12-20 14:00:00+00:00,5.4,0.1,a,1,0.1642,0.02817,0.01607,0.01387,0.02585,0.02942,1.021,0.4
 16,319,Szmodics,Ipswich,MID,Brighton,False,2026-12-20 14:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
-16,320,Akpom,Ipswich,FWD,Brighton,False,2026-12-20 14:00:00+00:00,4.9,0.7,a,1,0,0.005669,0.001598,0,0,0,0.5392,0.2
+16,320,Akpom,Ipswich,FWD,Brighton,False,2026-12-20 14:00:00+00:00,4.9,0.6,a,1,0,0.005669,0.001598,0,0,0,0.5392,0.2
 16,321,Walle Egeli,Ipswich,FWD,Brighton,False,2026-12-20 14:00:00+00:00,4.3,2.1,a,1,0,0,0,0,0,0,0,0
 16,322,Al-Hamadi,Ipswich,FWD,Brighton,False,2026-12-20 14:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,323,McAteer,Ipswich,MID,Brighton,False,2026-12-20 14:00:00+00:00,4.2,0.8,a,1,0,0,0,0,0,0,0,0
@@ -507,7 +507,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,592,Ouattara,Ipswich,DEF,Brighton,False,2026-12-20 14:00:00+00:00,4,1,a,1,0.8739,0.02324,0.07589,0.07381,0.1074,0.2635,1.712,1.2
 16,602,Humphreys,Ipswich,MID,Brighton,False,2026-12-20 14:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 16,619,Palacios,Ipswich,MID,Brighton,False,2026-12-20 14:00:00+00:00,5,0,i,0,0,0,0,0,0,0,0,0
-16,640,Flemming,Ipswich,FWD,Brighton,False,2026-12-20 14:00:00+00:00,5.5,0.1,a,1,0.1261,0.1018,0.01211,0.01065,0.1234,0.0006343,1.588,1.2
+16,640,Flemming,Ipswich,FWD,Brighton,False,2026-12-20 14:00:00+00:00,5.4,0.1,a,1,0.1261,0.1018,0.01211,0.01065,0.1234,0.0006343,1.588,1.2
 16,109,Verbruggen,Brighton,GKP,Ipswich,True,2026-12-20 14:00:00+00:00,4.9,27.6,a,1,1,0,0.004189,0.4401,0.2354,0,4.008,5
 16,111,Steele,Brighton,GKP,Ipswich,True,2026-12-20 14:00:00+00:00,3.8,3,a,1,0,0,0,0,0,0,0,0
 16,113,F.Kadıoğlu,Brighton,DEF,Ipswich,True,2026-12-20 14:00:00+00:00,4.3,1.2,a,1,0.6036,0.04114,0.07107,0.2656,0.237,0.1559,3.214,4
@@ -521,10 +521,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,121,Mitoma,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5.9,0,i,0,0,0,0,0,0,0,0,0
 16,122,Minteh,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5.8,0,a,1,0,0.03301,0.04566,0,0.0315,0,0.9279,0.6
 16,123,Hinshelwood,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5.8,0.5,a,1,0.1784,0.1632,0.06155,0.07851,0.1999,0.02468,2.332,1.4
-16,124,Groß,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,6.3,48.3,a,1,1,0.18,0.4172,0.4401,0.4449,0.1952,5.08,4.4
+16,124,Groß,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,6.3,48.4,a,1,1,0.18,0.4172,0.4401,0.4449,0.1952,5.08,4.4
 16,125,Georginio,Brighton,FWD,Ipswich,True,2026-12-20 14:00:00+00:00,5.2,0.3,a,1,0.4883,0.1532,0.2921,0.2149,0.291,0.03267,3.301,1.6
 16,126,O'Riley,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5.4,0.1,a,1,0,0,0,0,0,0,0,0
-16,127,Gomez,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5,4.2,a,1,1,0.2694,0.1869,0.4401,0.4459,0.2833,5.077,4.4
+16,127,Gomez,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5,4.3,a,1,1,0.2694,0.1869,0.4401,0.4459,0.2833,5.077,4.4
 16,128,Buonanotte,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 16,129,Ayari,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5.3,1.8,a,1,0.8216,0.192,0.1138,0.3616,0.3022,0.1997,3.987,2
 16,130,Wieffer,Brighton,DEF,Ipswich,True,2026-12-20 14:00:00+00:00,4.8,0.1,a,1,0,0.01613,0.02281,0,0.02377,0,0.4006,0.8
@@ -536,10 +536,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,138,Kostoulas,Brighton,FWD,Ipswich,True,2026-12-20 14:00:00+00:00,5.4,5.2,a,1,0.5117,0.2867,0.1102,0.2252,0.4278,0.002771,3.27,2.4
 16,139,Ferguson,Brighton,FWD,Ipswich,True,2026-12-20 14:00:00+00:00,4.9,0,i,0,0,0,0,0,0,,,0
 16,328,Struijk,Brighton,DEF,Ipswich,True,2026-12-20 14:00:00+00:00,4.9,0.1,a,1,0.3905,0.05729,0.03535,0.1719,0.1757,0.2595,2.256,3
-16,504,Vuskovic,Brighton,DEF,Ipswich,True,2026-12-20 14:00:00+00:00,5.5,13.5,a,1,0.85,0.1927,0.04955,0.3741,0.4349,,,3.8
+16,504,Vuskovic,Brighton,DEF,Ipswich,True,2026-12-20 14:00:00+00:00,5.5,13.6,a,1,0.85,0.1927,0.04955,0.3741,0.4349,,,3.8
 16,594,David,Brighton,FWD,Ipswich,True,2026-12-20 14:00:00+00:00,5.9,0.2,a,1,0,0,0,0,0,0,0,0
 16,600,Osman,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,4.9,0,a,1,0,0.005514,0.004896,0,0,0,0.3184,0.4
-16,605,Yalcouyé,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,4.3,1.5,i,0,0,0,0,0,0,,,0
+16,605,Yalcouyé,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,4.3,1.4,i,0,0,0,0,0,0,,,0
 16,614,Hadjam,Brighton,DEF,Ipswich,True,2026-12-20 14:00:00+00:00,4.5,0,a,1,0,0.03198,0.01462,0,0.02886,0,0.5695,0.4
 16,624,Cozier-Duberry,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 16,639,Andrés,Brighton,MID,Ipswich,True,2026-12-20 14:00:00+00:00,5.5,0,a,1,0.8189,0.1586,0.09745,0.3604,0.2531,0.2289,3.15,2
@@ -550,7 +550,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,3,Meslier,Arsenal,GKP,Manchester United,True,2026-12-20 16:30:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 16,4,Gabriel,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,8.3,29.5,a,1,1,0.2511,0.09973,0.3917,0.541,0.7068,6.364,3.2
 16,5,J.Timber,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,6.5,1.6,a,1,0.6835,0.1126,0.1088,0.2678,0.3341,0.1503,3.732,2
-16,6,Saliba,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,5.9,1.1,a,1,0.1784,0.01207,0.01527,0.06988,0.06221,0.0755,0.668,1
+16,6,Saliba,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,5.9,1.2,a,1,0.1784,0.01207,0.01527,0.06988,0.06221,0.0755,0.668,1
 16,7,Lewis-Skelly,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,5.2,0.4,a,1,0.075,0.01464,0.01752,0.02938,0,0.007679,0.9045,1
 16,8,Calafiori,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,5.6,40.4,a,1,0.5966,0.1239,0.07998,0.2337,0.306,0.04108,3.381,1.6
 16,9,Hincapie,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,5.2,0.7,a,1,0.1784,0.0144,0.05161,0.06988,0.0767,0.1183,1.539,1
@@ -559,7 +559,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,12,Saka,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,9.4,4.6,i,0,0,0,0,0,0,0,0,0
 16,13,Rice,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,7.4,11.8,a,1,0.6716,0.07651,0.2449,0.2631,0.2192,0.3942,3.389,2.6
 16,14,Eze,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,6.2,1.2,a,1,0.5917,0.1592,0.1018,0.2318,0.2438,0.03975,3.119,5
-16,15,Ødegaard,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,6.6,15.5,a,1,0.85,0.1935,0.3856,0.333,0.4362,0.08204,4.825,5
+16,15,Ødegaard,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,6.6,15.8,a,1,0.85,0.1935,0.3856,0.333,0.4362,0.08204,4.825,5
 16,16,Madueke,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,6.2,0.9,a,1,0.9369,0.1504,0.3204,0.367,0.3592,0.06104,4.159,3.4
 16,17,Merino,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,5.6,0.3,a,1,0.2534,0.176,0.0923,0.09926,0.2287,0.03027,2.618,1.6
 16,18,Martinelli,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,6.3,0.1,u,0,0,0,0,0,0,0,0,0
@@ -569,16 +569,16 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,23,Fábio Vieira,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 16,24,Nelson,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 16,25,Gyökeres,Arsenal,FWD,Manchester United,True,2026-12-20 16:30:00+00:00,6.9,2.8,a,1,0.2534,0.2296,0.1222,0.09926,0.3375,0.001115,2.751,1
-16,26,Havertz,Arsenal,FWD,Manchester United,True,2026-12-20 16:30:00+00:00,7.4,5.8,a,1,0.7466,0.3841,0.1294,0.2925,0.58,0.003004,4.254,4.4
+16,26,Havertz,Arsenal,FWD,Manchester United,True,2026-12-20 16:30:00+00:00,7.4,5.9,a,1,0.7466,0.3841,0.1294,0.2925,0.58,0.003004,4.254,4.4
 16,27,G.Jesus,Arsenal,FWD,Manchester United,True,2026-12-20 16:30:00+00:00,5.9,0.1,u,0,0,0,0,0,0,0,0,0
-16,31,Konsa,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,4.7,19.1,a,1,0.8216,0.07199,0.03196,0.3219,0.2755,0.3874,3.698,1
+16,31,Konsa,Arsenal,DEF,Manchester United,True,2026-12-20 16:30:00+00:00,4.6,18.9,a,1,0.8216,0.07199,0.03196,0.3219,0.2755,0.3874,3.698,1
 16,452,Bruno G.,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,6.7,1.8,a,1,0.925,0.2095,0.1735,0.3624,0.3614,0.3178,4.206,3.6
 16,557,Tzolis,Arsenal,MID,Manchester United,True,2026-12-20 16:30:00+00:00,6,3.4,a,1,0.1953,0.04006,0.09249,0.07649,0.07491,0.02332,1.498,2.4
 16,43,Tielemans,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,5.6,1.1,a,1,0.8358,0.03415,0.07488,0.07431,0.1043,0.3857,2.631,3
 16,131,Baleba,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,4.8,0.1,i,0,0,0,0,0,0,0,0,0
 16,162,Andrey Santos,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,4.6,0.4,a,1,0.4394,0.03305,0.01938,0.03907,0.05022,0.2303,1.41,1.4
 16,325,Darlow,Manchester United,GKP,Arsenal,False,2026-12-20 16:30:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
-16,412,Lammens,Manchester United,GKP,Arsenal,False,2026-12-20 16:30:00+00:00,4.7,6.2,a,1,1,0,0.002431,0.08891,0.5701,0,3.738,1.6
+16,412,Lammens,Manchester United,GKP,Arsenal,False,2026-12-20 16:30:00+00:00,4.7,6.1,a,1,1,0,0.002431,0.08891,0.5701,0,3.738,1.6
 16,413,Bayindir,Manchester United,GKP,Arsenal,False,2026-12-20 16:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 16,414,Heaton,Manchester United,GKP,Arsenal,False,2026-12-20 16:30:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
 16,415,Dorgu,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,5.7,0.3,a,1,0.2761,0.0503,0.04152,0.02455,0.06603,0.08656,1.39,1.2
@@ -592,10 +592,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,423,Shaw,Manchester United,DEF,Arsenal,False,2026-12-20 16:30:00+00:00,4.2,2.8,a,1,0.1784,0.004285,0.01348,0.01586,0.01226,0.0559,0.5709,1.8
 16,424,Amass,Manchester United,DEF,Arsenal,False,2026-12-20 16:30:00+00:00,3.9,0.2,a,1,0,0,0,0,0,,,0
 16,425,Fredricson,Manchester United,DEF,Arsenal,False,2026-12-20 16:30:00+00:00,4,0,u,0,0,0,0,0,0,,,0
-16,426,B.Fernandes,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,11.7,21,a,1,0.925,0.1513,0.2304,0.08224,0.3294,0.2263,3.694,5.2
+16,426,B.Fernandes,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,11.7,20.9,a,1,0.925,0.1513,0.2304,0.08224,0.3294,0.2263,3.694,5.2
 16,427,Mbeumo,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,7.6,12.4,a,1,0.5455,0.1465,0.07736,0.0485,0.2135,0.01988,2.703,2.8
 16,428,Cunha,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,7.8,6.4,d,0.75,0.3056,0.04247,0.04701,0.02717,0.06276,0.04789,1.547,2.5
-16,429,Rashford,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,6.8,0.8,a,1,0,0,0,0,0,,,0.8
+16,429,Rashford,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,6.8,0.9,a,1,0,0,0,0,0,,,0.8
 16,430,Mount,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,5.4,0.1,a,1,0.2871,0.02816,0.03448,0.02553,0.03386,0.1457,1.558,1.6
 16,431,Amad,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,5.7,0.3,a,1,0.5117,0.0518,0.05093,0.0455,0.09892,0.02821,1.758,0.8
 16,432,Mainoo,Manchester United,MID,Arsenal,False,2026-12-20 16:30:00+00:00,5.5,1,a,1,0.5606,0.01599,0.02699,0.04984,0.04841,0.6468,2.027,2.4
@@ -610,7 +610,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,441,Obi,Manchester United,FWD,Arsenal,False,2026-12-20 16:30:00+00:00,4.5,0.6,u,0,0,0,0,0,0,,,0
 16,683,Armer,Manchester United,DEF,Arsenal,False,2026-12-20 16:30:00+00:00,4,0,a,1,0.25,0.01417,0.01557,0.02223,0.03168,0.1348,0.7379,1.3
 16,28,Martinez,Chelsea,GKP,Aston Villa,True,2026-12-21 20:00:00+00:00,4.9,3.1,a,1,0.7297,0,0.02423,0.1266,0.1839,0,2.005,2.4
-16,40,Rogers,Chelsea,MID,Aston Villa,True,2026-12-21 20:00:00+00:00,8,41,a,1,1,0.2735,0.3171,0.1735,0.521,0.1148,4.99,4.4
+16,40,Rogers,Chelsea,MID,Aston Villa,True,2026-12-21 20:00:00+00:00,8,41.1,a,1,1,0.2735,0.3171,0.1735,0.521,0.1148,4.99,4.4
 16,101,Henderson,Chelsea,MID,Aston Villa,True,2026-12-21 20:00:00+00:00,4.9,0.8,a,1,0.6987,0.05109,0.1427,0.1212,0.1543,0.1389,2.345,1
 16,136,Welbeck,Chelsea,FWD,Aston Villa,True,2026-12-21 20:00:00+00:00,5.7,0.6,a,1,0.2121,0.182,0.05761,0.0368,0.2511,0.0008535,2.365,1.2
 16,140,Sánchez,Chelsea,GKP,Aston Villa,True,2026-12-21 20:00:00+00:00,4.9,0.5,u,0,0,0,0,0,0,0,0,0
@@ -664,13 +664,13 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,49,Iling Jr,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 16,50,Burrowes,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,4.3,0.4,a,1,0,0,0,0,0,,,0
 16,51,George Hemmings,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,4.2,0.6,a,1,0,0.003738,0.004785,0,0.001378,,,0
-16,52,Alysson,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,5,1.8,a,1,0.4714,0.1226,0.119,0.05772,0.1967,,,6
+16,52,Alysson,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,5,1.9,a,1,0.4714,0.1226,0.119,0.05772,0.1967,,,6
 16,53,Manzambi,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,6.3,8.7,a,1,0.6617,0.2521,0.2009,0.08103,0.4116,0.185,4.127,4.8
 16,54,Gomes,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,5.5,0.2,a,1,0.4665,0.04058,0.07563,0.05712,0.08132,0.3822,1.899,5.4
 16,55,Watkins,Aston Villa,FWD,Chelsea,False,2026-12-21 20:00:00+00:00,7.8,2.1,u,0,0,0,0,0,0,0,0,0
 16,56,Abraham,Aston Villa,FWD,Chelsea,False,2026-12-21 20:00:00+00:00,5.5,0.2,a,1,0,0,0,0,0,0,0,0
 16,160,Garnacho,Aston Villa,MID,Chelsea,False,2026-12-21 20:00:00+00:00,5.6,0.2,n,0,0,0,0,0,0,0,0,0
-16,166,N.Jackson,Aston Villa,FWD,Chelsea,False,2026-12-21 20:00:00+00:00,7.1,31.5,a,1,0.7879,0.3459,0.1345,0.09647,0.5267,,,5.4
+16,166,N.Jackson,Aston Villa,FWD,Chelsea,False,2026-12-21 20:00:00+00:00,7.1,31.6,a,1,0.7879,0.3459,0.1345,0.09647,0.5267,,,5.4
 16,582,Madjo,Aston Villa,FWD,Chelsea,False,2026-12-21 20:00:00+00:00,5.3,0.3,a,1,0,0.05532,0.02309,0,0.0601,0,1.123,2.8
 16,596,Ruggeri,Aston Villa,DEF,Chelsea,False,2026-12-21 20:00:00+00:00,4.3,0,a,1,0,0,0,0,0,0,0,0
 16,597,Suzuki,Aston Villa,GKP,Chelsea,False,2026-12-21 20:00:00+00:00,5.1,3.9,a,1,1,0,0.00577,0.1224,0.2493,0,2.73,3.4
@@ -701,20 +701,20 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,49,Iling Jr,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 17,50,Burrowes,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,4.3,0.4,a,1,0,0,0,0,0,,,0
 17,51,George Hemmings,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,4.2,0.6,a,1,0,0.003352,0.004292,0,0.0006688,,,0
-17,52,Alysson,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,5,1.8,a,1,0.4714,0.1099,0.1067,0.1097,0.1737,,,6
+17,52,Alysson,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,5,1.9,a,1,0.4714,0.1099,0.1067,0.1097,0.1737,,,6
 17,53,Manzambi,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,6.3,8.7,a,1,0.6617,0.2261,0.1802,0.154,0.3675,0.185,3.964,4.8
 17,54,Gomes,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,5.5,0.2,a,1,0.4665,0.0364,0.06783,0.1086,0.07085,0.3822,1.896,5.4
 17,55,Watkins,Aston Villa,FWD,Leeds,True,2026-12-26 12:30:00+00:00,7.8,2.1,u,0,0,0,0,0,0,0,0,0
 17,56,Abraham,Aston Villa,FWD,Leeds,True,2026-12-26 12:30:00+00:00,5.5,0.2,a,1,0,0,0,0,0,0,0,0
 17,160,Garnacho,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,5.6,0.2,n,0,0,0,0,0,0,0,0,0
-17,166,N.Jackson,Aston Villa,FWD,Leeds,True,2026-12-26 12:30:00+00:00,7.1,31.5,a,1,0.7879,0.3102,0.1207,0.1834,0.4753,,,5.4
+17,166,N.Jackson,Aston Villa,FWD,Leeds,True,2026-12-26 12:30:00+00:00,7.1,31.6,a,1,0.7879,0.3102,0.1207,0.1834,0.4753,,,5.4
 17,582,Madjo,Aston Villa,FWD,Leeds,True,2026-12-26 12:30:00+00:00,5.3,0.3,a,1,0,0.04961,0.02071,0,0.05157,0,1.085,2.8
 17,596,Ruggeri,Aston Villa,DEF,Leeds,True,2026-12-26 12:30:00+00:00,4.3,0,a,1,0,0,0,0,0,0,0,0
 17,597,Suzuki,Aston Villa,GKP,Leeds,True,2026-12-26 12:30:00+00:00,5.1,3.9,a,1,1,0,0.005175,0.2328,0.1932,0,3.052,3.4
 17,606,Rowe,Aston Villa,DEF,Leeds,True,2026-12-26 12:30:00+00:00,4,0.1,a,1,0,0,0,0,0,,,0
 17,607,Lynch,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 17,611,Wan-Bissaka,Aston Villa,DEF,Leeds,True,2026-12-26 12:30:00+00:00,4.5,0.2,a,1,0.1892,0.002728,0.01573,0.04404,0.03779,0.1256,0.6932,1.6
-17,618,Goretzka,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,5.9,0.1,d,1,0.3214,0.05899,0.04644,0.07481,0.06984,0.05759,1.832,0.9
+17,618,Goretzka,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,5.9,0.1,d,1,0.3214,0.05899,0.04645,0.07481,0.06984,0.05759,1.832,0.9
 17,630,Harwood-Bellis,Aston Villa,DEF,Leeds,True,2026-12-26 12:30:00+00:00,4.5,0,a,1,0.5943,0.04926,0.05415,0.1383,0.1581,0.1374,2.356,3.2
 17,631,Mbaye,Aston Villa,MID,Leeds,True,2026-12-26 12:30:00+00:00,6,0.1,a,1,0,0.07,0.05275,0,0.0594,0,1.568,3.2
 17,667,Wright,Aston Villa,GKP,Leeds,True,2026-12-26 12:30:00+00:00,4,0.4,a,1,0,0,0,0,0,0,0,0
@@ -725,9 +725,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,329,Rodon,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.2,0.4,a,1,0.1784,0.009603,0.007261,0.03707,0.02889,0.09869,0.8431,0.4
 17,330,Bogle,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.9,11.8,a,1,0.8216,0.08114,0.08909,0.1708,0.2355,0.09437,2.614,3.4
 17,331,Gudmundsson,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.5,0.2,a,1,0.7155,0.01968,0.08068,0.1487,0.1541,0.09588,2.154,4.4
-17,332,Justin,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.6,3.2,a,1,0.8216,0.07471,0.1386,0.1708,0.26,0.4303,3.372,3.4
+17,332,Justin,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.6,3.3,a,1,0.8216,0.07471,0.1386,0.1708,0.26,0.4303,3.372,3.4
 17,333,Bornauw,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-17,334,Muharemović,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,5.3,12.8,a,1,1,0.07549,0.1419,0.2078,0.2873,1.154,4.605,4.6
+17,334,Muharemović,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,5.4,12.9,a,1,1,0.07549,0.1419,0.2078,0.2873,1.154,4.605,4.6
 17,335,Stach,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,5.9,1.3,a,1,0.06307,0.04353,0.06912,0.01311,0.04541,0.04583,1.486,0.8
 17,336,Okafor,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,5.7,1.2,i,0,0,0,0,0,0,0,0,0
 17,337,Aaronson,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -738,11 +738,11 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,343,James,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,4.9,0.1,a,1,0.08919,0.02279,0.01829,0.01854,0.03043,0.01743,0.592,0.2
 17,344,Gruev,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,5,0,a,1,0,9.477e-05,0.0001744,0,0,0,0.1071,0.2
 17,345,Tanaka,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,4.9,0.3,a,1,0.8216,0.09465,0.1069,0.1708,0.185,0.2496,3.221,2.2
-17,346,Calvert-Lewin,Leeds,FWD,Aston Villa,False,2026-12-26 12:30:00+00:00,6.4,26.6,a,1,1,0.4854,0.05563,0.2078,0.7105,0.0022,4.821,6.6
+17,346,Calvert-Lewin,Leeds,FWD,Aston Villa,False,2026-12-26 12:30:00+00:00,6.4,26.7,a,1,1,0.4854,0.05563,0.2078,0.7105,0.0022,4.821,6.6
 17,347,Nmecha,Leeds,FWD,Aston Villa,False,2026-12-26 12:30:00+00:00,5.2,0.3,a,1,0.1061,0.1166,0.06236,0.02204,0.1602,0.0008786,1.795,1.4
 17,348,Piroe,Leeds,FWD,Aston Villa,False,2026-12-26 12:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 17,349,Mateo Joseph,Leeds,FWD,Aston Villa,False,2026-12-26 12:30:00+00:00,4.4,0,i,0,0,0,0,0,0,,,0
-17,385,Trafford,Leeds,GKP,Aston Villa,False,2026-12-26 12:30:00+00:00,5.2,10.4,a,1,1,0,0.004169,0.2078,0.1199,0,2.803,4.6
+17,385,Trafford,Leeds,GKP,Aston Villa,False,2026-12-26 12:30:00+00:00,5.2,10.5,a,1,1,0,0.004169,0.2078,0.1199,0,2.803,4.6
 17,598,Elvedi,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.5,0.4,a,1,0.925,0.0622,0.1009,0.1922,0.2366,0.8998,3.851,5.4
 17,603,Lienou,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4,0.1,a,1,0,0,0,0,0,,,0
 17,604,Cresswell,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,,,0
@@ -753,7 +753,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,57,Petrović,Bournemouth,GKP,Tottenham,False,2026-12-26 15:00:00+00:00,4.5,3.7,a,1,1,0,0.001458,0.2644,0.09871,0,2.963,3.4
 17,58,Forster,Bournemouth,GKP,Tottenham,False,2026-12-26 15:00:00+00:00,3.9,2.9,a,1,0,0,0,0,0,0,0,0
 17,59,Dennis,Bournemouth,GKP,Tottenham,False,2026-12-26 15:00:00+00:00,4,0.1,u,0,0,0,0,0,0,0,0,0
-17,60,Hill,Bournemouth,DEF,Tottenham,False,2026-12-26 15:00:00+00:00,5.9,10.5,a,1,1,0.02299,0.06569,0.2644,0.2146,1.18,4.354,7
+17,60,Hill,Bournemouth,DEF,Tottenham,False,2026-12-26 15:00:00+00:00,5.9,10.7,a,1,1,0.02299,0.06569,0.2644,0.2146,1.18,4.354,7
 17,61,Truffert,Bournemouth,DEF,Tottenham,False,2026-12-26 15:00:00+00:00,5.4,3.4,a,1,1,0.03586,0.1223,0.2644,0.2676,0.4338,3.58,2.6
 17,62,Diakité,Bournemouth,DEF,Tottenham,False,2026-12-26 15:00:00+00:00,4.9,0.1,a,1,0,0.0009832,0.001559,0,0,0,0.601,0.4
 17,63,Milosavljević,Bournemouth,DEF,Tottenham,False,2026-12-26 15:00:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
@@ -772,14 +772,14 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,76,Tóth.A,Bournemouth,MID,Tottenham,False,2026-12-26 15:00:00+00:00,4.8,0,i,0,0,0,0,0,0,,,0
 17,77,Adli,Bournemouth,MID,Tottenham,False,2026-12-26 15:00:00+00:00,4.8,0,a,1,0.1784,0.04459,0.02175,0.04717,0.04252,0.04627,1.326,1
 17,78,Kroupi.Jr,Bournemouth,MID,Tottenham,False,2026-12-26 15:00:00+00:00,7.3,0.8,a,1,0.1784,0.1004,0.04897,0.04717,0.1131,0.01278,1.787,1.2
-17,79,Evanilson,Bournemouth,FWD,Tottenham,False,2026-12-26 15:00:00+00:00,6.7,31,a,1,1,0.2502,0.1121,0.2644,0.4017,0.0022,3.741,3.8
+17,79,Evanilson,Bournemouth,FWD,Tottenham,False,2026-12-26 15:00:00+00:00,6.7,31.1,a,1,1,0.2502,0.1121,0.2644,0.4017,0.0022,3.741,3.8
 17,80,Enes Ünal,Bournemouth,FWD,Tottenham,False,2026-12-26 15:00:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 17,81,Rodríguez,Bournemouth,FWD,Tottenham,False,2026-12-26 15:00:00+00:00,6,0.2,a,1,0,0.01611,0.006036,0,0.008261,0,0.6775,0.4
 17,566,Silva,Bournemouth,DEF,Tottenham,False,2026-12-26 15:00:00+00:00,5.2,6.4,a,1,1,0.09951,0.02092,0.2644,0.2588,1.272,4.646,4.8
 17,573,Sanchez,Bournemouth,DEF,Tottenham,False,2026-12-26 15:00:00+00:00,4.3,0.1,i,0,0,0,0,0,0,0,0,0
 17,608,Jebbison,Bournemouth,FWD,Tottenham,False,2026-12-26 15:00:00+00:00,4.9,0.1,a,1,0,0,0,0,0,0,0,0
 17,615,Di Gregorio,Bournemouth,GKP,Tottenham,False,2026-12-26 15:00:00+00:00,4.5,0,a,1,0,0,0,0,0,0,0,0
-17,112,Van Hecke,Tottenham,DEF,Bournemouth,True,2026-12-26 15:00:00+00:00,5.3,24,d,1,0.8216,0.1091,0.03687,0.2216,0.252,0.5466,3.708,2.2
+17,112,Van Hecke,Tottenham,DEF,Bournemouth,True,2026-12-26 15:00:00+00:00,5.3,23.7,d,1,0.8216,0.1091,0.03687,0.2216,0.252,0.5466,3.708,2.2
 17,147,Tosin,Tottenham,DEF,Bournemouth,True,2026-12-26 15:00:00+00:00,4.3,0.1,d,1,0.06307,0.001382,0.002752,0.01701,0.01267,0.03883,0.2415,0
 17,401,Marmoush,Tottenham,FWD,Bournemouth,True,2026-12-26 15:00:00+00:00,7,1.7,a,1,0.6617,0.1397,0.08158,0.1784,0.2232,0.003006,2.692,2
 17,403,Sávio,Tottenham,MID,Bournemouth,True,2026-12-26 15:00:00+00:00,6.4,0.3,i,0,0,0,0,0,0,0,0,0
@@ -824,14 +824,14 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,83,Valdimarsson,Brentford,GKP,Ipswich,False,2026-12-26 15:00:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
 17,84,Collins,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,5.4,0.7,i,1,0,0.006499,0.006026,0,0.00814,0,0.1561,0
 17,85,Van den Berg,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.9,0.3,a,1,1,0.1156,0.1207,0.3654,0.4057,0.6007,5.249,5
-17,86,Lewis-Potter,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.6,3.1,a,1,0.8939,0.176,0.1729,0.3267,0.3182,0.03769,3.975,6.4
+17,86,Lewis-Potter,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.6,3.2,a,1,0.8939,0.176,0.1729,0.3267,0.3182,0.03769,3.975,6.4
 17,87,Ajer,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.7,6.1,d,1,1,0.07579,0.0664,0.3654,0.3275,0.8535,4.904,3.6
 17,88,Kayode,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.5,6.7,a,1,1,0.07674,0.1292,0.3654,0.3731,0.1976,4.506,5
 17,89,Henry,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.3,0.1,i,0,0,0,0,0,0,0,0,0
 17,90,Hickey,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.4,0,i,1,0.075,0.01066,0.01147,0.02741,0.02779,0.0231,0.5507,0
 17,92,Ji-soo,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 17,93,Schuster,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-17,94,Schade,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.8,7.5,a,1,0.4487,0.239,0.1023,0.1639,0.3267,0.01786,3.29,2
+17,94,Schade,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.8,7.4,a,1,0.4487,0.239,0.1023,0.1639,0.3267,0.01786,3.29,2
 17,95,O.Dango,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,6.3,2.3,a,1,0.8309,0.3153,0.2794,0.3036,0.5351,0.1161,5.2,7
 17,96,Damsgaard,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.2,0.3,a,1,0.6667,0.1006,0.2639,0.2436,0.2558,0.2246,3.58,2.6
 17,97,Jensen,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.4,0.1,a,1,0.1642,0.02853,0.09967,0.06,0.04367,0.04386,1.753,1.6
@@ -871,7 +871,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,317,Hirst,Ipswich,FWD,Brentford,True,2026-12-26 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 17,318,Philogene,Ipswich,MID,Brentford,True,2026-12-26 15:00:00+00:00,5.4,0.1,a,1,0.1642,0.03456,0.0197,0.01737,0.03533,0.02942,1.077,0.4
 17,319,Szmodics,Ipswich,MID,Brentford,True,2026-12-26 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
-17,320,Akpom,Ipswich,FWD,Brentford,True,2026-12-26 15:00:00+00:00,4.9,0.7,a,1,0,0.006954,0.00196,0,0,0,0.5454,0.2
+17,320,Akpom,Ipswich,FWD,Brentford,True,2026-12-26 15:00:00+00:00,4.9,0.6,a,1,0,0.006954,0.00196,0,0,0,0.5454,0.2
 17,321,Walle Egeli,Ipswich,FWD,Brentford,True,2026-12-26 15:00:00+00:00,4.3,2.1,a,1,0,0,0,0,0,0,0,0
 17,322,Al-Hamadi,Ipswich,FWD,Brentford,True,2026-12-26 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 17,323,McAteer,Ipswich,MID,Brentford,True,2026-12-26 15:00:00+00:00,4.2,0.8,a,1,0,0,0,0,0,0,0,0
@@ -884,7 +884,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,592,Ouattara,Ipswich,DEF,Brentford,True,2026-12-26 15:00:00+00:00,4,1,a,1,0.8739,0.02851,0.09309,0.09246,0.1359,0.2635,2.002,1.2
 17,602,Humphreys,Ipswich,MID,Brentford,True,2026-12-26 15:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 17,619,Palacios,Ipswich,MID,Brentford,True,2026-12-26 15:00:00+00:00,5,0,i,0,0,0,0,0,0,0,0,0
-17,640,Flemming,Ipswich,FWD,Brentford,True,2026-12-26 15:00:00+00:00,5.5,0.1,a,1,0.1261,0.1248,0.01485,0.01335,0.1561,0.0006343,1.721,1.2
+17,640,Flemming,Ipswich,FWD,Brentford,True,2026-12-26 15:00:00+00:00,5.4,0.1,a,1,0.1261,0.1248,0.01485,0.01335,0.1561,0.0006343,1.721,1.2
 17,109,Verbruggen,Brighton,GKP,Fulham,False,2026-12-26 15:00:00+00:00,4.9,27.6,a,1,1,0,0.002336,0.3043,0.2124,0,3.485,5
 17,111,Steele,Brighton,GKP,Fulham,False,2026-12-26 15:00:00+00:00,3.8,3,a,1,0,0,0,0,0,0,0,0
 17,113,F.Kadıoğlu,Brighton,DEF,Fulham,False,2026-12-26 15:00:00+00:00,4.3,1.2,a,1,0.6036,0.02295,0.03964,0.1837,0.1479,0.1559,2.509,4
@@ -898,10 +898,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,121,Mitoma,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5.9,0,i,0,0,0,0,0,0,0,0,0
 17,122,Minteh,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5.8,0,a,1,0,0.01841,0.02547,0,0.003959,0,0.7668,0.6
 17,123,Hinshelwood,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5.8,0.5,a,1,0.1784,0.09102,0.03433,0.05428,0.0989,0.02468,1.764,1.4
-17,124,Groß,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,6.3,48.3,a,1,1,0.1004,0.2327,0.3043,0.2638,0.1952,3.811,4.4
+17,124,Groß,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,6.3,48.4,a,1,1,0.1004,0.2327,0.3043,0.2638,0.1952,3.811,4.4
 17,125,Georginio,Brighton,FWD,Fulham,False,2026-12-26 15:00:00+00:00,5.2,0.3,a,1,0.4883,0.08542,0.1629,0.1486,0.1613,0.03267,2.513,1.6
 17,126,O'Riley,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5.4,0.1,a,1,0,0,0,0,0,0,0,0
-17,127,Gomez,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5,4.2,a,1,1,0.1502,0.1043,0.3043,0.2643,0.2833,3.916,4.4
+17,127,Gomez,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5,4.3,a,1,1,0.1502,0.1043,0.3043,0.2643,0.2833,3.916,4.4
 17,128,Buonanotte,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 17,129,Ayari,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5.3,1.8,a,1,0.8216,0.1071,0.06347,0.25,0.1773,0.1997,3.175,2
 17,130,Wieffer,Brighton,DEF,Fulham,False,2026-12-26 15:00:00+00:00,4.8,0.1,a,1,0,0.008998,0.01272,0,0.009518,0,0.2922,0.8
@@ -913,10 +913,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,138,Kostoulas,Brighton,FWD,Fulham,False,2026-12-26 15:00:00+00:00,5.4,5.2,a,1,0.5117,0.1599,0.06149,0.1557,0.2381,0.002771,2.427,2.4
 17,139,Ferguson,Brighton,FWD,Fulham,False,2026-12-26 15:00:00+00:00,4.9,0,i,0,0,0,0,0,0,,,0
 17,328,Struijk,Brighton,DEF,Fulham,False,2026-12-26 15:00:00+00:00,4.9,0.1,a,1,0.3905,0.03195,0.01972,0.1188,0.108,0.2595,1.703,3
-17,504,Vuskovic,Brighton,DEF,Fulham,False,2026-12-26 15:00:00+00:00,5.5,13.5,a,1,0.85,0.1075,0.02764,0.2587,0.2662,,,3.8
+17,504,Vuskovic,Brighton,DEF,Fulham,False,2026-12-26 15:00:00+00:00,5.5,13.6,a,1,0.85,0.1075,0.02764,0.2587,0.2662,,,3.8
 17,594,David,Brighton,FWD,Fulham,False,2026-12-26 15:00:00+00:00,5.9,0.2,a,1,0,0,0,0,0,0,0,0
 17,600,Osman,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,4.9,0,a,1,0,0.003075,0.002731,0,0,0,0.2997,0.4
-17,605,Yalcouyé,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,4.3,1.5,i,0,0,0,0,0,0,,,0
+17,605,Yalcouyé,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,4.3,1.4,i,0,0,0,0,0,0,,,0
 17,614,Hadjam,Brighton,DEF,Fulham,False,2026-12-26 15:00:00+00:00,4.5,0,a,1,0,0.01784,0.008157,0,0.01021,0,0.4269,0.4
 17,624,Cozier-Duberry,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 17,639,Andrés,Brighton,MID,Fulham,False,2026-12-26 15:00:00+00:00,5.5,0,a,1,0.8189,0.08846,0.05435,0.2492,0.1498,0.2289,2.456,2
@@ -1035,7 +1035,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,292,Ömür,Hull,MID,Liverpool,True,2026-12-26 17:30:00+00:00,4.8,0,a,1,0,0,0,0,0,0,0,0
 17,293,Kamara,Hull,MID,Liverpool,True,2026-12-26 17:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 17,294,Zambrano,Hull,MID,Liverpool,True,2026-12-26 17:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
-17,295,McBurnie,Hull,FWD,Liverpool,True,2026-12-26 17:30:00+00:00,5.6,3.5,d,1,0.7879,0.212,0.09544,0.2238,0.3392,0.003467,2.874,5.2
+17,295,McBurnie,Hull,FWD,Liverpool,True,2026-12-26 17:30:00+00:00,5.6,3.4,d,1,0.7879,0.212,0.09544,0.2238,0.3392,0.003467,2.874,5.2
 17,296,Akintola,Hull,MID,Liverpool,True,2026-12-26 17:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 17,297,Gyabi,Hull,MID,Liverpool,True,2026-12-26 17:30:00+00:00,4.4,0,d,1,0,0,0,0,0,,,0
 17,298,Destan,Hull,FWD,Liverpool,True,2026-12-26 17:30:00+00:00,4.5,0.1,u,0,0,0,0,0,0,0,0,0
@@ -1061,7 +1061,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,353,Pecsi,Liverpool,GKP,Hull,False,2026-12-26 17:30:00+00:00,4,0,u,0,0,0,0,0,0,0,0,0
 17,354,Jaros,Liverpool,GKP,Hull,False,2026-12-26 17:30:00+00:00,4,0,i,0,0,0,0,0,0,0,0,0
 17,355,Davies,Liverpool,GKP,Hull,False,2026-12-26 17:30:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
-17,356,Virgil,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,6.5,14,d,1,1,0.07578,0.02039,0.3145,0.2646,0.8783,4.475,1.3
+17,356,Virgil,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,6.5,13.9,d,1,1,0.07578,0.02039,0.3145,0.2646,0.8783,4.475,1.3
 17,357,Frimpong,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,5.1,1.1,a,1,0.15,0.00524,0.02693,0.04718,0.04156,0.02206,0.9783,0.4
 17,358,Kerkez,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,5.2,1.8,a,1,0.8216,0.03067,0.05541,0.2584,0.2091,0.08117,3.102,3.6
 17,359,Gomez,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,4.9,0,a,1,0,0.001346,0.003511,0,0,0,0.5146,1.4
@@ -1071,9 +1071,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,363,Leoni,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,3.9,0,i,0,0,0,0,0,0,,,0
 17,364,Tsimikas,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,4.8,0.1,a,1,0.1784,0.007623,0.007267,0.05611,0.0399,,,0.4
 17,365,Ramsay,Liverpool,DEF,Hull,False,2026-12-26 17:30:00+00:00,4,0.1,u,0,0,0,0,0,0,,,0
-17,366,Wirtz,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,8,36.4,a,1,1,0.1702,0.1619,0.3145,0.3158,0.06803,4.035,7.2
-17,367,Gakpo,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,7,4.8,a,1,0.2703,0.04298,0.04301,0.085,0.08129,0.04319,1.094,0.6
-17,368,Szoboszlai,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,6.9,17.7,a,1,0.7727,0.08917,0.1764,0.243,0.2083,0.3259,3.45,5.2
+17,366,Wirtz,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,8.1,36.4,a,1,1,0.1702,0.1619,0.3145,0.3158,0.06803,4.035,7.2
+17,367,Gakpo,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,7,4.7,a,1,0.2703,0.04298,0.04301,0.085,0.08129,0.04319,1.094,0.6
+17,368,Szoboszlai,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,6.9,17.6,a,1,0.7727,0.08917,0.1764,0.243,0.2083,0.3259,3.45,5.2
 17,369,Ngumoha,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,5.7,0.8,a,1,0.3045,0.05644,0.07422,0.09578,0.07765,0.03851,2.021,3.6
 17,370,Chiesa,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,5.3,0,a,1,0,0,0,0,0,0,0,0
 17,371,Gravenberch,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,5.8,0.7,i,0,0,0,0,0,0,0,0,0
@@ -1084,7 +1084,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,376,Bajcetic,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 17,377,Munoz,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,6.4,0.6,a,1,0.4536,0.07205,0.0482,0.1427,0.1006,0.05418,1.863,3.2
 17,378,McConnell,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,4.3,0.2,a,1,0,0.0002883,0.0002906,0,0,,,0.2
-17,379,Isak,Liverpool,FWD,Hull,False,2026-12-26 17:30:00+00:00,9.3,27,a,1,1,0.3418,0.07279,0.3145,0.5187,0.00352,4.108,2.6
+17,379,Isak,Liverpool,FWD,Hull,False,2026-12-26 17:30:00+00:00,9.3,26.9,a,1,1,0.3418,0.07279,0.3145,0.5187,0.00352,4.108,2.6
 17,380,Ekitiké,Liverpool,FWD,Hull,False,2026-12-26 17:30:00+00:00,7.4,0.1,i,0,0,0,0,0,0,0,0,0
 17,381,Koumas,Liverpool,MID,Hull,False,2026-12-26 17:30:00+00:00,4.9,0,a,1,0,0.01848,0.01307,0,0,0,1.132,1
 17,382,Danns,Liverpool,FWD,Hull,False,2026-12-26 17:30:00+00:00,4.5,0.2,a,1,0,0,0,0,0,,,0
@@ -1097,7 +1097,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,442,Pope,Newcastle United,GKP,Manchester City,True,2026-12-26 20:00:00+00:00,4.8,0.8,a,1,0,0,0,0,0,0,0,0
 17,443,Gillespie,Newcastle United,GKP,Manchester City,True,2026-12-26 20:00:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
 17,444,Jaouen,Newcastle United,GKP,Manchester City,True,2026-12-26 20:00:00+00:00,4.4,0,i,0,0,0,0,0,0,0,0,0
-17,445,Thiaw,Newcastle United,DEF,Manchester City,True,2026-12-26 20:00:00+00:00,4.9,2.1,a,1,0.8358,0.08434,0.02581,0.1496,0.1791,0.5829,3.114,6
+17,445,Thiaw,Newcastle United,DEF,Manchester City,True,2026-12-26 20:00:00+00:00,4.9,2.2,a,1,0.8358,0.08434,0.02581,0.1496,0.1791,0.5829,3.114,6
 17,446,Schär,Newcastle United,DEF,Manchester City,True,2026-12-26 20:00:00+00:00,4.8,0.2,a,1,0.1642,0.009036,0.007534,0.02938,0.02722,0.1817,0.4623,0
 17,447,Botman,Newcastle United,DEF,Manchester City,True,2026-12-26 20:00:00+00:00,5,0.6,a,1,0.06307,0.003407,0.003606,0.01129,0.008805,0.07132,0.3059,0.4
 17,448,Burn,Newcastle United,DEF,Manchester City,True,2026-12-26 20:00:00+00:00,4.8,0.9,a,1,0.9369,0.04681,0.03221,0.1677,0.1562,0.7503,2.884,4
@@ -1114,7 +1114,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,461,Touré,Newcastle United,MID,Manchester City,True,2026-12-26 20:00:00+00:00,5.6,0.1,a,1,0,0.003362,0.003356,0,0,0,0.1791,0.2
 17,462,Steur,Newcastle United,MID,Manchester City,True,2026-12-26 20:00:00+00:00,4.6,0,a,1,0.1061,0.0323,0.01848,0.01898,0.03709,0.019,0.7945,0.2
 17,463,Woltemade,Newcastle United,FWD,Manchester City,True,2026-12-26 20:00:00+00:00,5.9,0.4,u,0,0,0,0,0,0,0,0,0
-17,464,Wissa,Newcastle United,FWD,Manchester City,True,2026-12-26 20:00:00+00:00,5.8,6.1,a,1,0.1691,0.09889,0.02672,0.03027,0.1315,0.000916,1.352,0.6
+17,464,Wissa,Newcastle United,FWD,Manchester City,True,2026-12-26 20:00:00+00:00,5.7,6.1,a,1,0.1691,0.09889,0.02672,0.03027,0.1315,0.000916,1.352,0.6
 17,465,Osula,Newcastle United,FWD,Manchester City,True,2026-12-26 20:00:00+00:00,5.8,0.5,a,1,0.9369,0.3459,0.07871,0.1677,0.5201,0.004712,3.84,2.2
 17,466,Neave,Newcastle United,FWD,Manchester City,True,2026-12-26 20:00:00+00:00,4.5,0.3,u,0,0,0,0,0,0,,,0
 17,559,Bamba,Newcastle United,MID,Manchester City,True,2026-12-26 20:00:00+00:00,4.7,0.1,a,1,0,0.001477,0.001504,0,0,0,0.3403,0.6
@@ -1144,7 +1144,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,396,Vitor Reis,Manchester City,DEF,Newcastle United,False,2026-12-26 20:00:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 17,397,Semenyo,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,8.1,5.3,a,1,0.2121,0.04792,0.03727,0.05533,0.0708,0.03144,1.175,1
 17,398,Foden,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,6.8,1.5,a,1,0.1892,0.08581,0.08922,0.04935,0.1211,0.04283,1.921,0.8
-17,399,Cherki,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,7.5,19.4,a,1,0.1061,0.05521,0.09051,0.02767,0.08817,0.02039,1.323,0.6
+17,399,Cherki,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,7.5,19.3,a,1,0.1061,0.05521,0.09051,0.02767,0.08817,0.02039,1.323,0.6
 17,400,Doku,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,7.4,3.2,a,1,0.7879,0.1175,0.2537,0.2055,0.2786,0.04458,3.665,3.2
 17,402,Rodrigo,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,6.5,0,u,0,0,0,0,0,0,0,0,0
 17,404,Reijnders,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,6,0,u,0,0,0,0,0,0,0,0,0
@@ -1153,7 +1153,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,408,Phillips,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 17,409,Mukasa,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,4.5,0.1,u,0,0,0,0,0,0,,,0
 17,410,Monga,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,4.9,0,u,0,0,0,0,0,0,0,0,0
-17,411,Haaland,Manchester City,FWD,Newcastle United,False,2026-12-26 20:00:00+00:00,15.8,77.9,a,1,1,0.6,0.1529,0.2608,0.8961,0.002102,5.757,6.2
+17,411,Haaland,Manchester City,FWD,Newcastle United,False,2026-12-26 20:00:00+00:00,15.8,78,a,1,1,0.6,0.1529,0.2608,0.8961,0.002102,5.757,6.2
 17,481,Anderson,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,6.2,3.5,a,1,0.9369,0.0781,0.1938,0.2444,0.214,0.8982,3.978,4.8
 17,587,Rulli,Manchester City,GKP,Newcastle United,False,2026-12-26 20:00:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 17,616,Bouaddi,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,5.5,0.3,a,1,0.5176,0.0483,0.06042,0.135,0.08867,0.07949,2.062,2.8
@@ -1162,7 +1162,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,628,Allan,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,6,0,a,1,0,0.007217,0.007701,0,0,0,0.4529,0.4
 17,653,Samba,Manchester City,MID,Newcastle United,False,2026-12-26 20:00:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
 17,91,Pinnock,Coventry,DEF,Chelsea,True,2026-12-27 14:00:00+00:00,4.5,0.1,a,1,1,0.03603,0.03319,0.1046,0.1096,1.154,2.904,2.2
-17,104,Onyeka,Coventry,MID,Chelsea,True,2026-12-27 14:00:00+00:00,4.8,0.1,a,1,0.15,0.01533,0.01987,0.01569,0.0108,,,0.8
+17,104,Onyeka,Coventry,MID,Chelsea,True,2026-12-27 14:00:00+00:00,4.7,0.1,a,1,0.15,0.01533,0.01987,0.01569,0.0108,,,0.8
 17,110,Rushworth,Coventry,GKP,Chelsea,True,2026-12-27 14:00:00+00:00,4.4,0.8,a,1,1,0,0.03579,0.1046,0.5211,0,3.721,2.4
 17,171,Dovin,Coventry,GKP,Chelsea,True,2026-12-27 14:00:00+00:00,4,0.6,u,0,0,0,0,0,0,0,0,0
 17,172,Wilson,Coventry,GKP,Chelsea,True,2026-12-27 14:00:00+00:00,4.4,0.3,a,1,0,0,0,0,0,0,0,0
@@ -1199,7 +1199,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,655,Gboho,Coventry,MID,Chelsea,True,2026-12-27 14:00:00+00:00,5.5,0,a,1,0.4998,0.07015,0.06377,0.05229,0.1159,0.07676,2.149,1.6
 17,656,Mfuni,Coventry,DEF,Chelsea,True,2026-12-27 14:00:00+00:00,4,0.2,a,1,0.8619,0.07476,0.04837,0.09018,0.1501,,,3
 17,28,Martinez,Chelsea,GKP,Coventry,False,2026-12-27 14:00:00+00:00,4.9,3.1,a,1,0.7297,0,0.02605,0.2072,0.1652,0,2.279,2.4
-17,40,Rogers,Chelsea,MID,Coventry,False,2026-12-27 14:00:00+00:00,8,41,a,1,1,0.2939,0.3408,0.284,0.554,0.1148,5.307,4.4
+17,40,Rogers,Chelsea,MID,Coventry,False,2026-12-27 14:00:00+00:00,8,41.1,a,1,1,0.2939,0.3408,0.284,0.554,0.1148,5.307,4.4
 17,101,Henderson,Chelsea,MID,Coventry,False,2026-12-27 14:00:00+00:00,4.9,0.8,a,1,0.6987,0.05492,0.1534,0.1984,0.1616,0.1389,2.481,1
 17,136,Welbeck,Chelsea,FWD,Coventry,False,2026-12-27 14:00:00+00:00,5.7,0.6,a,1,0.2121,0.1956,0.06192,0.06025,0.2716,0.0008535,2.453,1.2
 17,140,Sánchez,Chelsea,GKP,Coventry,False,2026-12-27 14:00:00+00:00,4.9,0.5,u,0,0,0,0,0,0,0,0,0
@@ -1238,7 +1238,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,131,Baleba,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4.8,0.1,i,0,0,0,0,0,0,0,0,0
 17,162,Andrey Santos,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4.6,0.4,a,1,0.4394,0.05304,0.03112,0.08918,0.07883,0.2303,1.624,1.4
 17,325,Darlow,Manchester United,GKP,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
-17,412,Lammens,Manchester United,GKP,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4.7,6.2,a,1,1,0,0.003902,0.203,0.3817,0,3.697,1.6
+17,412,Lammens,Manchester United,GKP,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4.7,6.1,a,1,1,0,0.003902,0.203,0.3817,0,3.697,1.6
 17,413,Bayindir,Manchester United,GKP,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 17,414,Heaton,Manchester United,GKP,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
 17,415,Dorgu,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,5.7,0.3,a,1,0.2761,0.08074,0.06665,0.05605,0.1144,0.08656,1.697,1.2
@@ -1252,10 +1252,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,423,Shaw,Manchester United,DEF,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4.2,2.8,a,1,0.1784,0.006879,0.02164,0.03621,0.03271,0.0559,0.8581,1.8
 17,424,Amass,Manchester United,DEF,Nottingham Forest,True,2026-12-27 16:30:00+00:00,3.9,0.2,a,1,0,0,0,0,0,,,0
 17,425,Fredricson,Manchester United,DEF,Nottingham Forest,True,2026-12-27 16:30:00+00:00,4,0,u,0,0,0,0,0,0,,,0
-17,426,B.Fernandes,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,11.7,21,a,1,0.925,0.2429,0.3698,0.1877,0.5049,0.2263,4.851,5.2
+17,426,B.Fernandes,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,11.7,20.9,a,1,0.925,0.2429,0.3698,0.1877,0.5049,0.2263,4.851,5.2
 17,427,Mbeumo,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,7.6,12.4,a,1,0.5455,0.2351,0.1242,0.1107,0.3429,0.01988,3.478,2.8
 17,428,Cunha,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,7.8,6.4,d,1,0.4074,0.09088,0.1006,0.08269,0.1424,0.06385,2.453,2.5
-17,429,Rashford,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,6.8,0.8,a,1,0,0,0,0,0,,,0.8
+17,429,Rashford,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,6.8,0.9,a,1,0,0,0,0,0,,,0.8
 17,430,Mount,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,5.4,0.1,a,1,0.2871,0.04519,0.05534,0.05828,0.06369,0.1457,1.768,1.6
 17,431,Amad,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,5.7,0.3,a,1,0.5117,0.08315,0.08175,0.1039,0.1503,0.02821,2.117,0.8
 17,432,Mainoo,Manchester United,MID,Nottingham Forest,True,2026-12-27 16:30:00+00:00,5.5,1,a,1,0.5606,0.02566,0.04332,0.1138,0.06605,0.6468,2.206,2.4
@@ -1276,7 +1276,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,469,N.Williams,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,4.8,4.4,a,1,1,0.07285,0.14,0.2222,0.2919,0.2829,3.787,2.2
 17,470,Morato,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 17,471,Milenković,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,5.4,0.7,a,1,0.5464,0.01475,0.01465,0.1214,0.09063,0.3448,1.776,0.4
-17,472,Murillo,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,5.5,2.1,s,0,0,0,0,0,0,0,0,0
+17,472,Murillo,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,5.5,2,s,0,0,0,0,0,0,0,0,0
 17,473,Aina,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,4.1,1.1,a,1,0,0.001626,0.002819,0,0,0,0.2048,0.2
 17,474,Jair Cunha,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,4.4,0.3,a,1,1,0.05199,0.0497,0.2222,0.207,0.3893,3.434,2.6
 17,475,Savona,Nottingham Forest,DEF,Manchester United,False,2026-12-27 16:30:00+00:00,4.5,0,i,0,0,0,0,0,0,0,0,0
@@ -1305,7 +1305,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,3,Meslier,Arsenal,GKP,Crystal Palace,False,2026-12-27 19:00:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 17,4,Gabriel,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,8.3,29.5,a,1,1,0.2344,0.09306,0.3377,0.4875,0.7068,5.909,3.2
 17,5,J.Timber,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.5,1.6,a,1,0.6835,0.105,0.1015,0.2309,0.2995,0.1503,3.434,2
-17,6,Saliba,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.9,1.1,a,1,0.1784,0.01126,0.01425,0.06025,0.05496,0.0755,0.6029,1
+17,6,Saliba,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.9,1.2,a,1,0.1784,0.01126,0.01425,0.06025,0.05496,0.0755,0.6029,1
 17,7,Lewis-Skelly,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.2,0.4,a,1,0.075,0.01366,0.01635,0.02533,0,0.007679,0.892,1
 17,8,Calafiori,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.6,40.4,a,1,0.5966,0.1156,0.07464,0.2015,0.2749,0.04108,3.117,1.6
 17,9,Hincapie,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.2,0.7,a,1,0.1784,0.01344,0.04816,0.06025,0.06757,0.1183,1.453,1
@@ -1314,7 +1314,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,12,Saka,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,9.4,4.6,i,1,0.06307,0.03031,0.02203,0.0213,0.04958,0.01782,0.4325,0
 17,13,Rice,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,7.4,11.8,a,1,0.6716,0.0714,0.2285,0.2268,0.2063,0.3942,3.265,2.6
 17,14,Eze,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.2,1.2,a,1,0.5917,0.1486,0.09499,0.1998,0.2285,0.03975,2.998,5
-17,15,Ødegaard,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.6,15.5,a,1,0.85,0.1805,0.3599,0.2871,0.4095,0.08204,4.611,5
+17,15,Ødegaard,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.6,15.8,a,1,0.85,0.1805,0.3599,0.2871,0.4095,0.08204,4.611,5
 17,16,Madueke,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.2,0.9,a,1,0.9369,0.1404,0.299,0.3164,0.3383,0.06104,3.973,3.4
 17,17,Merino,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.6,0.3,a,1,0.2534,0.1642,0.08613,0.08558,0.2117,0.03027,2.51,1.6
 17,18,Martinelli,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.3,0.1,u,0,0,0,0,0,0,0,0,0
@@ -1324,9 +1324,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,23,Fábio Vieira,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 17,24,Nelson,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 17,25,Gyökeres,Arsenal,FWD,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.9,2.8,a,1,0.2534,0.2143,0.114,0.08558,0.3139,0.001115,2.641,1
-17,26,Havertz,Arsenal,FWD,Crystal Palace,False,2026-12-27 19:00:00+00:00,7.4,5.8,a,1,0.7466,0.3584,0.1207,0.2522,0.5414,0.003004,4.087,4.4
+17,26,Havertz,Arsenal,FWD,Crystal Palace,False,2026-12-27 19:00:00+00:00,7.4,5.9,a,1,0.7466,0.3584,0.1207,0.2522,0.5414,0.003004,4.087,4.4
 17,27,G.Jesus,Arsenal,FWD,Crystal Palace,False,2026-12-27 19:00:00+00:00,5.9,0.1,u,0,0,0,0,0,0,0,0,0
-17,31,Konsa,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,4.7,19.1,a,1,0.8216,0.06718,0.02983,0.2775,0.2429,0.3874,3.4,1
+17,31,Konsa,Arsenal,DEF,Crystal Palace,False,2026-12-27 19:00:00+00:00,4.6,18.9,a,1,0.8216,0.06718,0.02983,0.2775,0.2429,0.3874,3.4,1
 17,452,Bruno G.,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,6.7,1.8,a,1,0.925,0.1955,0.1619,0.3124,0.3402,0.3178,4.03,3.6
 17,557,Tzolis,Arsenal,MID,Crystal Palace,False,2026-12-27 19:00:00+00:00,6,3.4,a,1,0.1953,0.03738,0.08631,0.06595,0.06901,0.02332,1.449,2.4
 17,42,Guessand,Crystal Palace,MID,Arsenal,True,2026-12-27 19:00:00+00:00,5.3,0,a,1,0.15,0.0185,0.01611,0.01568,0.02931,0.0615,0.6735,1
@@ -1335,7 +1335,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,199,Benitez,Crystal Palace,GKP,Arsenal,True,2026-12-27 19:00:00+00:00,4.4,0.1,a,1,0.1381,0,0.0007658,0.01443,0.02997,0,0.2578,0
 17,202,Richards,Crystal Palace,DEF,Arsenal,True,2026-12-27 19:00:00+00:00,4.8,0.5,a,1,1,0.03529,0.0178,0.1045,0.09785,1.065,2.786,2.2
 17,203,Canvot,Crystal Palace,DEF,Arsenal,True,2026-12-27 19:00:00+00:00,4.7,0.1,a,1,0.6178,0.02637,0.01428,0.06458,0.06423,0.5751,1.607,1.6
-17,204,Mitchell,Crystal Palace,DEF,Arsenal,True,2026-12-27 19:00:00+00:00,4.3,3,d,1,0.6095,0.03652,0.05238,0.06371,0.09969,0.2179,1.723,0.4
+17,204,Mitchell,Crystal Palace,DEF,Arsenal,True,2026-12-27 19:00:00+00:00,4.2,3,d,1,0.6095,0.03652,0.05238,0.06371,0.09969,0.2179,1.723,0.4
 17,205,Sosa,Crystal Palace,DEF,Arsenal,True,2026-12-27 19:00:00+00:00,4.5,0,u,0,0,0,0,0,0,,,0
 17,206,Chadi Riad,Crystal Palace,DEF,Arsenal,True,2026-12-27 19:00:00+00:00,4.3,0,i,0,0,0,0,0,0,0,0,0
 17,207,Mingueza,Crystal Palace,DEF,Arsenal,True,2026-12-27 19:00:00+00:00,4.2,0,d,1,0.4682,0.02448,0.027,0.04894,0.0648,0.1263,1.12,1.2
@@ -1388,7 +1388,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,292,Ömür,Hull,MID,Leeds,True,2026-12-29 19:30:00+00:00,4.8,0,a,1,0,0,0,0,0,0,0,0
 18,293,Kamara,Hull,MID,Leeds,True,2026-12-29 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,294,Zambrano,Hull,MID,Leeds,True,2026-12-29 19:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
-18,295,McBurnie,Hull,FWD,Leeds,True,2026-12-29 19:30:00+00:00,5.6,3.5,d,1,0.7879,0.2119,0.09543,0.2668,0.34,0.003467,2.875,5.2
+18,295,McBurnie,Hull,FWD,Leeds,True,2026-12-29 19:30:00+00:00,5.6,3.4,d,1,0.7879,0.2119,0.09543,0.2668,0.34,0.003467,2.875,5.2
 18,296,Akintola,Hull,MID,Leeds,True,2026-12-29 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,297,Gyabi,Hull,MID,Leeds,True,2026-12-29 19:30:00+00:00,4.4,0,d,1,0,0,0,0,0,,,0
 18,298,Destan,Hull,FWD,Leeds,True,2026-12-29 19:30:00+00:00,4.5,0.1,u,0,0,0,0,0,0,0,0,0
@@ -1414,9 +1414,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,329,Rodon,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.2,0.4,a,1,0.1784,0.007133,0.005393,0.05611,0.03641,0.09869,0.9421,0.4
 18,330,Bogle,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.9,11.8,a,1,0.8216,0.06027,0.06617,0.2584,0.2505,0.09437,2.943,3.4
 18,331,Gudmundsson,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.5,0.2,a,1,0.7155,0.01462,0.05993,0.2251,0.1796,0.09588,2.534,4.4
-18,332,Justin,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.6,3.2,a,1,0.8216,0.05549,0.103,0.2584,0.2676,0.4303,3.676,3.4
+18,332,Justin,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.6,3.3,a,1,0.8216,0.05549,0.103,0.2584,0.2676,0.4303,3.676,3.4
 18,333,Bornauw,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-18,334,Muharemović,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,5.3,12.8,a,1,1,0.05607,0.1054,0.3145,0.3054,1.154,5.017,4.6
+18,334,Muharemović,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,5.4,12.9,a,1,1,0.05607,0.1054,0.3145,0.3054,1.154,5.017,4.6
 18,335,Stach,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5.9,1.3,a,1,0.06307,0.03233,0.05134,0.01984,0.02298,0.04583,1.361,0.8
 18,336,Okafor,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5.7,1.2,i,0,0,0,0,0,0,0,0,0
 18,337,Aaronson,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -1426,12 +1426,12 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,342,Harrison,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,343,James,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,4.9,0.1,a,1,0.08919,0.01692,0.01358,0.02806,0.02068,0.01743,0.5483,0.2
 18,344,Gruev,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5,0,a,1,0,7.039e-05,0.0001295,0,0,0,0.1068,0.2
-18,345,Tanaka,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,4.9,0.3,a,1,0.8216,0.0703,0.07943,0.2584,0.1393,0.2496,3.059,2.2
-18,346,Calvert-Lewin,Leeds,FWD,Hull,False,2026-12-29 19:30:00+00:00,6.4,26.6,a,1,1,0.3606,0.04132,0.3145,0.5361,0.0022,4.104,6.6
+18,345,Tanaka,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,4.9,0.3,a,1,0.8216,0.0703,0.07943,0.2584,0.1392,0.2496,3.059,2.2
+18,346,Calvert-Lewin,Leeds,FWD,Hull,False,2026-12-29 19:30:00+00:00,6.4,26.7,a,1,1,0.3605,0.04132,0.3145,0.5361,0.0022,4.104,6.6
 18,347,Nmecha,Leeds,FWD,Hull,False,2026-12-29 19:30:00+00:00,5.2,0.3,a,1,0.1061,0.08662,0.04632,0.03336,0.1146,0.0008786,1.581,1.4
 18,348,Piroe,Leeds,FWD,Hull,False,2026-12-29 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,349,Mateo Joseph,Leeds,FWD,Hull,False,2026-12-29 19:30:00+00:00,4.4,0,i,0,0,0,0,0,0,,,0
-18,385,Trafford,Leeds,GKP,Hull,False,2026-12-29 19:30:00+00:00,5.2,10.4,a,1,1,0,0.003096,0.3145,0.1337,0,3.265,4.6
+18,385,Trafford,Leeds,GKP,Hull,False,2026-12-29 19:30:00+00:00,5.2,10.5,a,1,1,0,0.003096,0.3145,0.1337,0,3.265,4.6
 18,598,Elvedi,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.5,0.4,a,1,0.925,0.0462,0.07492,0.291,0.2609,0.8998,4.27,5.4
 18,603,Lienou,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4,0.1,a,1,0,0,0,0,0,,,0
 18,604,Cresswell,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,,,0
@@ -1439,7 +1439,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,629,Zetterer,Leeds,GKP,Hull,False,2026-12-29 19:30:00+00:00,4,0.6,a,1,0,0,0,0,0,0,0,0
 18,641,Bard,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.5,0,a,1,0.1784,0.01198,0.01553,0.05611,0.04475,0.1613,1.202,1
 18,648,Bahoya,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,4.8,0,a,1,0,0.0006446,0.0006736,0,0,0,0.09444,0
-18,112,Van Hecke,Tottenham,DEF,Brighton,True,2026-12-29 19:30:00+00:00,5.3,24,d,1,0.8216,0.09942,0.0336,0.236,0.2486,0.5466,3.72,2.2
+18,112,Van Hecke,Tottenham,DEF,Brighton,True,2026-12-29 19:30:00+00:00,5.3,23.7,d,1,0.8216,0.09942,0.0336,0.236,0.2486,0.5466,3.72,2.2
 18,147,Tosin,Tottenham,DEF,Brighton,True,2026-12-29 19:30:00+00:00,4.3,0.1,d,1,0.06307,0.001259,0.002507,0.01811,0.01304,0.03883,0.2462,0
 18,401,Marmoush,Tottenham,FWD,Brighton,True,2026-12-29 19:30:00+00:00,7,1.7,a,1,0.6617,0.1273,0.07433,0.1901,0.2043,0.003006,2.601,2
 18,403,Sávio,Tottenham,MID,Brighton,True,2026-12-29 19:30:00+00:00,6.4,0.3,i,0,0,0,0,0,0,0,0,0
@@ -1493,10 +1493,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,121,Mitoma,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5.9,0,i,0,0,0,0,0,0,0,0,0
 18,122,Minteh,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5.8,0,a,1,0,0.01666,0.02305,0,0.0006584,0,0.7475,0.6
 18,123,Hinshelwood,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5.8,0.5,a,1,0.1784,0.08237,0.03107,0.05309,0.08674,0.02468,1.698,1.4
-18,124,Groß,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,6.3,48.3,a,1,1,0.09087,0.2106,0.2976,0.2418,0.1952,3.668,4.4
+18,124,Groß,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,6.3,48.4,a,1,1,0.09087,0.2106,0.2976,0.2418,0.1952,3.668,4.4
 18,125,Georginio,Brighton,FWD,Tottenham,False,2026-12-29 19:30:00+00:00,5.2,0.3,a,1,0.4883,0.0773,0.1475,0.1453,0.1458,0.03267,2.418,1.6
 18,126,O'Riley,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5.4,0.1,a,1,0,0,0,0,0,0,0,0
-18,127,Gomez,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5,4.2,a,1,1,0.136,0.09435,0.2976,0.2422,0.2833,3.786,4.4
+18,127,Gomez,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5,4.3,a,1,1,0.136,0.09435,0.2976,0.2422,0.2833,3.786,4.4
 18,128,Buonanotte,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 18,129,Ayari,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5.3,1.8,a,1,0.8216,0.09693,0.05744,0.2445,0.1621,0.1997,3.085,2
 18,130,Wieffer,Brighton,DEF,Tottenham,False,2026-12-29 19:30:00+00:00,4.8,0.1,a,1,0,0.008143,0.01151,0,0.00781,0,0.2804,0.8
@@ -1508,10 +1508,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,138,Kostoulas,Brighton,FWD,Tottenham,False,2026-12-29 19:30:00+00:00,5.4,5.2,a,1,0.5117,0.1447,0.05564,0.1523,0.2155,0.002771,2.326,2.4
 18,139,Ferguson,Brighton,FWD,Tottenham,False,2026-12-29 19:30:00+00:00,4.9,0,i,0,0,0,0,0,0,,,0
 18,328,Struijk,Brighton,DEF,Tottenham,False,2026-12-29 19:30:00+00:00,4.9,0.1,a,1,0.3905,0.02892,0.01784,0.1162,0.1021,0.2595,1.658,3
-18,504,Vuskovic,Brighton,DEF,Tottenham,False,2026-12-29 19:30:00+00:00,5.5,13.5,a,1,0.85,0.09726,0.02501,0.253,0.2508,,,3.8
+18,504,Vuskovic,Brighton,DEF,Tottenham,False,2026-12-29 19:30:00+00:00,5.5,13.6,a,1,0.85,0.09726,0.02501,0.253,0.2508,,,3.8
 18,594,David,Brighton,FWD,Tottenham,False,2026-12-29 19:30:00+00:00,5.9,0.2,a,1,0,0,0,0,0,0,0,0
 18,600,Osman,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,4.9,0,a,1,0,0.002783,0.002471,0,0,0,0.2975,0.4
-18,605,Yalcouyé,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,4.3,1.5,i,0,0,0,0,0,0,,,0
+18,605,Yalcouyé,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,4.3,1.4,i,0,0,0,0,0,0,,,0
 18,614,Hadjam,Brighton,DEF,Tottenham,False,2026-12-29 19:30:00+00:00,4.5,0,a,1,0,0.01614,0.007382,0,0.007978,0,0.4109,0.4
 18,624,Cozier-Duberry,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,639,Andrés,Brighton,MID,Tottenham,False,2026-12-29 19:30:00+00:00,5.5,0,a,1,0.8189,0.08005,0.04919,0.2437,0.1371,0.2289,2.38,2
@@ -1559,7 +1559,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,396,Vitor Reis,Manchester City,DEF,Everton,False,2026-12-29 20:15:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 18,397,Semenyo,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,8.1,5.3,a,1,0.2121,0.05031,0.03913,0.05894,0.0745,0.03144,1.2,1
 18,398,Foden,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,6.8,1.5,a,1,0.1892,0.09008,0.09366,0.05257,0.1284,0.04283,1.966,0.8
-18,399,Cherki,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,7.5,19.4,a,1,0.1061,0.05797,0.09503,0.02947,0.09364,0.02039,1.358,0.6
+18,399,Cherki,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,7.5,19.3,a,1,0.1061,0.05797,0.09503,0.02947,0.09364,0.02039,1.358,0.6
 18,400,Doku,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,7.4,3.2,a,1,0.7879,0.1234,0.2663,0.2189,0.2913,0.04458,3.758,3.2
 18,402,Rodrigo,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,6.5,0,u,0,0,0,0,0,0,0,0,0
 18,404,Reijnders,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,6,0,u,0,0,0,0,0,0,0,0,0
@@ -1568,7 +1568,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,408,Phillips,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 18,409,Mukasa,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,4.5,0.1,u,0,0,0,0,0,0,,,0
 18,410,Monga,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,4.9,0,u,0,0,0,0,0,0,0,0,0
-18,411,Haaland,Manchester City,FWD,Everton,False,2026-12-29 20:15:00+00:00,15.8,77.9,a,1,1,0.6299,0.1605,0.2778,0.9398,0.002102,5.943,6.2
+18,411,Haaland,Manchester City,FWD,Everton,False,2026-12-29 20:15:00+00:00,15.8,78,a,1,1,0.6299,0.1605,0.2778,0.9398,0.002102,5.943,6.2
 18,481,Anderson,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,6.2,3.5,a,1,0.9369,0.08199,0.2034,0.2603,0.2229,0.8982,4.051,4.8
 18,587,Rulli,Manchester City,GKP,Everton,False,2026-12-29 20:15:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 18,616,Bouaddi,Manchester City,MID,Everton,False,2026-12-29 20:15:00+00:00,5.5,0.3,a,1,0.5176,0.0507,0.06343,0.1438,0.09279,0.07949,2.096,2.8
@@ -1583,7 +1583,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,469,N.Williams,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,4.8,4.4,a,1,1,0.05971,0.1147,0.2519,0.2785,0.2829,3.791,2.2
 18,470,Morato,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,471,Milenković,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,5.4,0.7,a,1,0.5464,0.01209,0.01201,0.1376,0.09574,0.3448,1.855,0.4
-18,472,Murillo,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,5.5,2.1,s,1,1,0.05774,0.03518,0.2519,0.22,1.074,4.097,0
+18,472,Murillo,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,5.5,2,s,1,1,0.05774,0.03518,0.2519,0.22,1.074,4.097,0
 18,473,Aina,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,4.1,1.1,a,1,0,0.001333,0.002311,0,0,0,0.2049,0.2
 18,474,Jair Cunha,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,4.4,0.3,a,1,1,0.04262,0.04073,0.2519,0.2089,0.3893,3.53,2.6
 18,475,Savona,Nottingham Forest,DEF,Newcastle United,False,2026-12-30 19:30:00+00:00,4.5,0,i,0,0,0,0,0,0,0,0,0
@@ -1611,7 +1611,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,442,Pope,Newcastle United,GKP,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.8,0.8,a,1,0,0,0,0,0,0,0,0
 18,443,Gillespie,Newcastle United,GKP,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
 18,444,Jaouen,Newcastle United,GKP,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.4,0,i,0,0,0,0,0,0,0,0,0
-18,445,Thiaw,Newcastle United,DEF,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.9,2.1,a,1,0.8358,0.08653,0.02648,0.2262,0.2272,0.5829,3.647,6
+18,445,Thiaw,Newcastle United,DEF,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.9,2.2,a,1,0.8358,0.08653,0.02648,0.2262,0.2272,0.5829,3.647,6
 18,446,Schär,Newcastle United,DEF,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.8,0.2,a,1,0.1642,0.009271,0.007729,0.04443,0.03652,0.1817,0.5672,0
 18,447,Botman,Newcastle United,DEF,Nottingham Forest,True,2026-12-30 19:30:00+00:00,5,0.6,a,1,0.06307,0.003496,0.003699,0.01707,0.01239,0.07132,0.3461,0.4
 18,448,Burn,Newcastle United,DEF,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.8,0.9,a,1,0.9369,0.04803,0.03304,0.2535,0.209,0.7503,3.475,4
@@ -1628,7 +1628,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,461,Touré,Newcastle United,MID,Nottingham Forest,True,2026-12-30 19:30:00+00:00,5.6,0.1,a,1,0,0.003449,0.003443,0,0,0,0.1798,0.2
 18,462,Steur,Newcastle United,MID,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.6,0,a,1,0.1061,0.03314,0.01896,0.0287,0.03804,0.019,0.8108,0.2
 18,463,Woltemade,Newcastle United,FWD,Nottingham Forest,True,2026-12-30 19:30:00+00:00,5.9,0.4,u,0,0,0,0,0,0,0,0,0
-18,464,Wissa,Newcastle United,FWD,Nottingham Forest,True,2026-12-30 19:30:00+00:00,5.8,6.1,a,1,0.1691,0.1015,0.02742,0.04577,0.1355,0.000916,1.368,0.6
+18,464,Wissa,Newcastle United,FWD,Nottingham Forest,True,2026-12-30 19:30:00+00:00,5.7,6.1,a,1,0.1691,0.1015,0.02742,0.04577,0.1355,0.000916,1.368,0.6
 18,465,Osula,Newcastle United,FWD,Nottingham Forest,True,2026-12-30 19:30:00+00:00,5.8,0.5,a,1,0.9369,0.3548,0.08075,0.2535,0.5347,0.004712,3.897,2.2
 18,466,Neave,Newcastle United,FWD,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.5,0.3,u,0,0,0,0,0,0,,,0
 18,559,Bamba,Newcastle United,MID,Nottingham Forest,True,2026-12-30 19:30:00+00:00,4.7,0.1,a,1,0,0.001515,0.001543,0,0,0,0.3406,0.6
@@ -1680,7 +1680,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,131,Baleba,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,4.8,0.1,i,0,0,0,0,0,0,0,0,0
 18,162,Andrey Santos,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,4.6,0.4,a,1,0.4394,0.05621,0.03297,0.1337,0.0822,0.2303,1.693,1.4
 18,325,Darlow,Manchester United,GKP,Sunderland,True,2026-12-30 19:30:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
-18,412,Lammens,Manchester United,GKP,Sunderland,True,2026-12-30 19:30:00+00:00,4.7,6.2,a,1,1,0,0.004135,0.3042,0.3271,0,3.885,1.6
+18,412,Lammens,Manchester United,GKP,Sunderland,True,2026-12-30 19:30:00+00:00,4.7,6.1,a,1,1,0,0.004135,0.3042,0.3271,0,3.885,1.6
 18,413,Bayindir,Manchester United,GKP,Sunderland,True,2026-12-30 19:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 18,414,Heaton,Manchester United,GKP,Sunderland,True,2026-12-30 19:30:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
 18,415,Dorgu,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,5.7,0.3,a,1,0.2761,0.08556,0.07062,0.084,0.1214,0.08656,1.768,1.2
@@ -1694,10 +1694,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,423,Shaw,Manchester United,DEF,Sunderland,True,2026-12-30 19:30:00+00:00,4.2,2.8,a,1,0.1784,0.007289,0.02293,0.05426,0.04476,0.0559,1.017,1.8
 18,424,Amass,Manchester United,DEF,Sunderland,True,2026-12-30 19:30:00+00:00,3.9,0.2,a,1,0,0,0,0,0,,,0
 18,425,Fredricson,Manchester United,DEF,Sunderland,True,2026-12-30 19:30:00+00:00,4,0,u,0,0,0,0,0,0,,,0
-18,426,B.Fernandes,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,11.7,21,a,1,0.925,0.2574,0.3919,0.2814,0.5302,0.2263,5.109,5.2
+18,426,B.Fernandes,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,11.7,20.9,a,1,0.925,0.2574,0.3919,0.2814,0.5302,0.2263,5.109,5.2
 18,427,Mbeumo,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,7.6,12.4,a,1,0.5455,0.2491,0.1316,0.1659,0.3619,0.01988,3.644,2.8
 18,428,Cunha,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,7.8,6.4,d,1,0.4074,0.09631,0.1066,0.1239,0.1506,0.06385,2.547,2.5
-18,429,Rashford,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,6.8,0.8,a,1,0,0,0,0,0,,,0.8
+18,429,Rashford,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,6.8,0.9,a,1,0,0,0,0,0,,,0.8
 18,430,Mount,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,5.4,0.1,a,1,0.2871,0.04789,0.05864,0.08735,0.06767,0.1457,1.825,1.6
 18,431,Amad,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,5.7,0.3,a,1,0.5117,0.08811,0.08663,0.1557,0.1571,0.02821,2.215,0.8
 18,432,Mainoo,Manchester United,MID,Sunderland,True,2026-12-30 19:30:00+00:00,5.5,1,a,1,0.5606,0.02719,0.04591,0.1705,0.06737,0.6468,2.28,2.4
@@ -1716,7 +1716,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,3,Meslier,Arsenal,GKP,Fulham,False,2026-12-30 19:30:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 18,4,Gabriel,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,8.3,29.5,a,1,1,0.1684,0.06686,0.3738,0.4248,0.7068,5.561,3.2
 18,5,J.Timber,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,6.5,1.6,a,1,0.6835,0.07548,0.07294,0.2555,0.2644,0.1503,3.268,2
-18,6,Saliba,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,5.9,1.1,a,1,0.1784,0.008093,0.01024,0.06668,0.05278,0.0755,0.6032,1
+18,6,Saliba,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,5.9,1.2,a,1,0.1784,0.008093,0.01024,0.06668,0.05278,0.0755,0.6032,1
 18,7,Lewis-Skelly,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,5.2,0.4,a,1,0.075,0.009818,0.01175,0.02803,0,0.007679,0.8617,1
 18,8,Calafiori,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,5.6,40.4,a,1,0.5966,0.08304,0.05363,0.223,0.2404,0.04108,2.937,1.6
 18,9,Hincapie,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,5.2,0.7,a,1,0.1784,0.009657,0.0346,0.06668,0.05799,0.1183,1.421,1
@@ -1725,7 +1725,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,12,Saka,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,9.4,4.6,i,1,0.06307,0.02178,0.01583,0.02357,0.03606,0.01782,0.36,0
 18,13,Rice,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,7.4,11.8,a,1,0.6716,0.0513,0.1642,0.251,0.1503,0.3942,2.94,2.6
 18,14,Eze,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,6.2,1.2,a,1,0.5917,0.1067,0.06825,0.2212,0.1636,0.03975,2.665,5
-18,15,Ødegaard,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,6.6,15.5,a,1,0.85,0.1297,0.2586,0.3177,0.298,0.08204,3.972,5
+18,15,Ødegaard,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,6.6,15.8,a,1,0.85,0.1297,0.2586,0.3177,0.298,0.08204,3.972,5
 18,16,Madueke,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,6.2,0.9,a,1,0.9369,0.1009,0.2148,0.3502,0.2487,0.06104,3.467,3.4
 18,17,Merino,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,5.6,0.3,a,1,0.2534,0.118,0.06189,0.09471,0.143,0.03027,2.147,1.6
 18,18,Martinelli,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,6.3,0.1,u,0,0,0,0,0,0,0,0,0
@@ -1735,15 +1735,15 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,23,Fábio Vieira,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 18,24,Nelson,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 18,25,Gyökeres,Arsenal,FWD,Fulham,False,2026-12-30 19:30:00+00:00,6.9,2.8,a,1,0.2534,0.1539,0.08191,0.09471,0.222,0.001115,2.212,1
-18,26,Havertz,Arsenal,FWD,Fulham,False,2026-12-30 19:30:00+00:00,7.4,5.8,a,1,0.7466,0.2575,0.08673,0.2791,0.3933,0.003004,3.433,4.4
+18,26,Havertz,Arsenal,FWD,Fulham,False,2026-12-30 19:30:00+00:00,7.4,5.9,a,1,0.7466,0.2575,0.08673,0.2791,0.3933,0.003004,3.433,4.4
 18,27,G.Jesus,Arsenal,FWD,Fulham,False,2026-12-30 19:30:00+00:00,5.9,0.1,u,0,0,0,0,0,0,0,0,0
-18,31,Konsa,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,4.7,19.1,a,1,0.8216,0.04827,0.02143,0.3071,0.2357,0.3874,3.409,1
+18,31,Konsa,Arsenal,DEF,Fulham,False,2026-12-30 19:30:00+00:00,4.6,18.9,a,1,0.8216,0.04827,0.02143,0.3071,0.2357,0.3874,3.409,1
 18,452,Bruno G.,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,6.7,1.8,a,1,0.925,0.1405,0.1163,0.3457,0.2498,0.3178,3.561,3.6
 18,557,Tzolis,Arsenal,MID,Fulham,False,2026-12-30 19:30:00+00:00,6,3.4,a,1,0.1953,0.02686,0.06202,0.07299,0.04433,0.02332,1.306,2.4
 18,57,Petrović,Bournemouth,GKP,Crystal Palace,False,2026-12-30 19:30:00+00:00,4.5,3.7,a,1,1,0,0.002239,0.2369,0.09411,0,2.837,3.4
 18,58,Forster,Bournemouth,GKP,Crystal Palace,False,2026-12-30 19:30:00+00:00,3.9,2.9,a,1,0,0,0,0,0,0,0,0
 18,59,Dennis,Bournemouth,GKP,Crystal Palace,False,2026-12-30 19:30:00+00:00,4,0.1,u,0,0,0,0,0,0,0,0,0
-18,60,Hill,Bournemouth,DEF,Crystal Palace,False,2026-12-30 19:30:00+00:00,5.9,10.5,a,1,1,0.03531,0.1009,0.2369,0.2355,1.18,4.393,7
+18,60,Hill,Bournemouth,DEF,Crystal Palace,False,2026-12-30 19:30:00+00:00,5.9,10.7,a,1,1,0.03531,0.1009,0.2369,0.2355,1.18,4.393,7
 18,61,Truffert,Bournemouth,DEF,Crystal Palace,False,2026-12-30 19:30:00+00:00,5.4,3.4,a,1,1,0.05508,0.1878,0.2369,0.3169,0.4338,3.779,2.6
 18,62,Diakité,Bournemouth,DEF,Crystal Palace,False,2026-12-30 19:30:00+00:00,4.9,0.1,a,1,0,0.00151,0.002394,0,0,0,0.6044,0.4
 18,63,Milosavljević,Bournemouth,DEF,Crystal Palace,False,2026-12-30 19:30:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
@@ -1762,7 +1762,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,76,Tóth.A,Bournemouth,MID,Crystal Palace,False,2026-12-30 19:30:00+00:00,4.8,0,i,0,0,0,0,0,0,,,0
 18,77,Adli,Bournemouth,MID,Crystal Palace,False,2026-12-30 19:30:00+00:00,4.8,0,a,1,0.1784,0.06848,0.03341,0.04225,0.07762,0.04627,1.511,1
 18,78,Kroupi.Jr,Bournemouth,MID,Crystal Palace,False,2026-12-30 19:30:00+00:00,7.3,0.8,a,1,0.1784,0.1542,0.07521,0.04225,0.192,0.01278,2.209,1.2
-18,79,Evanilson,Bournemouth,FWD,Crystal Palace,False,2026-12-30 19:30:00+00:00,6.7,31,a,1,1,0.3842,0.1722,0.2369,0.6026,0.0022,4.658,3.8
+18,79,Evanilson,Bournemouth,FWD,Crystal Palace,False,2026-12-30 19:30:00+00:00,6.7,31.1,a,1,1,0.3842,0.1722,0.2369,0.6026,0.0022,4.658,3.8
 18,80,Enes Ünal,Bournemouth,FWD,Crystal Palace,False,2026-12-30 19:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 18,81,Rodríguez,Bournemouth,FWD,Crystal Palace,False,2026-12-30 19:30:00+00:00,6,0.2,a,1,0,0.02474,0.00927,0,0.02106,0,0.7346,0.4
 18,566,Silva,Bournemouth,DEF,Crystal Palace,False,2026-12-30 19:30:00+00:00,5.2,6.4,a,1,1,0.1528,0.03213,0.2369,0.3033,1.272,4.883,4.8
@@ -1805,7 +1805,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,199,Benitez,Crystal Palace,GKP,Bournemouth,True,2026-12-30 19:30:00+00:00,4.4,0.1,a,1,0.1381,0,0.001016,0.01845,0.02649,0,0.2843,0
 18,202,Richards,Crystal Palace,DEF,Bournemouth,True,2026-12-30 19:30:00+00:00,4.8,0.5,a,1,1,0.04683,0.02363,0.1336,0.1307,1.065,3.143,2.2
 18,203,Canvot,Crystal Palace,DEF,Bournemouth,True,2026-12-30 19:30:00+00:00,4.7,0.1,a,1,0.6178,0.03499,0.01895,0.08255,0.08679,0.5751,1.845,1.6
-18,204,Mitchell,Crystal Palace,DEF,Bournemouth,True,2026-12-30 19:30:00+00:00,4.3,3,d,1,0.6095,0.04846,0.0695,0.08144,0.1343,0.2179,2.037,0.4
+18,204,Mitchell,Crystal Palace,DEF,Bournemouth,True,2026-12-30 19:30:00+00:00,4.2,3,d,1,0.6095,0.04846,0.0695,0.08144,0.1343,0.2179,2.037,0.4
 18,205,Sosa,Crystal Palace,DEF,Bournemouth,True,2026-12-30 19:30:00+00:00,4.5,0,u,0,0,0,0,0,0,,,0
 18,206,Chadi Riad,Crystal Palace,DEF,Bournemouth,True,2026-12-30 19:30:00+00:00,4.3,0,i,0,0,0,0,0,0,0,0,0
 18,207,Mingueza,Crystal Palace,DEF,Bournemouth,True,2026-12-30 19:30:00+00:00,4.2,0,d,1,0.4682,0.03248,0.03583,0.06257,0.08712,0.1263,1.331,1.2
@@ -1839,14 +1839,14 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,83,Valdimarsson,Brentford,GKP,Coventry,False,2026-12-30 19:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
 18,84,Collins,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,5.4,0.7,i,1,0,0.00654,0.006065,0,0.008208,0,0.1575,0
 18,85,Van den Berg,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.9,0.3,a,1,1,0.1164,0.1214,0.3822,0.4169,0.6007,5.352,5
-18,86,Lewis-Potter,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.6,3.1,a,1,0.8939,0.1771,0.174,0.3417,0.3196,0.03769,4,6.4
+18,86,Lewis-Potter,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.6,3.2,a,1,0.8939,0.1771,0.174,0.3417,0.3196,0.03769,4,6.4
 18,87,Ajer,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.7,6.1,d,1,1,0.07627,0.06682,0.3822,0.3383,0.8535,5.005,3.6
 18,88,Kayode,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.5,6.7,a,1,1,0.07723,0.13,0.3822,0.3841,0.1976,4.609,5
 18,89,Henry,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.3,0.1,i,0,0,0,0,0,0,0,0,0
 18,90,Hickey,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.4,0,i,1,0.075,0.01073,0.01154,0.02867,0.02865,0.0231,0.56,0
 18,92,Ji-soo,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 18,93,Schuster,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-18,94,Schade,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.8,7.5,a,1,0.4487,0.2405,0.1029,0.1715,0.3286,0.01786,3.309,2
+18,94,Schade,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.8,7.4,a,1,0.4487,0.2405,0.1029,0.1715,0.3286,0.01786,3.309,2
 18,95,O.Dango,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,6.3,2.3,a,1,0.8309,0.3173,0.2812,0.3176,0.538,0.1161,5.233,7
 18,96,Damsgaard,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.2,0.3,a,1,0.6667,0.1013,0.2656,0.2548,0.257,0.2246,3.6,2.6
 18,97,Jensen,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.4,0.1,a,1,0.1642,0.02871,0.1003,0.06276,0.0441,0.04386,1.759,1.6
@@ -1865,7 +1865,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,660,Fredrick,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4,0,a,1,0,0,0,0,0,,,0
 18,661,Balcombe,Brentford,GKP,Coventry,False,2026-12-30 19:30:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
 18,91,Pinnock,Coventry,DEF,Brentford,True,2026-12-30 19:30:00+00:00,4.5,0.1,a,1,1,0.02753,0.02536,0.1043,0.09539,1.154,2.813,2.2
-18,104,Onyeka,Coventry,MID,Brentford,True,2026-12-30 19:30:00+00:00,4.8,0.1,a,1,0.15,0.01171,0.01518,0.01565,0.004128,,,0.8
+18,104,Onyeka,Coventry,MID,Brentford,True,2026-12-30 19:30:00+00:00,4.7,0.1,a,1,0.15,0.01171,0.01518,0.01565,0.004128,,,0.8
 18,110,Rushworth,Coventry,GKP,Brentford,True,2026-12-30 19:30:00+00:00,4.4,0.8,a,1,1,0,0.02734,0.1043,0.5163,0,3.69,2.4
 18,171,Dovin,Coventry,GKP,Brentford,True,2026-12-30 19:30:00+00:00,4,0.6,u,0,0,0,0,0,0,0,0,0
 18,172,Wilson,Coventry,GKP,Brentford,True,2026-12-30 19:30:00+00:00,4.4,0.3,a,1,0,0,0,0,0,0,0,0
@@ -1920,13 +1920,13 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,49,Iling Jr,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 18,50,Burrowes,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,4.3,0.4,a,1,0,0,0,0,0,,,0
 18,51,George Hemmings,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,4.2,0.6,a,1,0,0.003372,0.004317,0,0.0007053,,,0
-18,52,Alysson,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,5,1.8,a,1,0.4714,0.1106,0.1073,0.08621,0.1755,,,6
+18,52,Alysson,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,5,1.9,a,1,0.4714,0.1106,0.1073,0.08621,0.1755,,,6
 18,53,Manzambi,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,6.3,8.7,a,1,0.6617,0.2274,0.1812,0.121,0.3707,0.185,3.944,4.8
 18,54,Gomes,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,5.5,0.2,a,1,0.4665,0.03661,0.06823,0.08531,0.07204,0.3822,1.876,5.4
 18,55,Watkins,Aston Villa,FWD,Liverpool,True,2026-12-30 20:15:00+00:00,7.8,2.1,u,0,0,0,0,0,0,0,0,0
 18,56,Abraham,Aston Villa,FWD,Liverpool,True,2026-12-30 20:15:00+00:00,5.5,0.2,a,1,0,0,0,0,0,0,0,0
 18,160,Garnacho,Aston Villa,MID,Liverpool,True,2026-12-30 20:15:00+00:00,5.6,0.2,n,0,0,0,0,0,0,0,0,0
-18,166,N.Jackson,Aston Villa,FWD,Liverpool,True,2026-12-30 20:15:00+00:00,7.1,31.5,a,1,0.7879,0.312,0.1214,0.1441,0.4773,,,5.4
+18,166,N.Jackson,Aston Villa,FWD,Liverpool,True,2026-12-30 20:15:00+00:00,7.1,31.6,a,1,0.7879,0.312,0.1214,0.1441,0.4773,,,5.4
 18,582,Madjo,Aston Villa,FWD,Liverpool,True,2026-12-30 20:15:00+00:00,5.3,0.3,a,1,0,0.0499,0.02083,0,0.05201,0,1.087,2.8
 18,596,Ruggeri,Aston Villa,DEF,Liverpool,True,2026-12-30 20:15:00+00:00,4.3,0,a,1,0,0,0,0,0,0,0,0
 18,597,Suzuki,Aston Villa,GKP,Liverpool,True,2026-12-30 20:15:00+00:00,5.1,3.9,a,1,1,0,0.005205,0.1829,0.207,0,2.89,3.4
@@ -1944,7 +1944,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,353,Pecsi,Liverpool,GKP,Aston Villa,False,2026-12-30 20:15:00+00:00,4,0,u,0,0,0,0,0,0,0,0,0
 18,354,Jaros,Liverpool,GKP,Aston Villa,False,2026-12-30 20:15:00+00:00,4,0,i,0,0,0,0,0,0,0,0,0
 18,355,Davies,Liverpool,GKP,Aston Villa,False,2026-12-30 20:15:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
-18,356,Virgil,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,6.5,14,d,1,1,0.1023,0.02752,0.2059,0.2315,0.8783,3.99,1.3
+18,356,Virgil,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,6.5,13.9,d,1,1,0.1023,0.02752,0.2059,0.2315,0.8783,3.99,1.3
 18,357,Frimpong,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,5.1,1.1,a,1,0.15,0.007072,0.03635,0.03089,0.04041,0.02206,0.9211,0.4
 18,358,Kerkez,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,5.2,1.8,a,1,0.8216,0.04139,0.07479,0.1692,0.1806,0.08117,2.668,3.6
 18,359,Gomez,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,4.9,0,a,1,0,0.001816,0.004738,0,0,0,0.5147,1.4
@@ -1954,9 +1954,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,363,Leoni,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,3.9,0,i,0,0,0,0,0,0,,,0
 18,364,Tsimikas,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,4.8,0.1,a,1,0.1784,0.01029,0.009808,0.03673,0.03285,,,0.4
 18,365,Ramsay,Liverpool,DEF,Aston Villa,False,2026-12-30 20:15:00+00:00,4,0.1,u,0,0,0,0,0,0,,,0
-18,366,Wirtz,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,8,36.4,a,1,1,0.2297,0.2185,0.2059,0.4193,0.06803,4.497,7.2
-18,367,Gakpo,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,7,4.8,a,1,0.2703,0.05801,0.05805,0.05565,0.1079,0.04319,1.211,0.6
-18,368,Szoboszlai,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,6.9,17.7,a,1,0.7727,0.1204,0.2381,0.1591,0.2786,0.3259,3.777,5.2
+18,366,Wirtz,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,8.1,36.4,a,1,1,0.2297,0.2185,0.2059,0.4193,0.06803,4.497,7.2
+18,367,Gakpo,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,7,4.7,a,1,0.2703,0.05801,0.05805,0.05565,0.1079,0.04319,1.211,0.6
+18,368,Szoboszlai,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,6.9,17.6,a,1,0.7727,0.1204,0.2381,0.1591,0.2786,0.3259,3.777,5.2
 18,369,Ngumoha,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,5.7,0.8,a,1,0.3045,0.07617,0.1002,0.0627,0.1153,0.03851,2.202,3.6
 18,370,Chiesa,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,5.3,0,a,1,0,0,0,0,0,0,0,0
 18,371,Gravenberch,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,5.8,0.7,i,0,0,0,0,0,0,0,0,0
@@ -1967,7 +1967,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,376,Bajcetic,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 18,377,Munoz,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,6.4,0.6,a,1,0.4536,0.09725,0.06505,0.0934,0.1411,0.05418,2.03,3.2
 18,378,McConnell,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,4.3,0.2,a,1,0,0.0003892,0.0003922,0,0,,,0.2
-18,379,Isak,Liverpool,FWD,Aston Villa,False,2026-12-30 20:15:00+00:00,9.3,27,a,1,1,0.4614,0.09825,0.2059,0.6887,0.00352,4.832,2.6
+18,379,Isak,Liverpool,FWD,Aston Villa,False,2026-12-30 20:15:00+00:00,9.3,26.9,a,1,1,0.4614,0.09825,0.2059,0.6887,0.00352,4.832,2.6
 18,380,Ekitiké,Liverpool,FWD,Aston Villa,False,2026-12-30 20:15:00+00:00,7.4,0.1,i,0,0,0,0,0,0,0,0,0
 18,381,Koumas,Liverpool,MID,Aston Villa,False,2026-12-30 20:15:00+00:00,4.9,0,a,1,0,0.02494,0.01764,0,0,0,1.178,1
 18,382,Danns,Liverpool,FWD,Aston Villa,False,2026-12-30 20:15:00+00:00,4.5,0.2,a,1,0,0,0,0,0,,,0
@@ -1998,7 +1998,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,317,Hirst,Ipswich,FWD,Chelsea,True,2026-12-30 20:15:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,318,Philogene,Ipswich,MID,Chelsea,True,2026-12-30 20:15:00+00:00,5.4,0.1,a,1,0.1642,0.04532,0.02584,0.01749,0.05148,0.02942,1.165,0.4
 18,319,Szmodics,Ipswich,MID,Chelsea,True,2026-12-30 20:15:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
-18,320,Akpom,Ipswich,FWD,Chelsea,True,2026-12-30 20:15:00+00:00,4.9,0.7,a,1,0,0.009119,0.00257,0,0,0,0.5559,0.2
+18,320,Akpom,Ipswich,FWD,Chelsea,True,2026-12-30 20:15:00+00:00,4.9,0.6,a,1,0,0.009119,0.00257,0,0,0,0.5559,0.2
 18,321,Walle Egeli,Ipswich,FWD,Chelsea,True,2026-12-30 20:15:00+00:00,4.3,2.1,a,1,0,0,0,0,0,0,0,0
 18,322,Al-Hamadi,Ipswich,FWD,Chelsea,True,2026-12-30 20:15:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 18,323,McAteer,Ipswich,MID,Chelsea,True,2026-12-30 20:15:00+00:00,4.2,0.8,a,1,0,0,0,0,0,0,0,0
@@ -2011,9 +2011,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,592,Ouattara,Ipswich,DEF,Chelsea,True,2026-12-30 20:15:00+00:00,4,1,a,1,0.8739,0.03739,0.1221,0.09307,0.1657,0.2635,2.177,1.2
 18,602,Humphreys,Ipswich,MID,Chelsea,True,2026-12-30 20:15:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 18,619,Palacios,Ipswich,MID,Chelsea,True,2026-12-30 20:15:00+00:00,5,0,i,0,0,0,0,0,0,0,0,0
-18,640,Flemming,Ipswich,FWD,Chelsea,True,2026-12-30 20:15:00+00:00,5.5,0.1,a,1,0.1261,0.1637,0.01948,0.01343,0.2111,0.0006343,1.945,1.2
+18,640,Flemming,Ipswich,FWD,Chelsea,True,2026-12-30 20:15:00+00:00,5.4,0.1,a,1,0.1261,0.1637,0.01948,0.01343,0.2111,0.0006343,1.945,1.2
 18,28,Martinez,Chelsea,GKP,Ipswich,False,2026-12-30 20:15:00+00:00,4.9,3.1,a,1,0.7297,0,0.02584,0.1949,0.1656,0,2.233,2.4
-18,40,Rogers,Chelsea,MID,Ipswich,False,2026-12-30 20:15:00+00:00,8,41,a,1,1,0.2916,0.3382,0.2671,0.5504,0.1148,5.267,4.4
+18,40,Rogers,Chelsea,MID,Ipswich,False,2026-12-30 20:15:00+00:00,8,41.1,a,1,1,0.2916,0.3382,0.2671,0.5504,0.1148,5.267,4.4
 18,101,Henderson,Chelsea,MID,Ipswich,False,2026-12-30 20:15:00+00:00,4.9,0.8,a,1,0.6987,0.05449,0.1522,0.1866,0.1609,0.1389,2.463,1
 18,136,Welbeck,Chelsea,FWD,Ipswich,False,2026-12-30 20:15:00+00:00,5.7,0.6,a,1,0.2121,0.194,0.06143,0.05666,0.2692,0.0008535,2.443,1.2
 18,140,Sánchez,Chelsea,GKP,Ipswich,False,2026-12-30 20:15:00+00:00,4.9,0.5,u,0,0,0,0,0,0,0,0,0
@@ -2054,9 +2054,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,329,Rodon,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.2,0.4,a,1,0.1784,0.01069,0.008083,0.06729,0.0485,0.09869,1.043,0.4
 19,330,Bogle,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.9,11.8,a,1,0.8216,0.09033,0.09917,0.3099,0.3344,0.09437,3.578,3.4
 19,331,Gudmundsson,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.5,0.2,a,1,0.7155,0.02191,0.08982,0.2699,0.2347,0.09588,2.96,4.4
-19,332,Justin,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.6,3.2,a,1,0.8216,0.08317,0.1543,0.3099,0.3622,0.4303,4.367,3.4
+19,332,Justin,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.6,3.3,a,1,0.8216,0.08317,0.1543,0.3099,0.3622,0.4303,4.367,3.4
 19,333,Bornauw,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-19,334,Muharemović,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,5.3,12.8,a,1,1,0.08403,0.158,0.3772,0.4078,1.154,5.776,4.6
+19,334,Muharemović,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,5.4,12.9,a,1,1,0.08403,0.158,0.3772,0.4078,1.154,5.776,4.6
 19,335,Stach,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,5.9,1.3,a,1,0.06307,0.04846,0.07694,0.02379,0.05484,0.04583,1.555,0.8
 19,336,Okafor,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,5.7,1.2,i,1,0.5176,0.1198,0.08669,0.1953,0.1825,0.0265,2.585,0
 19,337,Aaronson,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -2067,11 +2067,11 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,343,James,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,4.9,0.1,a,1,0.08919,0.02537,0.02036,0.03365,0.03411,0.01743,0.6299,0.2
 19,344,Gruev,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,5,0,a,1,0,0.0001055,0.0001941,0,0,0,0.1072,0.2
 19,345,Tanaka,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,4.9,0.3,a,1,0.8216,0.1054,0.119,0.3099,0.1996,0.2496,3.465,2.2
-19,346,Calvert-Lewin,Leeds,FWD,Everton,True,2027-01-01 20:00:00+00:00,6.4,26.6,a,1,1,0.5404,0.06192,0.3772,0.7914,0.0022,5.141,6.6
+19,346,Calvert-Lewin,Leeds,FWD,Everton,True,2027-01-01 20:00:00+00:00,6.4,26.7,a,1,1,0.5404,0.06192,0.3772,0.7914,0.0022,5.141,6.6
 19,347,Nmecha,Leeds,FWD,Everton,True,2027-01-01 20:00:00+00:00,5.2,0.3,a,1,0.1061,0.1298,0.06942,0.04001,0.1807,0.0008786,1.889,1.4
 19,348,Piroe,Leeds,FWD,Everton,True,2027-01-01 20:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 19,349,Mateo Joseph,Leeds,FWD,Everton,True,2027-01-01 20:00:00+00:00,4.4,0,i,0,0,0,0,0,0,,,0
-19,385,Trafford,Leeds,GKP,Everton,True,2027-01-01 20:00:00+00:00,5.2,10.4,a,1,1,0,0.004641,0.3772,0.1544,0,3.557,4.6
+19,385,Trafford,Leeds,GKP,Everton,True,2027-01-01 20:00:00+00:00,5.2,10.5,a,1,1,0,0.004641,0.3772,0.1544,0,3.557,4.6
 19,598,Elvedi,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.5,0.4,a,1,0.925,0.06924,0.1123,0.3489,0.3447,0.8998,4.908,5.4
 19,603,Lienou,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4,0.1,a,1,0,0,0,0,0,,,0
 19,604,Cresswell,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,4.4,0.1,a,1,0,0,0,0,0,,,0
@@ -2099,7 +2099,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,244,Armstrong,Everton,MID,Leeds,False,2027-01-01 20:00:00+00:00,5,0.2,a,1,0.4595,0.03373,0.04452,0.09068,0.04992,0.1692,2.008,1.2
 19,245,Dibling,Everton,MID,Leeds,False,2027-01-01 20:00:00+00:00,5.3,0,a,1,0.4682,0.03926,0.05479,0.09241,0.086,0.1388,1.477,2.6
 19,246,Röhl,Everton,MID,Leeds,False,2027-01-01 20:00:00+00:00,4.9,0,a,1,0.85,0.03952,0.06139,0.1678,0.09825,0.1102,2.608,2.4
-19,247,Hackney,Everton,MID,Leeds,False,2027-01-01 20:00:00+00:00,5.2,0.1,a,1,0.5405,0.03847,0.04503,0.1067,0.06615,0.2374,2.215,2.2
+19,247,Hackney,Everton,MID,Leeds,False,2027-01-01 20:00:00+00:00,5.2,0.1,a,1,0.5405,0.03847,0.04503,0.1067,0.06616,0.2374,2.215,2.2
 19,248,Beto,Everton,FWD,Leeds,False,2027-01-01 20:00:00+00:00,5.4,0.4,u,0,0,0,0,0,0,0,0,0
 19,249,Barry,Everton,FWD,Leeds,False,2027-01-01 20:00:00+00:00,5.7,11.4,a,1,1,0.3624,0.04446,0.1974,0.5372,0.002657,4.123,3.8
 19,649,Maitland-Niles,Everton,DEF,Leeds,False,2027-01-01 20:00:00+00:00,4.4,0.9,a,1,0.1784,0.003852,0.01435,0.03521,0.03126,0.04123,0.603,0.4
@@ -2109,7 +2109,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,131,Baleba,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,4.8,0.1,i,0,0,0,0,0,0,0,0,0
 19,162,Andrey Santos,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,4.6,0.4,a,1,0.4394,0.04007,0.02351,0.05608,0.06029,0.2303,1.484,1.4
 19,325,Darlow,Manchester United,GKP,Brighton,False,2027-01-02 12:30:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
-19,412,Lammens,Manchester United,GKP,Brighton,False,2027-01-02 12:30:00+00:00,4.7,6.2,a,1,1,0,0.002948,0.1276,0.4781,0,3.667,1.6
+19,412,Lammens,Manchester United,GKP,Brighton,False,2027-01-02 12:30:00+00:00,4.7,6.1,a,1,1,0,0.002948,0.1276,0.4781,0,3.667,1.6
 19,413,Bayindir,Manchester United,GKP,Brighton,False,2027-01-02 12:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 19,414,Heaton,Manchester United,GKP,Brighton,False,2027-01-02 12:30:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
 19,415,Dorgu,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,5.7,0.3,a,1,0.2761,0.061,0.05035,0.03524,0.08305,0.08656,1.498,1.2
@@ -2123,10 +2123,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,423,Shaw,Manchester United,DEF,Brighton,False,2027-01-02 12:30:00+00:00,4.2,2.8,a,1,0.1784,0.005197,0.01635,0.02277,0.0193,0.0559,0.6838,1.8
 19,424,Amass,Manchester United,DEF,Brighton,False,2027-01-02 12:30:00+00:00,3.9,0.2,a,1,0,0,0,0,0,,,0
 19,425,Fredricson,Manchester United,DEF,Brighton,False,2027-01-02 12:30:00+00:00,4,0,u,0,0,0,0,0,0,,,0
-19,426,B.Fernandes,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,11.7,21,a,1,0.925,0.1835,0.2794,0.1181,0.3911,0.2263,4.1,5.2
+19,426,B.Fernandes,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,11.7,20.9,a,1,0.925,0.1835,0.2794,0.1181,0.3911,0.2263,4.1,5.2
 19,427,Mbeumo,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,7.6,12.4,a,1,0.5455,0.1776,0.09382,0.06961,0.259,0.01988,2.974,2.8
 19,428,Cunha,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,7.8,6.4,d,1,0.4074,0.06866,0.07602,0.05199,0.1043,0.06385,2.199,2.5
-19,429,Rashford,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,6.8,0.8,a,1,0,0,0,0,0,,,0.8
+19,429,Rashford,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,6.8,0.9,a,1,0,0,0,0,0,,,0.8
 19,430,Mount,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,5.4,0.1,a,1,0.2871,0.03414,0.04181,0.03665,0.04436,0.1457,1.632,1.6
 19,431,Amad,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,5.7,0.3,a,1,0.5117,0.06282,0.06176,0.06531,0.117,0.02821,1.883,0.8
 19,432,Mainoo,Manchester United,MID,Brighton,False,2027-01-02 12:30:00+00:00,5.5,1,a,1,0.5606,0.01939,0.03273,0.07154,0.05464,0.6468,2.089,2.4
@@ -2153,10 +2153,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,121,Mitoma,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5.9,0,i,0,0,0,0,0,0,0,0,0
 19,122,Minteh,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5.8,0,a,1,0,0.02749,0.03804,0,0.0211,0,0.867,0.6
 19,123,Hinshelwood,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5.8,0.5,a,1,0.1784,0.1359,0.05127,0.05726,0.1621,0.02468,2.106,1.4
-19,124,Groß,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,6.3,48.3,a,1,1,0.15,0.3475,0.321,0.3787,0.1952,4.535,4.4
+19,124,Groß,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,6.3,48.4,a,1,1,0.15,0.3475,0.321,0.3787,0.1952,4.535,4.4
 19,125,Georginio,Brighton,FWD,Manchester United,True,2027-01-02 12:30:00+00:00,5.2,0.3,a,1,0.4883,0.1276,0.2433,0.1567,0.2414,0.03267,3.003,1.6
 19,126,O'Riley,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5.4,0.1,a,1,0,0,0,0,0,0,0,0
-19,127,Gomez,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5,4.2,a,1,1,0.2244,0.1557,0.321,0.3794,0.2833,4.573,4.4
+19,127,Gomez,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5,4.3,a,1,1,0.2244,0.1557,0.321,0.3794,0.2833,4.573,4.4
 19,128,Buonanotte,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 19,129,Ayari,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5.3,1.8,a,1,0.8216,0.16,0.09479,0.2637,0.2568,0.1997,3.626,2
 19,130,Wieffer,Brighton,DEF,Manchester United,True,2027-01-02 12:30:00+00:00,4.8,0.1,a,1,0,0.01344,0.019,0,0.01839,0,0.3498,0.8
@@ -2168,10 +2168,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,138,Kostoulas,Brighton,FWD,Manchester United,True,2027-01-02 12:30:00+00:00,5.4,5.2,a,1,0.5117,0.2388,0.09183,0.1642,0.3555,0.002771,2.951,2.4
 19,139,Ferguson,Brighton,FWD,Manchester United,True,2027-01-02 12:30:00+00:00,4.9,0,i,0,0,0,0,0,0,,,0
 19,328,Struijk,Brighton,DEF,Manchester United,True,2027-01-02 12:30:00+00:00,4.9,0.1,a,1,0.3905,0.04772,0.02944,0.1253,0.1344,0.2595,1.89,3
-19,504,Vuskovic,Brighton,DEF,Manchester United,True,2027-01-02 12:30:00+00:00,5.5,13.5,a,1,0.85,0.1605,0.04127,0.2728,0.3369,,,3.8
+19,504,Vuskovic,Brighton,DEF,Manchester United,True,2027-01-02 12:30:00+00:00,5.5,13.6,a,1,0.85,0.1605,0.04127,0.2728,0.3369,,,3.8
 19,594,David,Brighton,FWD,Manchester United,True,2027-01-02 12:30:00+00:00,5.9,0.2,a,1,0,0,0,0,0,0,0,0
 19,600,Osman,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,4.9,0,a,1,0,0.004593,0.004078,0,0,0,0.3113,0.4
-19,605,Yalcouyé,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,4.3,1.5,i,0,0,0,0,0,0,,,0
+19,605,Yalcouyé,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,4.3,1.4,i,0,0,0,0,0,0,,,0
 19,614,Hadjam,Brighton,DEF,Manchester United,True,2027-01-02 12:30:00+00:00,4.5,0,a,1,0,0.02664,0.01218,0,0.02182,0,0.5063,0.4
 19,624,Cozier-Duberry,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 19,639,Andrés,Brighton,MID,Manchester United,True,2027-01-02 12:30:00+00:00,5.5,0,a,1,0.8189,0.1321,0.08117,0.2628,0.2158,0.2289,2.834,2
@@ -2200,7 +2200,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,292,Ömür,Hull,MID,Sunderland,False,2027-01-02 15:00:00+00:00,4.8,0,a,1,0,0,0,0,0,0,0,0
 19,293,Kamara,Hull,MID,Sunderland,False,2027-01-02 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 19,294,Zambrano,Hull,MID,Sunderland,False,2027-01-02 15:00:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
-19,295,McBurnie,Hull,FWD,Sunderland,False,2027-01-02 15:00:00+00:00,5.6,3.5,d,1,0.7879,0.2059,0.09272,0.2916,0.3314,0.003467,2.834,5.2
+19,295,McBurnie,Hull,FWD,Sunderland,False,2027-01-02 15:00:00+00:00,5.6,3.4,d,1,0.7879,0.2059,0.09272,0.2916,0.3314,0.003467,2.834,5.2
 19,296,Akintola,Hull,MID,Sunderland,False,2027-01-02 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 19,297,Gyabi,Hull,MID,Sunderland,False,2027-01-02 15:00:00+00:00,4.4,0,d,1,0,0,0,0,0,,,0
 19,298,Destan,Hull,FWD,Sunderland,False,2027-01-02 15:00:00+00:00,4.5,0.1,u,0,0,0,0,0,0,0,0,0
@@ -2225,7 +2225,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,3,Meslier,Arsenal,GKP,Ipswich,True,2027-01-02 15:00:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 19,4,Gabriel,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,8.3,29.5,a,1,1,0.3023,0.12,0.5072,0.6748,0.7068,7.431,3.2
 19,5,J.Timber,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,6.5,1.6,a,1,0.6835,0.1355,0.1309,0.3467,0.4194,0.1503,4.415,2
-19,6,Saliba,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,5.9,1.1,a,1,0.1784,0.01453,0.01838,0.09048,0.07909,0.0755,0.8098,1
+19,6,Saliba,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,5.9,1.2,a,1,0.1784,0.01453,0.01838,0.09048,0.07909,0.0755,0.8098,1
 19,7,Lewis-Skelly,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,5.2,0.4,a,1,0.075,0.01762,0.02109,0.03804,0,0.007679,0.9388,1
 19,8,Calafiori,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,5.6,40.4,a,1,0.5966,0.1491,0.09627,0.3026,0.3835,0.04108,3.995,1.6
 19,9,Hincapie,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,5.2,0.7,a,1,0.1784,0.01734,0.06212,0.09048,0.09931,0.1183,1.73,1
@@ -2234,7 +2234,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,12,Saka,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,9.4,4.6,i,1,0.06307,0.03909,0.02841,0.03199,0.06308,0.01782,0.5197,0
 19,13,Rice,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,7.4,11.8,a,1,0.6716,0.09209,0.2947,0.3407,0.2596,0.3942,3.735,2.6
 19,14,Eze,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,6.2,1.2,a,1,0.5917,0.1916,0.1225,0.3001,0.2914,0.03975,3.459,5
-19,15,Ødegaard,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,6.6,15.5,a,1,0.85,0.2328,0.4641,0.4311,0.5188,0.08204,5.439,5
+19,15,Ødegaard,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,6.6,15.8,a,1,0.85,0.2328,0.4641,0.4311,0.5188,0.08204,5.439,5
 19,16,Madueke,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,6.2,0.9,a,1,0.9369,0.181,0.3857,0.4752,0.4244,0.06104,4.681,3.4
 19,17,Merino,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,5.6,0.3,a,1,0.2534,0.2118,0.1111,0.1285,0.2808,0.03027,2.935,1.6
 19,18,Martinelli,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,6.3,0.1,u,0,0,0,0,0,0,0,0,0
@@ -2244,9 +2244,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,23,Fábio Vieira,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 19,24,Nelson,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 19,25,Gyökeres,Arsenal,FWD,Ipswich,True,2027-01-02 15:00:00+00:00,6.9,2.8,a,1,0.2534,0.2764,0.147,0.1285,0.4094,0.001115,3.084,1
-19,26,Havertz,Arsenal,FWD,Ipswich,True,2027-01-02 15:00:00+00:00,7.4,5.8,a,1,0.7466,0.4623,0.1557,0.3787,0.6968,0.003004,4.763,4.4
+19,26,Havertz,Arsenal,FWD,Ipswich,True,2027-01-02 15:00:00+00:00,7.4,5.9,a,1,0.7466,0.4623,0.1557,0.3787,0.6968,0.003004,4.763,4.4
 19,27,G.Jesus,Arsenal,FWD,Ipswich,True,2027-01-02 15:00:00+00:00,5.9,0.1,u,0,0,0,0,0,0,0,0,0
-19,31,Konsa,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,4.7,19.1,a,1,0.8216,0.08665,0.03847,0.4167,0.351,0.3874,4.346,1
+19,31,Konsa,Arsenal,DEF,Ipswich,True,2027-01-02 15:00:00+00:00,4.6,18.9,a,1,0.8216,0.08665,0.03847,0.4167,0.351,0.3874,4.346,1
 19,452,Bruno G.,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,6.7,1.8,a,1,0.925,0.2522,0.2088,0.4692,0.4273,0.3178,4.698,3.6
 19,557,Tzolis,Arsenal,MID,Ipswich,True,2027-01-02 15:00:00+00:00,6,3.4,a,1,0.1953,0.04821,0.1113,0.09904,0.09316,0.02332,1.636,2.4
 19,259,Diop,Ipswich,DEF,Arsenal,False,2027-01-02 15:00:00+00:00,3.8,8.5,a,1,1,0.01938,0.01158,0.05433,0.04782,0.6961,1.615,0.8
@@ -2271,7 +2271,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,317,Hirst,Ipswich,FWD,Arsenal,False,2027-01-02 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 19,318,Philogene,Ipswich,MID,Arsenal,False,2027-01-02 15:00:00+00:00,5.4,0.1,a,1,0.1642,0.0233,0.01329,0.00892,0.01869,0.02942,0.9762,0.4
 19,319,Szmodics,Ipswich,MID,Arsenal,False,2027-01-02 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
-19,320,Akpom,Ipswich,FWD,Arsenal,False,2027-01-02 15:00:00+00:00,4.9,0.7,a,1,0,0.004689,0.001321,0,0,0,0.5344,0.2
+19,320,Akpom,Ipswich,FWD,Arsenal,False,2027-01-02 15:00:00+00:00,4.9,0.6,a,1,0,0.004689,0.001321,0,0,0,0.5344,0.2
 19,321,Walle Egeli,Ipswich,FWD,Arsenal,False,2027-01-02 15:00:00+00:00,4.3,2.1,a,1,0,0,0,0,0,0,0,0
 19,322,Al-Hamadi,Ipswich,FWD,Arsenal,False,2027-01-02 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 19,323,McAteer,Ipswich,MID,Arsenal,False,2027-01-02 15:00:00+00:00,4.2,0.8,a,1,0,0,0,0,0,0,0,0
@@ -2284,19 +2284,19 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,592,Ouattara,Ipswich,DEF,Arsenal,False,2027-01-02 15:00:00+00:00,4,1,a,1,0.8739,0.01922,0.06276,0.04747,0.07839,0.2635,1.309,1.2
 19,602,Humphreys,Ipswich,MID,Arsenal,False,2027-01-02 15:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 19,619,Palacios,Ipswich,MID,Arsenal,False,2027-01-02 15:00:00+00:00,5,0,i,0,0,0,0,0,0,0,0,0
-19,640,Flemming,Ipswich,FWD,Arsenal,False,2027-01-02 15:00:00+00:00,5.5,0.1,a,1,0.1261,0.08416,0.01001,0.006852,0.09848,0.0006343,1.486,1.2
+19,640,Flemming,Ipswich,FWD,Arsenal,False,2027-01-02 15:00:00+00:00,5.4,0.1,a,1,0.1261,0.08416,0.01001,0.006852,0.09848,0.0006343,1.486,1.2
 19,82,Kelleher,Brentford,GKP,Crystal Palace,True,2027-01-02 15:00:00+00:00,5,6.3,a,1,1,0,0.005999,0.3329,0.3171,0,3.948,6.4
 19,83,Valdimarsson,Brentford,GKP,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
 19,84,Collins,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.4,0.7,i,1,0,0.007393,0.006855,0,0.009617,0,0.1632,0
 19,85,Van den Berg,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.9,0.3,a,1,1,0.1316,0.1373,0.3329,0.414,0.6007,5.233,5
-19,86,Lewis-Potter,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.6,3.1,a,1,0.8939,0.2002,0.1967,0.2976,0.3602,0.03769,4.181,6.4
+19,86,Lewis-Potter,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.6,3.2,a,1,0.8939,0.2002,0.1967,0.2976,0.3602,0.03769,4.181,6.4
 19,87,Ajer,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.7,6.1,d,1,1,0.08622,0.07553,0.3329,0.3251,0.8535,4.82,3.6
 19,88,Kayode,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.5,6.7,a,1,1,0.0873,0.1469,0.3329,0.3769,0.1976,4.456,5
 19,89,Henry,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.3,0.1,i,0,0,0,0,0,0,0,0,0
 19,90,Hickey,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.4,0,i,1,0.075,0.01212,0.01305,0.02497,0.02892,0.0231,0.5496,0
 19,92,Ji-soo,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 19,93,Schuster,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-19,94,Schade,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.8,7.5,a,1,0.4487,0.2718,0.1163,0.1494,0.3743,0.01786,3.529,2
+19,94,Schade,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.8,7.4,a,1,0.4487,0.2718,0.1163,0.1494,0.3743,0.01786,3.529,2
 19,95,O.Dango,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,6.3,2.3,a,1,0.8309,0.3587,0.3178,0.2766,0.6076,0.1161,5.578,7
 19,96,Damsgaard,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.2,0.3,a,1,0.6667,0.1145,0.3002,0.2219,0.2908,0.2246,3.771,2.6
 19,97,Jensen,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.4,0.1,a,1,0.1642,0.03246,0.1134,0.05466,0.05516,0.04386,1.82,1.6
@@ -2320,7 +2320,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,199,Benitez,Crystal Palace,GKP,Brentford,False,2027-01-02 15:00:00+00:00,4.4,0.1,a,1,0.1381,0,0.000776,0.01073,0.03535,0,0.2332,0
 19,202,Richards,Crystal Palace,DEF,Brentford,False,2027-01-02 15:00:00+00:00,4.8,0.5,a,1,1,0.03576,0.01804,0.07769,0.08255,1.065,2.52,2.2
 19,203,Canvot,Crystal Palace,DEF,Brentford,False,2027-01-02 15:00:00+00:00,4.7,0.1,a,1,0.6178,0.02672,0.01447,0.048,0.05487,0.5751,1.44,1.6
-19,204,Mitchell,Crystal Palace,DEF,Brentford,False,2027-01-02 15:00:00+00:00,4.3,3,d,1,0.6095,0.037,0.05307,0.04735,0.09096,0.2179,1.55,0.4
+19,204,Mitchell,Crystal Palace,DEF,Brentford,False,2027-01-02 15:00:00+00:00,4.2,3,d,1,0.6095,0.037,0.05307,0.04735,0.09096,0.2179,1.55,0.4
 19,205,Sosa,Crystal Palace,DEF,Brentford,False,2027-01-02 15:00:00+00:00,4.5,0,u,0,0,0,0,0,0,,,0
 19,206,Chadi Riad,Crystal Palace,DEF,Brentford,False,2027-01-02 15:00:00+00:00,4.3,0,i,0,0,0,0,0,0,0,0,0
 19,207,Mingueza,Crystal Palace,DEF,Brentford,False,2027-01-02 15:00:00+00:00,4.2,0,d,1,0.4682,0.02481,0.02736,0.03638,0.05792,0.1263,0.9943,1.2
@@ -2356,7 +2356,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,353,Pecsi,Liverpool,GKP,Coventry,True,2027-01-02 15:00:00+00:00,4,0,u,0,0,0,0,0,0,0,0,0
 19,354,Jaros,Liverpool,GKP,Coventry,True,2027-01-02 15:00:00+00:00,4,0,i,0,0,0,0,0,0,0,0,0
 19,355,Davies,Liverpool,GKP,Coventry,True,2027-01-02 15:00:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
-19,356,Virgil,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,6.5,14,d,1,1,0.1603,0.04313,0.4608,0.4515,0.8783,5.984,1.3
+19,356,Virgil,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,6.5,13.9,d,1,1,0.1603,0.04313,0.4608,0.4515,0.8783,5.984,1.3
 19,357,Frimpong,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,5.1,1.1,a,1,0.15,0.01108,0.05696,0.06911,0.08174,0.02206,1.256,0.4
 19,358,Kerkez,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,5.2,1.8,a,1,0.8216,0.06486,0.1172,0.3786,0.3583,0.08117,4.263,3.6
 19,359,Gomez,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,4.9,0,a,1,0,0.002846,0.007425,0,0,0,0.5406,1.4
@@ -2366,9 +2366,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,363,Leoni,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,3.9,0,i,0,0,0,0,0,0,,,0
 19,364,Tsimikas,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,4.8,0.1,a,1,0.1784,0.01612,0.01537,0.08219,0.06959,,,0.4
 19,365,Ramsay,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,4,0.1,u,0,0,0,0,0,0,,,0
-19,366,Wirtz,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,8,36.4,a,1,1,0.3599,0.3424,0.4608,0.6303,0.06803,5.986,7.2
-19,367,Gakpo,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,7,4.8,a,1,0.2703,0.0909,0.09097,0.1245,0.1618,0.04319,1.597,0.6
-19,368,Szoboszlai,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,6.9,17.7,a,1,0.7727,0.1886,0.3731,0.356,0.4204,0.3259,4.862,5.2
+19,366,Wirtz,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,8.1,36.4,a,1,1,0.3599,0.3424,0.4608,0.6303,0.06803,5.986,7.2
+19,367,Gakpo,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,7,4.7,a,1,0.2703,0.0909,0.09097,0.1245,0.1618,0.04319,1.597,0.6
+19,368,Szoboszlai,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,6.9,17.6,a,1,0.7727,0.1886,0.3731,0.356,0.4204,0.3259,4.862,5.2
 19,369,Ngumoha,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,5.7,0.8,a,1,0.3045,0.1194,0.157,0.1403,0.1929,0.03851,2.744,3.6
 19,370,Chiesa,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,5.3,0,a,1,0,0,0,0,0,0,0,0
 19,371,Gravenberch,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,5.8,0.7,i,0,0,0,0,0,0,0,0,0
@@ -2379,7 +2379,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,376,Bajcetic,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 19,377,Munoz,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,6.4,0.6,a,1,0.4536,0.1524,0.1019,0.209,0.2228,0.05418,2.614,3.2
 19,378,McConnell,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,4.3,0.2,a,1,0,0.0006098,0.0006146,0,0,,,0.2
-19,379,Isak,Liverpool,FWD,Coventry,True,2027-01-02 15:00:00+00:00,9.3,27,a,1,1,0.7229,0.154,0.4608,1.07,0.00352,6.427,2.6
+19,379,Isak,Liverpool,FWD,Coventry,True,2027-01-02 15:00:00+00:00,9.3,26.9,a,1,1,0.7229,0.154,0.4608,1.07,0.00352,6.427,2.6
 19,380,Ekitiké,Liverpool,FWD,Coventry,True,2027-01-02 15:00:00+00:00,7.4,0.1,i,0,0,0,0,0,0,0,0,0
 19,381,Koumas,Liverpool,MID,Coventry,True,2027-01-02 15:00:00+00:00,4.9,0,a,1,0,0.03908,0.02764,0,0.009436,0,1.288,1
 19,382,Danns,Liverpool,FWD,Coventry,True,2027-01-02 15:00:00+00:00,4.5,0.2,a,1,0,0,0,0,0,,,0
@@ -2389,7 +2389,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,678,Chambers,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,4,0,a,1,0,0,0,0,0,0,0,0
 19,682,Ndiaye,Liverpool,DEF,Coventry,True,2027-01-02 15:00:00+00:00,4,0,a,1,0,0,0,0,0,,,1.3
 19,91,Pinnock,Coventry,DEF,Liverpool,False,2027-01-02 15:00:00+00:00,4.5,0.1,a,1,1,0.02218,0.02043,0.0698,0.06607,1.154,2.399,2.2
-19,104,Onyeka,Coventry,MID,Liverpool,False,2027-01-02 15:00:00+00:00,4.8,0.1,a,1,0.15,0.009438,0.01223,0.01047,8.955e-05,,,0.8
+19,104,Onyeka,Coventry,MID,Liverpool,False,2027-01-02 15:00:00+00:00,4.7,0.1,a,1,0.15,0.009438,0.01223,0.01047,8.955e-05,,,0.8
 19,110,Rushworth,Coventry,GKP,Liverpool,False,2027-01-02 15:00:00+00:00,4.4,0.8,a,1,1,0,0.02203,0.0698,0.6176,0,3.774,2.4
 19,171,Dovin,Coventry,GKP,Liverpool,False,2027-01-02 15:00:00+00:00,4,0.6,u,0,0,0,0,0,0,0,0,0
 19,172,Wilson,Coventry,GKP,Liverpool,False,2027-01-02 15:00:00+00:00,4.4,0.3,a,1,0,0,0,0,0,0,0,0
@@ -2432,7 +2432,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,469,N.Williams,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,4.8,4.4,a,1,1,0.07126,0.1369,0.3408,0.3585,0.2829,4.489,2.2
 19,470,Morato,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 19,471,Milenković,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,5.4,0.7,a,1,0.5464,0.01442,0.01433,0.1862,0.1286,0.3448,2.178,0.4
-19,472,Murillo,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,5.5,2.1,s,1,1,0.0689,0.04199,0.3408,0.2887,1.074,4.747,0
+19,472,Murillo,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,5.5,2,s,1,1,0.0689,0.04199,0.3408,0.2887,1.074,4.747,0
 19,473,Aina,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,4.1,1.1,a,1,0,0.00159,0.002757,0,0,0,0.2154,0.2
 19,474,Jair Cunha,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,4.4,0.3,a,1,1,0.05086,0.04861,0.3408,0.2755,0.3893,4.163,2.6
 19,475,Savona,Nottingham Forest,DEF,Fulham,True,2027-01-02 15:00:00+00:00,4.5,0,i,0,0,0,0,0,0,0,0,0
@@ -2539,13 +2539,13 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,49,Iling Jr,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 19,50,Burrowes,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,4.3,0.4,a,1,0,0,0,0,0,,,0
 19,51,George Hemmings,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,4.2,0.6,a,1,0,0.003096,0.003964,0,0.0001981,,,0
-19,52,Alysson,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,5,1.8,a,1,0.4714,0.1015,0.09854,0.06269,0.161,,,6
+19,52,Alysson,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,5,1.9,a,1,0.4714,0.1015,0.09854,0.06269,0.161,,,6
 19,53,Manzambi,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,6.3,8.7,a,1,0.6617,0.2088,0.1664,0.088,0.3418,0.185,3.745,4.8
 19,54,Gomes,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,5.5,0.2,a,1,0.4665,0.03361,0.06264,0.06203,0.06644,0.3822,1.816,5.4
 19,55,Watkins,Aston Villa,FWD,Bournemouth,False,2027-01-02 17:30:00+00:00,7.8,2.1,u,0,0,0,0,0,0,0,0,0
 19,56,Abraham,Aston Villa,FWD,Bournemouth,False,2027-01-02 17:30:00+00:00,5.5,0.2,a,1,0,0,0,0,0,0,0,0
 19,160,Garnacho,Aston Villa,MID,Bournemouth,False,2027-01-02 17:30:00+00:00,5.6,0.2,n,0,0,0,0,0,0,0,0,0
-19,166,N.Jackson,Aston Villa,FWD,Bournemouth,False,2027-01-02 17:30:00+00:00,7.1,31.5,a,1,0.7879,0.2865,0.1114,0.1048,0.4386,,,5.4
+19,166,N.Jackson,Aston Villa,FWD,Bournemouth,False,2027-01-02 17:30:00+00:00,7.1,31.6,a,1,0.7879,0.2865,0.1114,0.1048,0.4386,,,5.4
 19,582,Madjo,Aston Villa,FWD,Bournemouth,False,2027-01-02 17:30:00+00:00,5.3,0.3,a,1,0,0.04582,0.01913,0,0.04591,0,1.059,2.8
 19,596,Ruggeri,Aston Villa,DEF,Bournemouth,False,2027-01-02 17:30:00+00:00,4.3,0,a,1,0,0,0,0,0,0,0,0
 19,597,Suzuki,Aston Villa,GKP,Bournemouth,False,2027-01-02 17:30:00+00:00,5.1,3.9,a,1,1,0,0.004779,0.133,0.2384,0,2.75,3.4
@@ -2560,7 +2560,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,57,Petrović,Bournemouth,GKP,Aston Villa,True,2027-01-02 17:30:00+00:00,4.5,3.7,a,1,1,0,0.002245,0.2343,0.09374,0,2.826,3.4
 19,58,Forster,Bournemouth,GKP,Aston Villa,True,2027-01-02 17:30:00+00:00,3.9,2.9,a,1,0,0,0,0,0,0,0,0
 19,59,Dennis,Bournemouth,GKP,Aston Villa,True,2027-01-02 17:30:00+00:00,4,0.1,u,0,0,0,0,0,0,0,0,0
-19,60,Hill,Bournemouth,DEF,Aston Villa,True,2027-01-02 17:30:00+00:00,5.9,10.5,a,1,1,0.03539,0.1011,0.2343,0.2343,1.18,4.378,7
+19,60,Hill,Bournemouth,DEF,Aston Villa,True,2027-01-02 17:30:00+00:00,5.9,10.7,a,1,1,0.03539,0.1011,0.2343,0.2343,1.18,4.378,7
 19,61,Truffert,Bournemouth,DEF,Aston Villa,True,2027-01-02 17:30:00+00:00,5.4,3.4,a,1,1,0.05521,0.1882,0.2343,0.3158,0.4338,3.765,2.6
 19,62,Diakité,Bournemouth,DEF,Aston Villa,True,2027-01-02 17:30:00+00:00,4.9,0.1,a,1,0,0.001514,0.0024,0,0,0,0.6042,0.4
 19,63,Milosavljević,Bournemouth,DEF,Aston Villa,True,2027-01-02 17:30:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
@@ -2579,7 +2579,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,76,Tóth.A,Bournemouth,MID,Aston Villa,True,2027-01-02 17:30:00+00:00,4.8,0,i,0,0,0,0,0,0,,,0
 19,77,Adli,Bournemouth,MID,Aston Villa,True,2027-01-02 17:30:00+00:00,4.8,0,a,1,0.1784,0.06864,0.03349,0.0418,0.07788,0.04627,1.512,1
 19,78,Kroupi.Jr,Bournemouth,MID,Aston Villa,True,2027-01-02 17:30:00+00:00,7.3,0.8,a,1,0.1784,0.1546,0.07539,0.0418,0.1925,0.01278,2.212,1.2
-19,79,Evanilson,Bournemouth,FWD,Aston Villa,True,2027-01-02 17:30:00+00:00,6.7,31,a,1,1,0.3852,0.1726,0.2343,0.604,0.0022,4.665,3.8
+19,79,Evanilson,Bournemouth,FWD,Aston Villa,True,2027-01-02 17:30:00+00:00,6.7,31.1,a,1,1,0.3852,0.1726,0.2343,0.604,0.0022,4.665,3.8
 19,80,Enes Ünal,Bournemouth,FWD,Aston Villa,True,2027-01-02 17:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 19,81,Rodríguez,Bournemouth,FWD,Aston Villa,True,2027-01-02 17:30:00+00:00,6,0.2,a,1,0,0.0248,0.009293,0,0.02115,0,0.7349,0.4
 19,566,Silva,Bournemouth,DEF,Aston Villa,True,2027-01-02 17:30:00+00:00,5.2,6.4,a,1,1,0.1532,0.03221,0.2343,0.3023,1.272,4.869,4.8
@@ -2587,7 +2587,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,608,Jebbison,Bournemouth,FWD,Aston Villa,True,2027-01-02 17:30:00+00:00,4.9,0.1,a,1,0,0,0,0,0,0,0,0
 19,615,Di Gregorio,Bournemouth,GKP,Aston Villa,True,2027-01-02 17:30:00+00:00,4.5,0,a,1,0,0,0,0,0,0,0,0
 19,28,Martinez,Chelsea,GKP,Newcastle United,True,2027-01-03 14:00:00+00:00,4.9,3.1,a,1,0.7297,0,0.02131,0.1847,0.1636,0,2.18,2.4
-19,40,Rogers,Chelsea,MID,Newcastle United,True,2027-01-03 14:00:00+00:00,8,41,a,1,1,0.2405,0.2789,0.2531,0.4598,0.1148,4.729,4.4
+19,40,Rogers,Chelsea,MID,Newcastle United,True,2027-01-03 14:00:00+00:00,8,41.1,a,1,1,0.2405,0.2789,0.2531,0.4598,0.1148,4.729,4.4
 19,101,Henderson,Chelsea,MID,Newcastle United,True,2027-01-03 14:00:00+00:00,4.9,0.8,a,1,0.6987,0.04493,0.1255,0.1768,0.1368,0.1389,2.301,1
 19,136,Welbeck,Chelsea,FWD,Newcastle United,True,2027-01-03 14:00:00+00:00,5.7,0.6,a,1,0.2121,0.16,0.05066,0.05369,0.2192,0.0008535,2.224,1.2
 19,140,Sánchez,Chelsea,GKP,Newcastle United,True,2027-01-03 14:00:00+00:00,4.9,0.5,u,0,0,0,0,0,0,0,0,0
@@ -2626,7 +2626,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,442,Pope,Newcastle United,GKP,Chelsea,False,2027-01-03 14:00:00+00:00,4.8,0.8,a,1,0,0,0,0,0,0,0,0
 19,443,Gillespie,Newcastle United,GKP,Chelsea,False,2027-01-03 14:00:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
 19,444,Jaouen,Newcastle United,GKP,Chelsea,False,2027-01-03 14:00:00+00:00,4.4,0,i,0,0,0,0,0,0,0,0,0
-19,445,Thiaw,Newcastle United,DEF,Chelsea,False,2027-01-03 14:00:00+00:00,4.9,2.1,a,1,0.8358,0.08622,0.02639,0.1318,0.1709,0.5829,2.997,6
+19,445,Thiaw,Newcastle United,DEF,Chelsea,False,2027-01-03 14:00:00+00:00,4.9,2.2,a,1,0.8358,0.08622,0.02639,0.1318,0.1709,0.5829,2.997,6
 19,446,Schär,Newcastle United,DEF,Chelsea,False,2027-01-03 14:00:00+00:00,4.8,0.2,a,1,0.1642,0.009238,0.007702,0.0259,0.02547,0.1817,0.4379,0
 19,447,Botman,Newcastle United,DEF,Chelsea,False,2027-01-03 14:00:00+00:00,5,0.6,a,1,0.06307,0.003484,0.003686,0.009948,0.008143,0.07132,0.2966,0.4
 19,448,Burn,Newcastle United,DEF,Chelsea,False,2027-01-03 14:00:00+00:00,4.8,0.9,a,1,0.9369,0.04786,0.03293,0.1478,0.146,0.7503,2.746,4
@@ -2643,7 +2643,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,461,Touré,Newcastle United,MID,Chelsea,False,2027-01-03 14:00:00+00:00,5.6,0.1,a,1,0,0.003437,0.003431,0,0,0,0.1797,0.2
 19,462,Steur,Newcastle United,MID,Chelsea,False,2027-01-03 14:00:00+00:00,4.6,0,a,1,0.1061,0.03303,0.01889,0.01673,0.03824,0.019,0.7983,0.2
 19,463,Woltemade,Newcastle United,FWD,Chelsea,False,2027-01-03 14:00:00+00:00,5.9,0.4,u,0,0,0,0,0,0,0,0,0
-19,464,Wissa,Newcastle United,FWD,Chelsea,False,2027-01-03 14:00:00+00:00,5.8,6.1,a,1,0.1691,0.1011,0.02732,0.02668,0.1346,0.000916,1.366,0.6
+19,464,Wissa,Newcastle United,FWD,Chelsea,False,2027-01-03 14:00:00+00:00,5.7,6.1,a,1,0.1691,0.1011,0.02732,0.02668,0.1346,0.000916,1.366,0.6
 19,465,Osula,Newcastle United,FWD,Chelsea,False,2027-01-03 14:00:00+00:00,5.8,0.5,a,1,0.9369,0.3536,0.08047,0.1478,0.5309,0.004712,3.887,2.2
 19,466,Neave,Newcastle United,FWD,Chelsea,False,2027-01-03 14:00:00+00:00,4.5,0.3,u,0,0,0,0,0,0,,,0
 19,559,Bamba,Newcastle United,MID,Chelsea,False,2027-01-03 14:00:00+00:00,4.7,0.1,a,1,0,0.00151,0.001537,0,0,0,0.3405,0.6
@@ -2673,7 +2673,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,396,Vitor Reis,Manchester City,DEF,Tottenham,True,2027-01-03 16:30:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 19,397,Semenyo,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,8.1,5.3,a,1,0.2121,0.05187,0.04034,0.07255,0.07656,0.03144,1.227,1
 19,398,Foden,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,6.8,1.5,a,1,0.1892,0.09287,0.09656,0.06471,0.1328,0.04283,2.005,0.8
-19,399,Cherki,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,7.5,19.4,a,1,0.1061,0.05976,0.09796,0.03628,0.09703,0.02039,1.386,0.6
+19,399,Cherki,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,7.5,19.3,a,1,0.1061,0.05976,0.09796,0.03628,0.09703,0.02039,1.386,0.6
 19,400,Doku,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,7.4,3.2,a,1,0.7879,0.1272,0.2746,0.2695,0.2983,0.04458,3.86,3.2
 19,402,Rodrigo,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,6.5,0,u,0,0,0,0,0,0,0,0,0
 19,404,Reijnders,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,6,0,u,0,0,0,0,0,0,0,0,0
@@ -2682,7 +2682,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,408,Phillips,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 19,409,Mukasa,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,4.5,0.1,u,0,0,0,0,0,0,,,0
 19,410,Monga,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,4.9,0,u,0,0,0,0,0,0,0,0,0
-19,411,Haaland,Manchester City,FWD,Tottenham,True,2027-01-03 16:30:00+00:00,15.8,77.9,a,1,1,0.6494,0.1655,0.342,0.9693,0.002102,6.066,6.2
+19,411,Haaland,Manchester City,FWD,Tottenham,True,2027-01-03 16:30:00+00:00,15.8,78,a,1,1,0.6494,0.1655,0.342,0.9693,0.002102,6.066,6.2
 19,481,Anderson,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,6.2,3.5,a,1,0.9369,0.08453,0.2097,0.3204,0.2271,0.8982,4.147,4.8
 19,587,Rulli,Manchester City,GKP,Tottenham,True,2027-01-03 16:30:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 19,616,Bouaddi,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,5.5,0.3,a,1,0.5176,0.05227,0.06539,0.177,0.0946,0.07949,2.145,2.8
@@ -2690,7 +2690,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,622,Braithwaite,Manchester City,DEF,Tottenham,True,2027-01-03 16:30:00+00:00,3.9,0.2,a,1,0,0,0,0,0,0,0,0
 19,628,Allan,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,6,0,a,1,0,0.007812,0.008335,0,0,0,0.4578,0.4
 19,653,Samba,Manchester City,MID,Tottenham,True,2027-01-03 16:30:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
-19,112,Van Hecke,Tottenham,DEF,Manchester City,False,2027-01-03 16:30:00+00:00,5.3,24,d,1,0.8216,0.08801,0.02974,0.1276,0.1702,0.5466,2.862,2.2
+19,112,Van Hecke,Tottenham,DEF,Manchester City,False,2027-01-03 16:30:00+00:00,5.3,23.7,d,1,0.8216,0.08801,0.02974,0.1276,0.1702,0.5466,2.862,2.2
 19,147,Tosin,Tottenham,DEF,Manchester City,False,2027-01-03 16:30:00+00:00,4.3,0.1,d,1,0.06307,0.001115,0.00222,0.009795,0.007749,0.03883,0.1915,0
 19,401,Marmoush,Tottenham,FWD,Manchester City,False,2027-01-03 16:30:00+00:00,7,1.7,a,1,0.6617,0.1127,0.0658,0.1028,0.1801,0.003006,2.493,2
 19,403,Sávio,Tottenham,MID,Manchester City,False,2027-01-03 16:30:00+00:00,6.4,0.3,i,0,0,0,0,0,0,0,0,0
@@ -2754,7 +2754,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,292,Ömür,Hull,MID,Nottingham Forest,False,2027-01-05 19:30:00+00:00,4.8,0,a,1,0,0,0,0,0,0,0,0
 20,293,Kamara,Hull,MID,Nottingham Forest,False,2027-01-05 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 20,294,Zambrano,Hull,MID,Nottingham Forest,False,2027-01-05 19:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
-20,295,McBurnie,Hull,FWD,Nottingham Forest,False,2027-01-05 19:30:00+00:00,5.6,3.5,d,1,0.7879,0.1941,0.08742,0.2078,0.3121,0.003467,2.752,5.2
+20,295,McBurnie,Hull,FWD,Nottingham Forest,False,2027-01-05 19:30:00+00:00,5.6,3.4,d,1,0.7879,0.1941,0.08742,0.2078,0.3121,0.003467,2.752,5.2
 20,296,Akintola,Hull,MID,Nottingham Forest,False,2027-01-05 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 20,297,Gyabi,Hull,MID,Nottingham Forest,False,2027-01-05 19:30:00+00:00,4.4,0,d,1,0,0,0,0,0,,,0
 20,298,Destan,Hull,FWD,Nottingham Forest,False,2027-01-05 19:30:00+00:00,4.5,0.1,u,0,0,0,0,0,0,0,0,0
@@ -2793,13 +2793,13 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,49,Iling Jr,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 20,50,Burrowes,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,4.3,0.4,a,1,0,0,0,0,0,,,0
 20,51,George Hemmings,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,4.2,0.6,a,1,0,0.003504,0.004486,0,0.0009481,,,0
-20,52,Alysson,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,5,1.8,a,1,0.4714,0.1149,0.1115,0.09457,0.1826,,,6
+20,52,Alysson,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,5,1.9,a,1,0.4714,0.1149,0.1115,0.09457,0.1826,,,6
 20,53,Manzambi,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,6.3,8.7,a,1,0.6617,0.2363,0.1883,0.1327,0.3846,0.185,4.036,4.8
 20,54,Gomes,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,5.5,0.2,a,1,0.4665,0.03805,0.0709,0.09358,0.07481,0.3822,1.902,5.4
 20,55,Watkins,Aston Villa,FWD,Everton,False,2027-01-05 19:30:00+00:00,7.8,2.1,u,0,0,0,0,0,0,0,0,0
 20,56,Abraham,Aston Villa,FWD,Everton,False,2027-01-05 19:30:00+00:00,5.5,0.2,a,1,0,0,0,0,0,0,0,0
 20,160,Garnacho,Aston Villa,MID,Everton,False,2027-01-05 19:30:00+00:00,5.6,0.2,n,0,0,0,0,0,0,0,0,0
-20,166,N.Jackson,Aston Villa,FWD,Everton,False,2027-01-05 19:30:00+00:00,7.1,31.5,a,1,0.7879,0.3242,0.1261,0.1581,0.4958,,,5.4
+20,166,N.Jackson,Aston Villa,FWD,Everton,False,2027-01-05 19:30:00+00:00,7.1,31.6,a,1,0.7879,0.3242,0.1261,0.1581,0.4958,,,5.4
 20,582,Madjo,Aston Villa,FWD,Everton,False,2027-01-05 19:30:00+00:00,5.3,0.3,a,1,0,0.05186,0.02165,0,0.05493,0,1.1,2.8
 20,596,Ruggeri,Aston Villa,DEF,Everton,False,2027-01-05 19:30:00+00:00,4.3,0,a,1,0,0,0,0,0,0,0,0
 20,597,Suzuki,Aston Villa,GKP,Everton,False,2027-01-05 19:30:00+00:00,5.1,3.9,a,1,1,0,0.005409,0.2006,0.2007,0,2.946,3.4
@@ -2844,7 +2844,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,469,N.Williams,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,4.8,4.4,a,1,1,0.06088,0.117,0.3466,0.3375,0.2829,4.377,2.2
 20,470,Morato,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 20,471,Milenković,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,5.4,0.7,a,1,0.5464,0.01232,0.01224,0.1894,0.1269,0.3448,2.174,0.4
-20,472,Murillo,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,5.5,2.1,s,1,1,0.05886,0.03587,0.3466,0.2779,1.074,4.689,0
+20,472,Murillo,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,5.5,2,s,1,1,0.05886,0.03587,0.3466,0.2779,1.074,4.689,0
 20,473,Aina,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,4.1,1.1,a,1,0,0.001359,0.002356,0,0,0,0.2133,0.2
 20,474,Jair Cunha,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,4.4,0.3,a,1,1,0.04345,0.04153,0.3466,0.2666,0.3893,4.119,2.6
 20,475,Savona,Nottingham Forest,DEF,Hull,True,2027-01-05 19:30:00+00:00,4.5,0,i,0,0,0,0,0,0,0,0,0
@@ -2881,10 +2881,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,121,Mitoma,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5.9,0,i,0,0,0,0,0,0,0,0,0
 20,122,Minteh,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5.8,0,a,1,0,0.02108,0.02916,0,0.008993,0,0.7962,0.6
 20,123,Hinshelwood,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5.8,0.5,a,1,0.1784,0.1042,0.03931,0.05146,0.1176,0.02468,1.861,1.4
-20,124,Groß,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,6.3,48.3,a,1,1,0.115,0.2664,0.2885,0.2982,0.1952,4.004,4.4
+20,124,Groß,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,6.3,48.4,a,1,1,0.115,0.2664,0.2885,0.2982,0.1952,4.004,4.4
 20,125,Georginio,Brighton,FWD,Bournemouth,True,2027-01-05 19:30:00+00:00,5.2,0.3,a,1,0.4883,0.0978,0.1866,0.1409,0.1846,0.03267,2.656,1.6
 20,126,O'Riley,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5.4,0.1,a,1,0,0,0,0,0,0,0,0
-20,127,Gomez,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5,4.2,a,1,1,0.172,0.1194,0.2885,0.2988,0.2833,4.089,4.4
+20,127,Gomez,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5,4.3,a,1,1,0.172,0.1194,0.2885,0.2988,0.2833,4.089,4.4
 20,128,Buonanotte,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 20,129,Ayari,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5.3,1.8,a,1,0.8216,0.1226,0.07267,0.237,0.2012,0.1997,3.291,2
 20,130,Wieffer,Brighton,DEF,Bournemouth,True,2027-01-05 19:30:00+00:00,4.8,0.1,a,1,0,0.0103,0.01456,0,0.01212,0,0.305,0.8
@@ -2896,10 +2896,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,138,Kostoulas,Brighton,FWD,Bournemouth,True,2027-01-05 19:30:00+00:00,5.4,5.2,a,1,0.5117,0.1831,0.0704,0.1476,0.2724,0.002771,2.58,2.4
 20,139,Ferguson,Brighton,FWD,Bournemouth,True,2027-01-05 19:30:00+00:00,4.9,0,i,0,0,0,0,0,0,,,0
 20,328,Struijk,Brighton,DEF,Bournemouth,True,2027-01-05 19:30:00+00:00,4.9,0.1,a,1,0.3905,0.03658,0.02257,0.1127,0.1109,0.2595,1.706,3
-20,504,Vuskovic,Brighton,DEF,Bournemouth,True,2027-01-05 19:30:00+00:00,5.5,13.5,a,1,0.85,0.123,0.03164,0.2452,0.2765,,,3.8
+20,504,Vuskovic,Brighton,DEF,Bournemouth,True,2027-01-05 19:30:00+00:00,5.5,13.6,a,1,0.85,0.123,0.03164,0.2452,0.2765,,,3.8
 20,594,David,Brighton,FWD,Bournemouth,True,2027-01-05 19:30:00+00:00,5.9,0.2,a,1,0,0,0,0,0,0,0,0
 20,600,Osman,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,4.9,0,a,1,0,0.003521,0.003126,0,0,0,0.3031,0.4
-20,605,Yalcouyé,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,4.3,1.5,i,0,0,0,0,0,0,,,0
+20,605,Yalcouyé,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,4.3,1.4,i,0,0,0,0,0,0,,,0
 20,614,Hadjam,Brighton,DEF,Bournemouth,True,2027-01-05 19:30:00+00:00,4.5,0,a,1,0,0.02042,0.009339,0,0.01362,0,0.4463,0.4
 20,624,Cozier-Duberry,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 20,639,Andrés,Brighton,MID,Bournemouth,True,2027-01-05 19:30:00+00:00,5.5,0,a,1,0.8189,0.1013,0.06223,0.2363,0.1697,0.2289,2.55,2
@@ -2909,14 +2909,14 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,83,Valdimarsson,Brentford,GKP,Arsenal,False,2027-01-05 19:30:00+00:00,4.4,0.1,a,1,0,0,0,0,0,0,0,0
 20,84,Collins,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,5.4,0.7,i,1,0,0.003109,0.002883,0,0.002538,0,0.1033,0
 20,85,Van den Berg,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.9,0.3,a,1,1,0.05533,0.05773,0.1805,0.1913,0.6007,3.43,5
-20,86,Lewis-Potter,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.6,3.1,a,1,0.8939,0.0842,0.08273,0.1614,0.1676,0.03769,2.93,6.4
+20,86,Lewis-Potter,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.6,3.2,a,1,0.8939,0.0842,0.08273,0.1614,0.1676,0.03769,2.93,6.4
 20,87,Ajer,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.7,6.1,d,1,1,0.03626,0.03176,0.1805,0.1539,0.8535,3.322,3.6
 20,88,Kayode,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.5,6.7,a,1,1,0.03671,0.06179,0.1805,0.1757,0.1976,2.801,5
 20,89,Henry,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.3,0.1,i,0,0,0,0,0,0,0,0,0
 20,90,Hickey,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.4,0,i,1,0.075,0.005099,0.005487,0.01354,0.009779,0.0231,0.3784,0
 20,92,Ji-soo,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 20,93,Schuster,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-20,94,Schade,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.8,7.5,a,1,0.4487,0.1143,0.04893,0.081,0.1506,0.01786,2.247,2
+20,94,Schade,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.8,7.4,a,1,0.4487,0.1143,0.04893,0.081,0.1506,0.01786,2.247,2
 20,95,O.Dango,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,6.3,2.3,a,1,0.8309,0.1508,0.1337,0.15,0.2684,0.1161,3.521,7
 20,96,Damsgaard,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.2,0.3,a,1,0.6667,0.04814,0.1263,0.1204,0.1299,0.2246,2.655,2.6
 20,97,Jensen,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.4,0.1,a,1,0.1642,0.01365,0.04768,0.02964,0.001668,0.04386,1.451,1.6
@@ -2939,7 +2939,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,3,Meslier,Arsenal,GKP,Brentford,True,2027-01-05 19:30:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 20,4,Gabriel,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,8.3,29.5,a,1,1,0.1776,0.07054,0.3414,0.4174,0.7068,5.451,3.2
 20,5,J.Timber,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,6.5,1.6,a,1,0.6835,0.07963,0.07694,0.2334,0.2583,0.1503,3.18,2
-20,6,Saliba,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,5.9,1.1,a,1,0.1784,0.008538,0.0108,0.06091,0.05019,0.0755,0.5749,1
+20,6,Saliba,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,5.9,1.2,a,1,0.1784,0.008538,0.0108,0.06091,0.05019,0.0755,0.5749,1
 20,7,Lewis-Skelly,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,5.2,0.4,a,1,0.075,0.01036,0.01239,0.02561,0,0.007679,0.8639,1
 20,8,Calafiori,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,5.6,40.4,a,1,0.5966,0.08761,0.05657,0.2037,0.2355,0.04108,2.867,1.6
 20,9,Hincapie,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,5.2,0.7,a,1,0.1784,0.01019,0.0365,0.06091,0.05644,0.1183,1.392,1
@@ -2948,7 +2948,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,12,Saka,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,9.4,4.6,i,1,0.06307,0.02297,0.0167,0.02153,0.03801,0.01782,0.3685,0
 20,13,Rice,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,7.4,11.8,a,1,0.6716,0.05412,0.1732,0.2293,0.1588,0.3942,2.968,2.6
 20,14,Eze,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,6.2,1.2,a,1,0.5917,0.1126,0.072,0.202,0.1732,0.03975,2.697,5
-20,15,Ødegaard,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,6.6,15.5,a,1,0.85,0.1368,0.2728,0.2902,0.3144,0.08204,4.039,5
+20,15,Ødegaard,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,6.6,15.8,a,1,0.85,0.1368,0.2728,0.2902,0.3144,0.08204,4.039,5
 20,16,Madueke,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,6.2,0.9,a,1,0.9369,0.1064,0.2266,0.3199,0.262,0.06104,3.513,3.4
 20,17,Merino,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,5.6,0.3,a,1,0.2534,0.1245,0.06529,0.08651,0.1528,0.03027,2.191,1.6
 20,18,Martinelli,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,6.3,0.1,u,0,0,0,0,0,0,0,0,0
@@ -2958,15 +2958,15 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,23,Fábio Vieira,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 20,24,Nelson,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 20,25,Gyökeres,Arsenal,FWD,Brentford,True,2027-01-05 19:30:00+00:00,6.9,2.8,a,1,0.2534,0.1624,0.08642,0.08651,0.2348,0.001115,2.272,1
-20,26,Havertz,Arsenal,FWD,Brentford,True,2027-01-05 19:30:00+00:00,7.4,5.8,a,1,0.7466,0.2717,0.09149,0.2549,0.4137,0.003004,3.525,4.4
+20,26,Havertz,Arsenal,FWD,Brentford,True,2027-01-05 19:30:00+00:00,7.4,5.9,a,1,0.7466,0.2717,0.09149,0.2549,0.4137,0.003004,3.525,4.4
 20,27,G.Jesus,Arsenal,FWD,Brentford,True,2027-01-05 19:30:00+00:00,5.9,0.1,u,0,0,0,0,0,0,0,0,0
-20,31,Konsa,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,4.7,19.1,a,1,0.8216,0.05092,0.02261,0.2805,0.2234,0.3874,3.277,1
+20,31,Konsa,Arsenal,DEF,Brentford,True,2027-01-05 19:30:00+00:00,4.6,18.9,a,1,0.8216,0.05092,0.02261,0.2805,0.2234,0.3874,3.277,1
 20,452,Bruno G.,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,6.7,1.8,a,1,0.925,0.1482,0.1227,0.3158,0.2633,0.3178,3.603,3.6
 20,557,Tzolis,Arsenal,MID,Brentford,True,2027-01-05 19:30:00+00:00,6,3.4,a,1,0.1953,0.02833,0.06542,0.06667,0.04796,0.02332,1.321,2.4
 20,57,Petrović,Bournemouth,GKP,Brighton,False,2027-01-05 19:30:00+00:00,4.5,3.7,a,1,1,0,0.001383,0.2063,0.0905,0,2.694,3.4
 20,58,Forster,Bournemouth,GKP,Brighton,False,2027-01-05 19:30:00+00:00,3.9,2.9,a,1,0,0,0,0,0,0,0,0
 20,59,Dennis,Bournemouth,GKP,Brighton,False,2027-01-05 19:30:00+00:00,4,0.1,u,0,0,0,0,0,0,0,0,0
-20,60,Hill,Bournemouth,DEF,Brighton,False,2027-01-05 19:30:00+00:00,5.9,10.5,a,1,1,0.02181,0.06231,0.2063,0.1765,1.18,3.95,7
+20,60,Hill,Bournemouth,DEF,Brighton,False,2027-01-05 19:30:00+00:00,5.9,10.7,a,1,1,0.02181,0.06231,0.2063,0.1765,1.18,3.95,7
 20,61,Truffert,Bournemouth,DEF,Brighton,False,2027-01-05 19:30:00+00:00,5.4,3.4,a,1,1,0.03402,0.116,0.2063,0.2268,0.4338,3.16,2.6
 20,62,Diakité,Bournemouth,DEF,Brighton,False,2027-01-05 19:30:00+00:00,4.9,0.1,a,1,0,0.0009325,0.001479,0,0,0,0.5953,0.4
 20,63,Milosavljević,Bournemouth,DEF,Brighton,False,2027-01-05 19:30:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
@@ -2985,7 +2985,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,76,Tóth.A,Bournemouth,MID,Brighton,False,2027-01-05 19:30:00+00:00,4.8,0,i,0,0,0,0,0,0,,,0
 20,77,Adli,Bournemouth,MID,Brighton,False,2027-01-05 19:30:00+00:00,4.8,0,a,1,0.1784,0.04229,0.02063,0.03681,0.03949,0.04627,1.298,1
 20,78,Kroupi.Jr,Bournemouth,MID,Brighton,False,2027-01-05 19:30:00+00:00,7.3,0.8,a,1,0.1784,0.09524,0.04645,0.03681,0.1059,0.01278,1.736,1.2
-20,79,Evanilson,Bournemouth,FWD,Brighton,False,2027-01-05 19:30:00+00:00,6.7,31,a,1,1,0.2373,0.1063,0.2063,0.3812,0.0022,3.652,3.8
+20,79,Evanilson,Bournemouth,FWD,Brighton,False,2027-01-05 19:30:00+00:00,6.7,31.1,a,1,1,0.2373,0.1063,0.2063,0.3812,0.0022,3.652,3.8
 20,80,Enes Ünal,Bournemouth,FWD,Brighton,False,2027-01-05 19:30:00+00:00,5.5,0,u,0,0,0,0,0,0,,,0
 20,81,Rodríguez,Bournemouth,FWD,Brighton,False,2027-01-05 19:30:00+00:00,6,0.2,a,1,0,0.01528,0.005725,0,0.007031,0,0.672,0.4
 20,566,Silva,Bournemouth,DEF,Brighton,False,2027-01-05 19:30:00+00:00,5.2,6.4,a,1,1,0.09439,0.01985,0.2063,0.2184,1.272,4.222,4.8
@@ -3032,7 +3032,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,353,Pecsi,Liverpool,GKP,Sunderland,False,2027-01-05 20:15:00+00:00,4,0,u,0,0,0,0,0,0,0,0,0
 20,354,Jaros,Liverpool,GKP,Sunderland,False,2027-01-05 20:15:00+00:00,4,0,i,0,0,0,0,0,0,0,0,0
 20,355,Davies,Liverpool,GKP,Sunderland,False,2027-01-05 20:15:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
-20,356,Virgil,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,6.5,14,d,1,1,0.08845,0.0238,0.3714,0.3133,0.8783,4.91,1.3
+20,356,Virgil,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,6.5,13.9,d,1,1,0.08845,0.0238,0.3714,0.3133,0.8783,4.91,1.3
 20,357,Frimpong,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,5.1,1.1,a,1,0.15,0.006115,0.03144,0.05571,0.0507,0.02206,1.052,0.4
 20,358,Kerkez,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,5.2,1.8,a,1,0.8216,0.03579,0.06467,0.3051,0.2485,0.08117,3.45,3.6
 20,359,Gomez,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,4.9,0,a,1,0,0.001571,0.004098,0,0,0,0.5201,1.4
@@ -3042,9 +3042,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,363,Leoni,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,3.9,0,i,0,0,0,0,0,0,,,0
 20,364,Tsimikas,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,4.8,0.1,a,1,0.1784,0.008898,0.008482,0.06625,0.04805,,,0.4
 20,365,Ramsay,Liverpool,DEF,Sunderland,False,2027-01-05 20:15:00+00:00,4,0.1,u,0,0,0,0,0,0,,,0
-20,366,Wirtz,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,8,36.4,a,1,1,0.1986,0.189,0.3714,0.3619,0.06803,4.361,7.2
-20,367,Gakpo,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,7,4.8,a,1,0.2703,0.05016,0.0502,0.1004,0.09306,0.04319,1.179,0.6
-20,368,Szoboszlai,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,6.9,17.7,a,1,0.7727,0.1041,0.2059,0.287,0.2393,0.3259,3.688,5.2
+20,366,Wirtz,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,8.1,36.4,a,1,1,0.1986,0.189,0.3714,0.3619,0.06803,4.361,7.2
+20,367,Gakpo,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,7,4.7,a,1,0.2703,0.05016,0.0502,0.1004,0.09306,0.04319,1.179,0.6
+20,368,Szoboszlai,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,6.9,17.6,a,1,0.7727,0.1041,0.2059,0.287,0.2393,0.3259,3.688,5.2
 20,369,Ngumoha,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,5.7,0.8,a,1,0.3045,0.06587,0.08663,0.1131,0.0946,0.03851,2.14,3.6
 20,370,Chiesa,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,5.3,0,a,1,0,0,0,0,0,0,0,0
 20,371,Gravenberch,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,5.8,0.7,i,0,0,0,0,0,0,0,0,0
@@ -3055,7 +3055,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,376,Bajcetic,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 20,377,Munoz,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,6.4,0.6,a,1,0.4536,0.08409,0.05625,0.1685,0.1184,0.05418,1.991,3.2
 20,378,McConnell,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,4.3,0.2,a,1,0,0.0003365,0.0003391,0,0,,,0.2
-20,379,Isak,Liverpool,FWD,Sunderland,False,2027-01-05 20:15:00+00:00,9.3,27,a,1,1,0.399,0.08496,0.3714,0.602,0.00352,4.456,2.6
+20,379,Isak,Liverpool,FWD,Sunderland,False,2027-01-05 20:15:00+00:00,9.3,26.9,a,1,1,0.399,0.08496,0.3714,0.602,0.00352,4.456,2.6
 20,380,Ekitiké,Liverpool,FWD,Sunderland,False,2027-01-05 20:15:00+00:00,7.4,0.1,i,0,0,0,0,0,0,0,0,0
 20,381,Koumas,Liverpool,MID,Sunderland,False,2027-01-05 20:15:00+00:00,4.9,0,a,1,0,0.02157,0.01526,0,0,0,1.154,1
 20,382,Danns,Liverpool,FWD,Sunderland,False,2027-01-05 20:15:00+00:00,4.5,0.2,a,1,0,0,0,0,0,,,0
@@ -3070,7 +3070,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,199,Benitez,Crystal Palace,GKP,Chelsea,True,2027-01-06 19:30:00+00:00,4.4,0.1,a,1,0.1381,0,0.001229,0.0169,0.02784,0,0.2753,0
 20,202,Richards,Crystal Palace,DEF,Chelsea,True,2027-01-06 19:30:00+00:00,4.8,0.5,a,1,1,0.05665,0.02858,0.1224,0.1373,1.065,3.135,2.2
 20,203,Canvot,Crystal Palace,DEF,Chelsea,True,2027-01-06 19:30:00+00:00,4.7,0.1,a,1,0.6178,0.04233,0.02292,0.0756,0.09277,0.5751,1.852,1.6
-20,204,Mitchell,Crystal Palace,DEF,Chelsea,True,2027-01-06 19:30:00+00:00,4.3,3,d,1,0.6095,0.05862,0.08408,0.07458,0.1506,0.2179,2.1,0.4
+20,204,Mitchell,Crystal Palace,DEF,Chelsea,True,2027-01-06 19:30:00+00:00,4.2,3,d,1,0.6095,0.05862,0.08408,0.07458,0.1506,0.2179,2.1,0.4
 20,205,Sosa,Crystal Palace,DEF,Chelsea,True,2027-01-06 19:30:00+00:00,4.5,0,u,0,0,0,0,0,0,,,0
 20,206,Chadi Riad,Crystal Palace,DEF,Chelsea,True,2027-01-06 19:30:00+00:00,4.3,0,i,0,0,0,0,0,0,0,0,0
 20,207,Mingueza,Crystal Palace,DEF,Chelsea,True,2027-01-06 19:30:00+00:00,4.2,0,d,1,0.4682,0.0393,0.04335,0.0573,0.0961,0.1263,1.361,1.2
@@ -3101,7 +3101,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,644,Timber,Crystal Palace,MID,Chelsea,True,2027-01-06 19:30:00+00:00,4.9,0,a,1,0.1261,0.04432,0.07107,0.01544,0.05599,0.08002,1.548,1.6
 20,647,Osorio,Crystal Palace,MID,Chelsea,True,2027-01-06 19:30:00+00:00,5.4,0,a,1,0.2121,0.05227,0.04708,0.02596,0.06593,0.05701,1.31,4.2
 20,28,Martinez,Chelsea,GKP,Crystal Palace,False,2027-01-06 19:30:00+00:00,4.9,3.1,a,1,0.7297,0,0.02424,0.1278,0.1832,0,2.008,2.4
-20,40,Rogers,Chelsea,MID,Crystal Palace,False,2027-01-06 19:30:00+00:00,8,41,a,1,1,0.2735,0.3172,0.1751,0.5211,0.1148,4.992,4.4
+20,40,Rogers,Chelsea,MID,Crystal Palace,False,2027-01-06 19:30:00+00:00,8,41.1,a,1,1,0.2735,0.3172,0.1751,0.5211,0.1148,4.992,4.4
 20,101,Henderson,Chelsea,MID,Crystal Palace,False,2027-01-06 19:30:00+00:00,4.9,0.8,a,1,0.6987,0.05111,0.1427,0.1223,0.1543,0.1389,2.347,1
 20,136,Welbeck,Chelsea,FWD,Crystal Palace,False,2027-01-06 19:30:00+00:00,5.7,0.6,a,1,0.2121,0.182,0.05762,0.03715,0.2512,0.0008535,2.365,1.2
 20,140,Sánchez,Chelsea,GKP,Crystal Palace,False,2027-01-06 19:30:00+00:00,4.9,0.5,u,0,0,0,0,0,0,0,0,0
@@ -3166,7 +3166,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,650,Affengruber,Fulham,DEF,Tottenham,True,2027-01-06 19:30:00+00:00,4.4,0.4,a,1,1,0.0358,0.02886,0.3115,0.2291,0.8299,3.982,2
 20,674,Kaiser,Fulham,GKP,Tottenham,True,2027-01-06 19:30:00+00:00,4,0,a,1,0,0,0,0,0,0,0,0
 20,680,Casey,Fulham,MID,Tottenham,True,2027-01-06 19:30:00+00:00,4.5,0,a,1,0.25,0.03801,0.0383,0.07789,0.0646,0.08959,1.187,1.3
-20,112,Van Hecke,Tottenham,DEF,Fulham,False,2027-01-06 19:30:00+00:00,5.3,24,d,1,0.8216,0.09566,0.03233,0.2337,0.2426,0.5466,3.675,2.2
+20,112,Van Hecke,Tottenham,DEF,Fulham,False,2027-01-06 19:30:00+00:00,5.3,23.7,d,1,0.8216,0.09566,0.03233,0.2337,0.2426,0.5466,3.675,2.2
 20,147,Tosin,Tottenham,DEF,Fulham,False,2027-01-06 19:30:00+00:00,4.3,0.1,d,1,0.06307,0.001211,0.002413,0.01794,0.01282,0.03883,0.2445,0
 20,401,Marmoush,Tottenham,FWD,Fulham,False,2027-01-06 19:30:00+00:00,7,1.7,a,1,0.6617,0.1225,0.07152,0.1882,0.1968,0.003006,2.566,2
 20,403,Sávio,Tottenham,MID,Fulham,False,2027-01-06 19:30:00+00:00,6.4,0.3,i,0,0,0,0,0,0,0,0,0
@@ -3229,7 +3229,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,317,Hirst,Ipswich,FWD,Coventry,True,2027-01-06 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 20,318,Philogene,Ipswich,MID,Coventry,True,2027-01-06 19:30:00+00:00,5.4,0.1,a,1,0.1642,0.05905,0.03367,0.04255,0.07131,0.02942,1.302,0.4
 20,319,Szmodics,Ipswich,MID,Coventry,True,2027-01-06 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
-20,320,Akpom,Ipswich,FWD,Coventry,True,2027-01-06 19:30:00+00:00,4.9,0.7,a,1,0,0.01188,0.003349,0,0.003693,0,0.573,0.2
+20,320,Akpom,Ipswich,FWD,Coventry,True,2027-01-06 19:30:00+00:00,4.9,0.6,a,1,0,0.01188,0.003349,0,0.003693,0,0.573,0.2
 20,321,Walle Egeli,Ipswich,FWD,Coventry,True,2027-01-06 19:30:00+00:00,4.3,2.1,a,1,0,0,0,0,0,0,0,0
 20,322,Al-Hamadi,Ipswich,FWD,Coventry,True,2027-01-06 19:30:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 20,323,McAteer,Ipswich,MID,Coventry,True,2027-01-06 19:30:00+00:00,4.2,0.8,a,1,0,0,0,0,0,0,0,0
@@ -3242,9 +3242,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,592,Ouattara,Ipswich,DEF,Coventry,True,2027-01-06 19:30:00+00:00,4,1,a,1,0.8739,0.04872,0.1591,0.2264,0.2824,0.2635,3.408,1.2
 20,602,Humphreys,Ipswich,MID,Coventry,True,2027-01-06 19:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 20,619,Palacios,Ipswich,MID,Coventry,True,2027-01-06 19:30:00+00:00,5,0,i,0,0,0,0,0,0,0,0,0
-20,640,Flemming,Ipswich,FWD,Coventry,True,2027-01-06 19:30:00+00:00,5.5,0.1,a,1,0.1261,0.2133,0.02538,0.03269,0.2816,0.0006343,2.232,1.2
+20,640,Flemming,Ipswich,FWD,Coventry,True,2027-01-06 19:30:00+00:00,5.4,0.1,a,1,0.1261,0.2133,0.02538,0.03269,0.2816,0.0006343,2.232,1.2
 20,91,Pinnock,Coventry,DEF,Ipswich,False,2027-01-06 19:30:00+00:00,4.5,0.1,a,1,1,0.03866,0.0356,0.179,0.1581,1.154,3.537,2.2
-20,104,Onyeka,Coventry,MID,Ipswich,False,2027-01-06 19:30:00+00:00,4.8,0.1,a,1,0.15,0.01645,0.02132,0.02686,0.01251,,,0.8
+20,104,Onyeka,Coventry,MID,Ipswich,False,2027-01-06 19:30:00+00:00,4.7,0.1,a,1,0.15,0.01645,0.02132,0.02686,0.01251,,,0.8
 20,110,Rushworth,Coventry,GKP,Ipswich,False,2027-01-06 19:30:00+00:00,4.4,0.8,a,1,1,0,0.03839,0.179,0.4064,0,3.725,2.4
 20,171,Dovin,Coventry,GKP,Ipswich,False,2027-01-06 19:30:00+00:00,4,0.6,u,0,0,0,0,0,0,0,0,0
 20,172,Wilson,Coventry,GKP,Ipswich,False,2027-01-06 19:30:00+00:00,4.4,0.3,a,1,0,0,0,0,0,0,0,0
@@ -3286,9 +3286,9 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,329,Rodon,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.2,0.4,a,1,0.1784,0.009247,0.006992,0.04249,0.03157,0.09869,0.8765,0.4
 20,330,Bogle,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.9,11.8,a,1,0.8216,0.07813,0.08578,0.1957,0.245,0.09437,2.748,3.4
 20,331,Gudmundsson,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.5,0.2,a,1,0.7155,0.01895,0.07769,0.1705,0.1641,0.09588,2.285,4.4
-20,332,Justin,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.6,3.2,a,1,0.8216,0.07194,0.1335,0.1957,0.2684,0.4303,3.505,3.4
+20,332,Justin,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.6,3.3,a,1,0.8216,0.07194,0.1335,0.1957,0.2684,0.4303,3.505,3.4
 20,333,Bornauw,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-20,334,Muharemović,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,5.3,12.8,a,1,1,0.07269,0.1366,0.2382,0.2988,1.154,4.77,4.6
+20,334,Muharemović,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,5.4,12.9,a,1,1,0.07269,0.1366,0.2382,0.2988,1.154,4.77,4.6
 20,335,Stach,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,5.9,1.3,a,1,0.06307,0.04192,0.06655,0.01502,0.04214,0.04583,1.469,0.8
 20,336,Okafor,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,5.7,1.2,i,1,0.5176,0.1036,0.07498,0.1233,0.1593,0.0265,2.374,0
 20,337,Aaronson,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -3299,11 +3299,11 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,343,James,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,4.9,0.1,a,1,0.08919,0.02194,0.01761,0.02125,0.02898,0.01743,0.587,0.2
 20,344,Gruev,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,5,0,a,1,0,9.125e-05,0.0001679,0,0,0,0.107,0.2
 20,345,Tanaka,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,4.9,0.3,a,1,0.8216,0.09113,0.103,0.1957,0.178,0.2496,3.21,2.2
-20,346,Calvert-Lewin,Leeds,FWD,Manchester City,True,2027-01-06 20:15:00+00:00,6.4,26.6,a,1,1,0.4674,0.05356,0.2382,0.6857,0.0022,4.718,6.6
+20,346,Calvert-Lewin,Leeds,FWD,Manchester City,True,2027-01-06 20:15:00+00:00,6.4,26.7,a,1,1,0.4674,0.05356,0.2382,0.6856,0.0022,4.718,6.6
 20,347,Nmecha,Leeds,FWD,Manchester City,True,2027-01-06 20:15:00+00:00,5.2,0.3,a,1,0.1061,0.1123,0.06005,0.02527,0.1536,0.0008786,1.764,1.4
 20,348,Piroe,Leeds,FWD,Manchester City,True,2027-01-06 20:15:00+00:00,5,0,u,0,0,0,0,0,0,0,0,0
 20,349,Mateo Joseph,Leeds,FWD,Manchester City,True,2027-01-06 20:15:00+00:00,4.4,0,i,0,0,0,0,0,0,,,0
-20,385,Trafford,Leeds,GKP,Manchester City,True,2027-01-06 20:15:00+00:00,5.2,10.4,a,1,1,0,0.004014,0.2382,0.1206,0,2.932,4.6
+20,385,Trafford,Leeds,GKP,Manchester City,True,2027-01-06 20:15:00+00:00,5.2,10.5,a,1,1,0,0.004014,0.2382,0.1206,0,2.932,4.6
 20,598,Elvedi,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.5,0.4,a,1,0.925,0.05989,0.09713,0.2204,0.2483,0.8998,4.008,5.4
 20,603,Lienou,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4,0.1,a,1,0,0,0,0,0,,,0
 20,604,Cresswell,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,4.4,0.1,a,1,0,0,0,0,0,,,0
@@ -3317,7 +3317,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,386,Bettinelli,Manchester City,GKP,Leeds,False,2027-01-06 20:15:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
 20,387,O'Reilly,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,6.2,7.5,a,1,0.4013,0.07517,0.04101,0.09861,0.1447,0.04568,2.27,3
 20,388,Guéhi,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,5.9,11.5,a,1,0.7297,0.06323,0.05058,0.1793,0.1921,0.385,2.858,3.2
-20,389,Matheus N.,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,5.9,0.9,a,1,0.6928,0.01137,0.04284,0.1702,0.132,0.2563,2.414,2.4
+20,389,Matheus N.,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,5.9,0.9,a,1,0.6928,0.01137,0.04285,0.1702,0.132,0.2563,2.414,2.4
 20,390,Rúben,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,5.5,1.7,a,1,0.6716,0.01393,0.01837,0.165,0.1169,0.2184,2.164,1.2
 20,391,Gvardiol,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,5.5,17.5,a,1,0.4926,0.06312,0.06162,0.121,0.16,0.1716,2.516,3.4
 20,392,Aït-Nouri,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,5.1,0.3,a,1,0,0,0,0,0,0,0,0
@@ -3327,7 +3327,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,396,Vitor Reis,Manchester City,DEF,Leeds,False,2027-01-06 20:15:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 20,397,Semenyo,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,8.1,5.3,a,1,0.2121,0.03995,0.03107,0.05212,0.05815,0.03144,1.1,1
 20,398,Foden,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,6.8,1.5,a,1,0.1892,0.07154,0.07438,0.04649,0.09659,0.04283,1.778,0.8
-20,399,Cherki,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,7.5,19.4,a,1,0.1061,0.04603,0.07546,0.02606,0.06978,0.02039,1.212,0.6
+20,399,Cherki,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,7.5,19.3,a,1,0.1061,0.04603,0.07546,0.02606,0.06978,0.02039,1.212,0.6
 20,400,Doku,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,7.4,3.2,a,1,0.7879,0.09798,0.2115,0.1936,0.2349,0.04458,3.385,3.2
 20,402,Rodrigo,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,6.5,0,u,0,0,0,0,0,0,0,0,0
 20,404,Reijnders,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,6,0,u,0,0,0,0,0,0,0,0,0
@@ -3336,7 +3336,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,408,Phillips,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,5,0,u,0,0,0,0,0,0,,,0
 20,409,Mukasa,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,4.5,0.1,u,0,0,0,0,0,0,,,0
 20,410,Monga,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,4.9,0,u,0,0,0,0,0,0,0,0,0
-20,411,Haaland,Manchester City,FWD,Leeds,False,2027-01-06 20:15:00+00:00,15.8,77.9,a,1,1,0.5002,0.1275,0.2457,0.7511,0.002102,5.136,6.2
+20,411,Haaland,Manchester City,FWD,Leeds,False,2027-01-06 20:15:00+00:00,15.8,78,a,1,1,0.5002,0.1275,0.2457,0.7511,0.002102,5.136,6.2
 20,481,Anderson,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,6.2,3.5,a,1,0.9369,0.06511,0.1615,0.2302,0.1832,0.8982,3.772,4.8
 20,587,Rulli,Manchester City,GKP,Leeds,False,2027-01-06 20:15:00+00:00,4.9,0,a,1,0,0,0,0,0,0,0,0
 20,616,Bouaddi,Manchester City,MID,Leeds,False,2027-01-06 20:15:00+00:00,5.5,0.3,a,1,0.5176,0.04026,0.05037,0.1272,0.07427,0.07949,1.97,2.8
@@ -3348,7 +3348,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,131,Baleba,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,4.8,0.1,i,0,0,0,0,0,0,0,0,0
 20,162,Andrey Santos,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,4.6,0.4,a,1,0.4394,0.05715,0.03353,0.09949,0.0847,0.2303,1.668,1.4
 20,325,Darlow,Manchester United,GKP,Newcastle United,True,2027-01-07 20:00:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
-20,412,Lammens,Manchester United,GKP,Newcastle United,True,2027-01-07 20:00:00+00:00,4.7,6.2,a,1,1,0,0.004205,0.2264,0.3638,0,3.731,1.6
+20,412,Lammens,Manchester United,GKP,Newcastle United,True,2027-01-07 20:00:00+00:00,4.7,6.1,a,1,1,0,0.004205,0.2264,0.3638,0,3.731,1.6
 20,413,Bayindir,Manchester United,GKP,Newcastle United,True,2027-01-07 20:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
 20,414,Heaton,Manchester United,GKP,Newcastle United,True,2027-01-07 20:00:00+00:00,4,0.1,a,1,0,0,0,0,0,0,0,0
 20,415,Dorgu,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,5.7,0.3,a,1,0.2761,0.08699,0.07181,0.06253,0.1244,0.08656,1.761,1.2
@@ -3362,10 +3362,10 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,423,Shaw,Manchester United,DEF,Newcastle United,True,2027-01-07 20:00:00+00:00,4.2,2.8,a,1,0.1784,0.007411,0.02332,0.04039,0.03692,0.0559,0.9061,1.8
 20,424,Amass,Manchester United,DEF,Newcastle United,True,2027-01-07 20:00:00+00:00,3.9,0.2,a,1,0,0,0,0,0,,,0
 20,425,Fredricson,Manchester United,DEF,Newcastle United,True,2027-01-07 20:00:00+00:00,4,0,u,0,0,0,0,0,0,,,0
-20,426,B.Fernandes,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,11.7,21,a,1,0.925,0.2617,0.3984,0.2094,0.5409,0.2263,5.089,5.2
+20,426,B.Fernandes,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,11.7,20.9,a,1,0.925,0.2617,0.3984,0.2094,0.5409,0.2263,5.089,5.2
 20,427,Mbeumo,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,7.6,12.4,a,1,0.5455,0.2533,0.1338,0.1235,0.3694,0.01988,3.637,2.8
 20,428,Cunha,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,7.8,6.4,d,1,0.4074,0.09792,0.1084,0.09225,0.1544,0.06385,2.533,2.5
-20,429,Rashford,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,6.8,0.8,a,1,0,0,0,0,0,,,0.8
+20,429,Rashford,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,6.8,0.9,a,1,0,0,0,0,0,,,0.8
 20,430,Mount,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,5.4,0.1,a,1,0.2871,0.04869,0.05963,0.06502,0.06982,0.1457,1.812,1.6
 20,431,Amad,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,5.7,0.3,a,1,0.5117,0.08958,0.08808,0.1159,0.1608,0.02821,2.191,0.8
 20,432,Mainoo,Manchester United,MID,Newcastle United,True,2027-01-07 20:00:00+00:00,5.5,1,a,1,0.5606,0.02765,0.04668,0.1269,0.06967,0.6468,2.243,2.4
@@ -3383,7 +3383,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,442,Pope,Newcastle United,GKP,Manchester United,False,2027-01-07 20:00:00+00:00,4.8,0.8,a,1,0,0,0,0,0,0,0,0
 20,443,Gillespie,Newcastle United,GKP,Manchester United,False,2027-01-07 20:00:00+00:00,4.4,0,a,1,0,0,0,0,0,0,0,0
 20,444,Jaouen,Newcastle United,GKP,Manchester United,False,2027-01-07 20:00:00+00:00,4.4,0,i,0,0,0,0,0,0,0,0,0
-20,445,Thiaw,Newcastle United,DEF,Manchester United,False,2027-01-07 20:00:00+00:00,4.9,2.1,a,1,0.8358,0.09321,0.02853,0.1653,0.1992,0.5829,3.299,6
+20,445,Thiaw,Newcastle United,DEF,Manchester United,False,2027-01-07 20:00:00+00:00,4.9,2.2,a,1,0.8358,0.09321,0.02853,0.1653,0.1992,0.5829,3.299,6
 20,446,Schär,Newcastle United,DEF,Manchester United,False,2027-01-07 20:00:00+00:00,4.8,0.2,a,1,0.1642,0.009987,0.008326,0.03247,0.03056,0.1817,0.4943,0
 20,447,Botman,Newcastle United,DEF,Manchester United,False,2027-01-07 20:00:00+00:00,5,0.6,a,1,0.06307,0.003766,0.003985,0.01247,0.01014,0.07132,0.3184,0.4
 20,448,Burn,Newcastle United,DEF,Manchester United,False,2027-01-07 20:00:00+00:00,4.8,0.9,a,1,0.9369,0.05174,0.0356,0.1853,0.174,0.7503,3.058,4
@@ -3400,7 +3400,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,461,Touré,Newcastle United,MID,Manchester United,False,2027-01-07 20:00:00+00:00,5.6,0.1,a,1,0,0.003716,0.003709,0,0,0,0.182,0.2
 20,462,Steur,Newcastle United,MID,Manchester United,False,2027-01-07 20:00:00+00:00,4.6,0,a,1,0.1061,0.0357,0.02042,0.02098,0.04213,0.019,0.8244,0.2
 20,463,Woltemade,Newcastle United,FWD,Manchester United,False,2027-01-07 20:00:00+00:00,5.9,0.4,u,0,0,0,0,0,0,0,0,0
-20,464,Wissa,Newcastle United,FWD,Manchester United,False,2027-01-07 20:00:00+00:00,5.8,6.1,a,1,0.1691,0.1093,0.02953,0.03345,0.1467,0.000916,1.417,0.6
+20,464,Wissa,Newcastle United,FWD,Manchester United,False,2027-01-07 20:00:00+00:00,5.7,6.1,a,1,0.1691,0.1093,0.02953,0.03345,0.1467,0.000916,1.417,0.6
 20,465,Osula,Newcastle United,FWD,Manchester United,False,2027-01-07 20:00:00+00:00,5.8,0.5,a,1,0.9369,0.3822,0.08699,0.1853,0.573,0.004712,4.063,2.2
 20,466,Neave,Newcastle United,FWD,Manchester United,False,2027-01-07 20:00:00+00:00,4.5,0.3,u,0,0,0,0,0,0,,,0
 20,559,Bamba,Newcastle United,MID,Manchester United,False,2027-01-07 20:00:00+00:00,4.7,0.1,a,1,0,0.001632,0.001662,0,0,0,0.3415,0.6
