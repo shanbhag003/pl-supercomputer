@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T11:28:08",
+  "updated": "2026-12-16T01:46:37",
   "gameweek": 15,
   "matches_played": 150,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW15 settled at 2026-12-15 01:00 UTC, 10.5h ago",
+  "gate": "GW15 already published",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
@@ -51,9 +51,9 @@
   "biggest_moves": [
     {
       "team": "Coventry",
-      "d_xPts": -6.02,
+      "d_xPts": -6.01,
       "d_title": 0.0,
-      "d_releg": 26.1,
+      "d_releg": 26.09,
       "reason": "lost 0-6 at home to Aston Villa"
     },
     {
@@ -67,20 +67,20 @@
       "team": "Hull",
       "d_xPts": 3.27,
       "d_title": 0.13,
-      "d_releg": -1.77,
+      "d_releg": -1.75,
       "reason": "beat Tottenham 2-0 at home"
     },
     {
       "team": "Ipswich",
       "d_xPts": -2.92,
       "d_title": 0.0,
-      "d_releg": 6.91,
+      "d_releg": 6.93,
       "reason": "lost 0-3 at home to Newcastle United"
     },
     {
       "team": "Brentford",
-      "d_xPts": 2.85,
-      "d_title": 1.15,
+      "d_xPts": 2.84,
+      "d_title": 1.14,
       "d_releg": -0.03,
       "reason": "beat Fulham 2-0 away"
     }
