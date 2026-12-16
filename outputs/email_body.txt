@@ -10,7 +10,7 @@ TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
 1  Arsenal                   80    76.9%    98.5%
-2  Manchester City           69    10.3%    74.8%
+2  Manchester City           69    10.3%    74.9%
 3  Brentford                 65     4.5%    53.7%
 4  Liverpool                 65     3.1%    48.3%
 5  Brighton                  64     3.3%    50.2%
