@@ -10,7 +10,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,90,Hickey,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.4,0,i,1,0.06307,0.006718,0.00723,0.02206,0.02013,0.01943,0.3832,0
 16,92,Ji-soo,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 16,93,Schuster,Brentford,DEF,Newcastle United,True,2026-12-19 12:30:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-16,94,Schade,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.8,7.4,a,1,0.3773,0.1795,0.07687,0.1319,0.236,0.01502,2.587,2
+16,94,Schade,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.8,7.3,a,1,0.3773,0.1795,0.07687,0.1319,0.236,0.01502,2.587,2
 16,95,O.Dango,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,6.3,2.4,a,1,0.9108,0.2541,0.2252,0.3185,0.4409,0.1218,4.738,7
 16,96,Damsgaard,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.2,0.3,a,1,0.7727,0.09372,0.2457,0.2703,0.2467,0.2485,3.655,2.6
 16,97,Jensen,Brentford,MID,Newcastle United,True,2026-12-19 12:30:00+00:00,5.4,0.1,a,1,0.1381,0.02596,0.09061,0.04829,0.03419,0.03688,1.659,1.6
@@ -137,7 +137,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 16,331,Gudmundsson,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.5,0.2,a,1,0.7608,0.02186,0.08956,0.2894,0.2459,0.09831,3.198,4.4
 16,332,Justin,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.6,3.3,a,1,0.85,0.0802,0.1488,0.3233,0.3636,0.4287,4.445,3.4
 16,333,Bornauw,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-16,334,Muharemović,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,5.4,13.1,a,1,1,0.07913,0.1487,0.3804,0.3982,1.201,5.772,4.6
+16,334,Muharemović,Leeds,DEF,Fulham,True,2026-12-19 15:00:00+00:00,5.4,13.2,a,1,1,0.07913,0.1487,0.3804,0.3982,1.201,5.772,4.6
 16,335,Stach,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5.9,1.3,a,1,0,0.03023,0.04799,0,0.02379,0,1.018,0.8
 16,336,Okafor,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5.7,1.2,i,0,0,0,0,0,0,0,0,0
 16,337,Aaronson,Leeds,MID,Fulham,True,2026-12-19 15:00:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -727,7 +727,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,331,Gudmundsson,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.5,0.2,a,1,0.7608,0.02085,0.08543,0.1581,0.1641,0.09831,2.359,4.4
 17,332,Justin,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.6,3.3,a,1,0.85,0.07651,0.1419,0.1766,0.2679,0.4287,3.474,3.4
 17,333,Bornauw,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-17,334,Muharemović,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,5.4,13.1,a,1,1,0.07548,0.1418,0.2078,0.2873,1.201,4.652,4.6
+17,334,Muharemović,Leeds,DEF,Aston Villa,False,2026-12-26 12:30:00+00:00,5.4,13.2,a,1,1,0.07548,0.1418,0.2078,0.2873,1.201,4.652,4.6
 17,335,Stach,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,5.9,1.3,a,1,0,0.02884,0.04578,0,0.02102,0,1.001,0.8
 17,336,Okafor,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,5.7,1.2,i,0,0,0,0,0,0,0,0,0
 17,337,Aaronson,Leeds,MID,Aston Villa,False,2026-12-26 12:30:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -831,7 +831,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 17,90,Hickey,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.4,0,i,1,0.06307,0.008141,0.008761,0.02304,0.02322,0.01943,0.4055,0
 17,92,Ji-soo,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 17,93,Schuster,Brentford,DEF,Ipswich,False,2026-12-26 15:00:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-17,94,Schade,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.8,7.4,a,1,0.3773,0.2176,0.09314,0.1378,0.2903,0.01502,2.886,2
+17,94,Schade,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.8,7.3,a,1,0.3773,0.2176,0.09314,0.1378,0.2903,0.01502,2.886,2
 17,95,O.Dango,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,6.3,2.4,a,1,0.9108,0.308,0.2729,0.3328,0.5293,0.1218,5.253,7
 17,96,Damsgaard,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.2,0.3,a,1,0.7727,0.1136,0.2978,0.2823,0.2954,0.2485,3.971,2.6
 17,97,Jensen,Brentford,MID,Ipswich,False,2026-12-26 15:00:00+00:00,5.4,0.1,a,1,0.1381,0.03145,0.1098,0.05045,0.04998,0.03688,1.762,1.6
@@ -1416,7 +1416,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,331,Gudmundsson,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.5,0.2,a,1,0.7608,0.0155,0.06348,0.2393,0.1913,0.09831,2.762,4.4
 18,332,Justin,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.6,3.3,a,1,0.85,0.05685,0.1054,0.2674,0.2763,0.4287,3.79,3.4
 18,333,Bornauw,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-18,334,Muharemović,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,5.4,13.1,a,1,1,0.05609,0.1054,0.3145,0.3055,1.201,5.064,4.6
+18,334,Muharemović,Leeds,DEF,Hull,False,2026-12-29 19:30:00+00:00,5.4,13.2,a,1,1,0.05609,0.1054,0.3145,0.3055,1.201,5.064,4.6
 18,335,Stach,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5.9,1.3,a,1,0,0.02143,0.03401,0,0.006323,0,0.9142,0.8
 18,336,Okafor,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5.7,1.2,i,0,0,0,0,0,0,0,0,0
 18,337,Aaronson,Leeds,MID,Hull,False,2026-12-29 19:30:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -1846,7 +1846,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 18,90,Hickey,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.4,0,i,1,0.06307,0.008192,0.008817,0.0241,0.02394,0.01943,0.413,0
 18,92,Ji-soo,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 18,93,Schuster,Brentford,DEF,Coventry,False,2026-12-30 19:30:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-18,94,Schade,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.8,7.4,a,1,0.3773,0.2189,0.09373,0.1442,0.2921,0.01502,2.903,2
+18,94,Schade,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.8,7.3,a,1,0.3773,0.2189,0.09373,0.1442,0.2921,0.01502,2.903,2
 18,95,O.Dango,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,6.3,2.4,a,1,0.9108,0.3099,0.2746,0.348,0.5321,0.1218,5.286,7
 18,96,Damsgaard,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.2,0.3,a,1,0.7727,0.1143,0.2996,0.2953,0.2968,0.2485,3.994,2.6
 18,97,Jensen,Brentford,MID,Coventry,False,2026-12-30 19:30:00+00:00,5.4,0.1,a,1,0.1381,0.03165,0.1105,0.05276,0.05048,0.03688,1.768,1.6
@@ -2056,7 +2056,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,331,Gudmundsson,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.5,0.2,a,1,0.7608,0.02322,0.0951,0.2869,0.2498,0.09831,3.214,4.4
 19,332,Justin,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.6,3.3,a,1,0.85,0.08517,0.158,0.3206,0.3734,0.4287,4.498,3.4
 19,333,Bornauw,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-19,334,Muharemović,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,5.4,13.1,a,1,1,0.08403,0.1579,0.3772,0.4077,1.201,5.822,4.6
+19,334,Muharemović,Leeds,DEF,Everton,True,2027-01-01 20:00:00+00:00,5.4,13.2,a,1,1,0.08403,0.1579,0.3772,0.4077,1.201,5.822,4.6
 19,335,Stach,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,5.9,1.3,a,1,0,0.0321,0.05096,0,0.0275,0,1.04,0.8
 19,336,Okafor,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,5.7,1.2,i,1,0.3822,0.09127,0.06607,0.1442,0.1371,0.01957,1.961,0
 19,337,Aaronson,Leeds,MID,Everton,True,2027-01-01 20:00:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
@@ -2296,7 +2296,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 19,90,Hickey,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.4,0,i,1,0.06307,0.009261,0.009966,0.02099,0.02397,0.01943,0.4038,0
 19,92,Ji-soo,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 19,93,Schuster,Brentford,DEF,Crystal Palace,True,2027-01-02 15:00:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-19,94,Schade,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.8,7.4,a,1,0.3773,0.2475,0.106,0.1256,0.3337,0.01502,3.106,2
+19,94,Schade,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.8,7.3,a,1,0.3773,0.2475,0.106,0.1256,0.3337,0.01502,3.106,2
 19,95,O.Dango,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,6.3,2.4,a,1,0.9108,0.3503,0.3104,0.3032,0.6002,0.1218,5.619,7
 19,96,Damsgaard,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.2,0.3,a,1,0.7727,0.1292,0.3387,0.2572,0.3348,0.2485,4.186,2.6
 19,97,Jensen,Brentford,MID,Crystal Palace,True,2027-01-02 15:00:00+00:00,5.4,0.1,a,1,0.1381,0.03578,0.1249,0.04596,0.06261,0.03688,1.837,1.6
@@ -2916,7 +2916,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,90,Hickey,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.4,0,i,1,0.06307,0.003896,0.004193,0.01139,0.008835,0.01943,0.2691,0
 20,92,Ji-soo,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.4,0,a,1,0,0,0,0,0,,,0
 20,93,Schuster,Brentford,DEF,Arsenal,False,2027-01-05 19:30:00+00:00,4.3,0.3,i,0,0,0,0,0,0,0,0,0
-20,94,Schade,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.8,7.4,a,1,0.3773,0.1041,0.04458,0.06811,0.1298,0.01502,1.943,2
+20,94,Schade,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.8,7.3,a,1,0.3773,0.1041,0.04458,0.06811,0.1298,0.01502,1.943,2
 20,95,O.Dango,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,6.3,2.4,a,1,0.9108,0.1474,0.1306,0.1644,0.2695,0.1218,3.595,7
 20,96,Damsgaard,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.2,0.3,a,1,0.7727,0.05435,0.1425,0.1395,0.1534,0.2485,2.924,2.6
 20,97,Jensen,Brentford,MID,Arsenal,False,2027-01-05 19:30:00+00:00,5.4,0.1,a,1,0.1381,0.01505,0.05255,0.02493,0.003465,0.03688,1.436,1.6
@@ -3288,7 +3288,7 @@ gw,element,web,club,pos,opp,home,kickoff,price,own,status,avail,p60,eg,ea,pcs,eb
 20,331,Gudmundsson,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.5,0.2,a,1,0.7608,0.02008,0.08227,0.1812,0.1748,0.09831,2.498,4.4
 20,332,Justin,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.6,3.3,a,1,0.85,0.07368,0.1367,0.2025,0.2767,0.4287,3.611,3.4
 20,333,Bornauw,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,4.5,0,u,0,0,0,0,0,0,0,0,0
-20,334,Muharemović,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,5.4,13.1,a,1,1,0.07269,0.1366,0.2382,0.2988,1.201,4.817,4.6
+20,334,Muharemović,Leeds,DEF,Manchester City,True,2027-01-06 20:15:00+00:00,5.4,13.2,a,1,1,0.07269,0.1366,0.2382,0.2988,1.201,4.817,4.6
 20,335,Stach,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,5.9,1.3,a,1,0,0.02777,0.04408,0,0.01891,0,0.9887,0.8
 20,336,Okafor,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,5.7,1.2,i,1,0.3822,0.07895,0.05715,0.09105,0.1194,0.01957,1.802,0
 20,337,Aaronson,Leeds,MID,Manchester City,True,2027-01-06 20:15:00+00:00,5.1,0.3,i,0,0,0,0,0,0,0,0,0
