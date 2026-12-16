@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:46:37",
+  "updated": "2026-12-16T04:11:40",
   "gameweek": 15,
   "matches_played": 150,
   "drift": 0.04,
@@ -60,7 +60,7 @@
       "team": "Aston Villa",
       "d_xPts": 4.68,
       "d_title": 0.21,
-      "d_releg": -2.43,
+      "d_releg": -2.42,
       "reason": "beat Coventry 6-0 away"
     },
     {
