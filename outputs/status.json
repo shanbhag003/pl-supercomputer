@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:31:23",
+  "updated": "2026-12-17T12:08:52",
   "gameweek": 15,
   "matches_played": 150,
   "drift": 0.04,
@@ -27,7 +27,7 @@
     "Bournemouth": -0.137,
     "Everton": -0.122,
     "Aston Villa": -0.122,
-    "Sunderland": -0.102,
+    "Sunderland": -0.104,
     "Brighton": -0.085,
     "Coventry": 0.0,
     "Hull": 0.0,
@@ -53,7 +53,7 @@
       "team": "Coventry",
       "d_xPts": -6.01,
       "d_title": 0.0,
-      "d_releg": 26.09,
+      "d_releg": 26.04,
       "reason": "lost 0-6 at home to Aston Villa"
     },
     {
@@ -65,22 +65,22 @@
     },
     {
       "team": "Hull",
-      "d_xPts": 3.27,
-      "d_title": 0.13,
-      "d_releg": -1.75,
+      "d_xPts": 3.26,
+      "d_title": 0.14,
+      "d_releg": -1.74,
       "reason": "beat Tottenham 2-0 at home"
     },
     {
       "team": "Ipswich",
-      "d_xPts": -2.92,
+      "d_xPts": -2.91,
       "d_title": 0.0,
-      "d_releg": 6.93,
+      "d_releg": 6.92,
       "reason": "lost 0-3 at home to Newcastle United"
     },
     {
       "team": "Brentford",
       "d_xPts": 2.84,
-      "d_title": 1.14,
+      "d_title": 1.12,
       "d_releg": -0.03,
       "reason": "beat Fulham 2-0 away"
     }
