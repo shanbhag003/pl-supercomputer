@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:13:58",
+  "updated": "2026-12-19T11:16:35",
   "gameweek": 15,
   "matches_played": 150,
   "drift": 0.04,
@@ -51,36 +51,36 @@
   "biggest_moves": [
     {
       "team": "Coventry",
-      "d_xPts": -6.0,
+      "d_xPts": -5.99,
       "d_title": 0.0,
-      "d_releg": 25.92,
+      "d_releg": 25.93,
       "reason": "lost 0-6 at home to Aston Villa"
     },
     {
       "team": "Aston Villa",
       "d_xPts": 4.68,
-      "d_title": 0.2,
+      "d_title": 0.21,
       "d_releg": -2.44,
       "reason": "beat Coventry 6-0 away"
     },
     {
       "team": "Hull",
-      "d_xPts": 3.26,
-      "d_title": 0.14,
+      "d_xPts": 3.25,
+      "d_title": 0.13,
       "d_releg": -1.75,
       "reason": "beat Tottenham 2-0 at home"
     },
     {
       "team": "Ipswich",
-      "d_xPts": -2.91,
+      "d_xPts": -2.9,
       "d_title": 0.0,
-      "d_releg": 6.89,
+      "d_releg": 6.92,
       "reason": "lost 0-3 at home to Newcastle United"
     },
     {
       "team": "Brentford",
-      "d_xPts": 2.85,
-      "d_title": 1.16,
+      "d_xPts": 2.84,
+      "d_title": 1.14,
       "d_releg": -0.03,
       "reason": "beat Fulham 2-0 away"
     }
