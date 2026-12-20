@@ -1,7 +1,7 @@
 PREMIER LEAGUE PREDICTIONS — AFTER GAMEWEEK 15  ·  TEAM NEWS UPDATE
 ==========================================================
 
-Arsenal are favourites for the title, with a 76.9% chance.
+Arsenal are favourites for the title, with a 76.8% chance.
 
 We simulated the rest of the season 20,000 times. These are the
 percentages of those runs in which each thing happened.
@@ -9,9 +9,9 @@ percentages of those runs in which each thing happened.
 TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
-1  Arsenal                   80    76.9%    98.5%
-2  Manchester City           69    10.3%    74.9%
-3  Brentford                 65     4.5%    53.8%
+1  Arsenal                   80    76.8%    98.5%
+2  Manchester City           69    10.4%    74.9%
+3  Brentford                 65     4.4%    53.6%
 4  Liverpool                 65     3.1%    48.2%
 5  Brighton                  64     3.3%    50.2%
 6  Bournemouth               59     0.5%    18.1%
@@ -28,7 +28,7 @@ WHAT CHANGED SINCE LAST GAMEWEEK
       lost 0-6 at home to Aston Villa
   Aston Villa: 4.7 expected points up, title chance +0.2 points, relegation risk -2.4 points
       beat Coventry 6-0 away
-  Hull: 3.2 expected points up, title chance +0.1 points, relegation risk -1.8 points
+  Hull: 3.2 expected points up, title chance +0.1 points, relegation risk -1.7 points
       beat Tottenham 2-0 at home
   Ipswich: 2.9 expected points down, relegation risk +6.9 points
       lost 0-3 at home to Newcastle United
