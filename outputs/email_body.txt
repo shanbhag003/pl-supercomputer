@@ -10,7 +10,7 @@ TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
 1  Arsenal                   80    76.8%    98.5%
-2  Manchester City           69    10.4%    74.9%
+2  Manchester City           69    10.4%    75.0%
 3  Brentford                 65     4.4%    53.6%
 4  Liverpool                 65     3.1%    48.2%
 5  Brighton                  64     3.3%    50.2%
@@ -19,7 +19,7 @@ TOP OF THE TABLE
 MOST LIKELY TO GO DOWN
 ----------------------------------------------------------
    Ipswich                 87.0%
-   Coventry                75.3%
+   Coventry                75.2%
    Crystal Palace          55.6%
 
 WHAT CHANGED SINCE LAST GAMEWEEK
@@ -30,7 +30,7 @@ WHAT CHANGED SINCE LAST GAMEWEEK
       beat Coventry 6-0 away
   Hull: 3.2 expected points up, title chance +0.1 points, relegation risk -1.7 points
       beat Tottenham 2-0 at home
-  Ipswich: 2.9 expected points down, relegation risk +6.9 points
+  Ipswich: 2.9 expected points down, relegation risk +7.0 points
       lost 0-3 at home to Newcastle United
   Brentford: 2.8 expected points up, title chance +1.1 points
       beat Fulham 2-0 away

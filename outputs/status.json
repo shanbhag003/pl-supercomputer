@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:26:21",
+  "updated": "2026-12-21T13:53:57",
   "gameweek": 15,
   "matches_played": 150,
   "drift": 0.04,
@@ -21,18 +21,18 @@
     "Manchester City": -0.229,
     "Leeds": -0.206,
     "Brentford": -0.202,
-    "Arsenal": -0.158,
-    "Crystal Palace": -0.156,
+    "Crystal Palace": -0.158,
+    "Arsenal": -0.157,
     "Liverpool": -0.148,
     "Bournemouth": -0.137,
+    "Everton": -0.137,
     "Aston Villa": -0.125,
-    "Everton": -0.122,
     "Sunderland": -0.102,
-    "Brighton": -0.086,
+    "Brighton": -0.085,
     "Coventry": 0.0,
     "Hull": 0.0,
     "Ipswich": 0.0,
-    "Nottingham Forest": 0.002,
+    "Nottingham Forest": 0.003,
     "Fulham": 0.039,
     "Tottenham": 0.132
   },
@@ -51,9 +51,9 @@
   "biggest_moves": [
     {
       "team": "Coventry",
-      "d_xPts": -5.99,
+      "d_xPts": -5.98,
       "d_title": 0.0,
-      "d_releg": 25.94,
+      "d_releg": 25.87,
       "reason": "lost 0-6 at home to Aston Villa"
     },
     {
@@ -66,15 +66,15 @@
     {
       "team": "Hull",
       "d_xPts": 3.24,
-      "d_title": 0.14,
-      "d_releg": -1.74,
+      "d_title": 0.13,
+      "d_releg": -1.73,
       "reason": "beat Tottenham 2-0 at home"
     },
     {
       "team": "Ipswich",
-      "d_xPts": -2.9,
+      "d_xPts": -2.89,
       "d_title": 0.0,
-      "d_releg": 6.91,
+      "d_releg": 6.96,
       "reason": "lost 0-3 at home to Newcastle United"
     },
     {
