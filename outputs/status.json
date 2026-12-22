@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T06:45:08",
+  "updated": "2026-12-22T13:15:24",
   "gameweek": 16,
   "matches_played": 160,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW16 settled at 2026-12-22 01:00 UTC, 5.7h ago",
+  "gate": "GW16 already published",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
