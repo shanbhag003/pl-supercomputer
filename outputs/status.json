@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:59:59",
+  "updated": "2026-12-25T12:53:17",
   "gameweek": 16,
   "matches_played": 160,
   "drift": 0.04,
@@ -59,7 +59,7 @@
     {
       "team": "Brentford",
       "d_xPts": -3.88,
-      "d_title": -3.35,
+      "d_title": -3.36,
       "d_releg": 0.01,
       "reason": "lost 1-4 at home to Newcastle United"
     },
@@ -74,7 +74,7 @@
       "team": "Chelsea",
       "d_xPts": -2.87,
       "d_title": -0.3,
-      "d_releg": 0.28,
+      "d_releg": 0.27,
       "reason": "lost 0-2 at home to Aston Villa"
     },
     {
