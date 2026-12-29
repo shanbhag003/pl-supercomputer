@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:59:59",
+  "updated": "2026-12-29T21:58:16",
   "gameweek": 17,
   "matches_played": 170,
   "drift": 0.04,
@@ -20,8 +20,8 @@
     "Manchester United": -0.256,
     "Manchester City": -0.229,
     "Brentford": -0.219,
-    "Leeds": -0.205,
-    "Crystal Palace": -0.171,
+    "Leeds": -0.204,
+    "Crystal Palace": -0.169,
     "Arsenal": -0.158,
     "Liverpool": -0.152,
     "Bournemouth": -0.142,
@@ -34,7 +34,7 @@
     "Ipswich": 0.0,
     "Nottingham Forest": 0.004,
     "Fulham": 0.039,
-    "Tottenham": 0.135
+    "Tottenham": 0.134
   },
   "validation": {
     "n": 170,
@@ -60,21 +60,21 @@
       "team": "Sunderland",
       "d_xPts": 2.99,
       "d_title": 0.0,
-      "d_releg": -13.1,
+      "d_releg": -13.09,
       "reason": "beat Everton 2-0 away"
     },
     {
       "team": "Everton",
       "d_xPts": -2.83,
       "d_title": 0.0,
-      "d_releg": 7.98,
+      "d_releg": 8.01,
       "reason": "lost 0-2 at home to Sunderland"
     },
     {
       "team": "Fulham",
       "d_xPts": -2.74,
       "d_title": 0.0,
-      "d_releg": 17.12,
+      "d_releg": 17.13,
       "reason": "lost 0-4 at home to Brighton"
     },
     {

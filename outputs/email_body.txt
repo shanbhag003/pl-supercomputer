@@ -11,16 +11,16 @@ TOP OF THE TABLE
    TEAM                  POINTS    TITLE    TOP 4
 1  Arsenal                   78    65.2%    98.3%
 2  Manchester City           72    17.9%    87.2%
-3  Brighton                  70    12.0%    79.0%
+3  Brighton                  70    11.9%    79.0%
 4  Liverpool                 65     2.9%    51.2%
-5  Aston Villa               60     0.8%    21.4%
+5  Aston Villa               60     0.8%    21.3%
 6  Brentford                 59     0.6%    19.8%
 
 MOST LIKELY TO GO DOWN
 ----------------------------------------------------------
    Ipswich                 89.8%
    Coventry                73.7%
-   Crystal Palace          44.7%
+   Crystal Palace          44.6%
 
 WHAT CHANGED SINCE LAST GAMEWEEK
 ----------------------------------------------------------
