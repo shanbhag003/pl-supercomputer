@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T02:58:45",
+  "updated": "2026-12-29T14:18:26",
   "gameweek": 17,
   "matches_played": 170,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW17 settled at 2026-12-28 00:00 UTC, 27.0h ago",
+  "gate": "GW17 already published",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
@@ -23,7 +23,7 @@
     "Brentford": -0.199,
     "Crystal Palace": -0.171,
     "Arsenal": -0.158,
-    "Liverpool": -0.154,
+    "Liverpool": -0.152,
     "Bournemouth": -0.142,
     "Aston Villa": -0.128,
     "Everton": -0.126,
@@ -52,7 +52,7 @@
     {
       "team": "Brighton",
       "d_xPts": 3.26,
-      "d_title": 7.41,
+      "d_title": 7.39,
       "d_releg": 0.0,
       "reason": "beat Fulham 4-0 away"
     },
@@ -60,14 +60,14 @@
       "team": "Sunderland",
       "d_xPts": 2.98,
       "d_title": 0.0,
-      "d_releg": -13.08,
+      "d_releg": -13.09,
       "reason": "beat Everton 2-0 away"
     },
     {
       "team": "Everton",
       "d_xPts": -2.83,
       "d_title": 0.0,
-      "d_releg": 7.92,
+      "d_releg": 7.93,
       "reason": "lost 0-2 at home to Sunderland"
     },
     {
