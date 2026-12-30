@@ -9,11 +9,11 @@ percentages of those runs in which each thing happened.
 TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
-1  Arsenal                   78    65.2%    98.3%
+1  Arsenal                   78    65.2%    98.2%
 2  Manchester City           72    17.9%    87.2%
-3  Brighton                  70    11.9%    79.0%
+3  Brighton                  70    12.0%    79.0%
 4  Liverpool                 65     2.9%    51.2%
-5  Aston Villa               60     0.8%    21.3%
+5  Aston Villa               60     0.8%    21.4%
 6  Brentford                 59     0.6%    19.8%
 
 MOST LIKELY TO GO DOWN
@@ -28,9 +28,9 @@ WHAT CHANGED SINCE LAST GAMEWEEK
       beat Fulham 4-0 away
   Sunderland: 3.0 expected points up, relegation risk -13.1 points
       beat Everton 2-0 away
-  Everton: 2.8 expected points down, relegation risk +8.0 points
+  Everton: 2.8 expected points down, relegation risk +7.9 points
       lost 0-2 at home to Sunderland
-  Fulham: 2.7 expected points down, relegation risk +17.1 points
+  Fulham: 2.7 expected points down, relegation risk +17.3 points
       lost 0-4 at home to Brighton
   Manchester United: 2.6 expected points up, relegation risk -12.8 points
       beat Nottingham Forest 2-0 at home

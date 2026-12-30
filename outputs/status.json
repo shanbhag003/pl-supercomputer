@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:58:16",
+  "updated": "2026-12-30T13:28:06",
   "gameweek": 17,
   "matches_played": 170,
   "drift": 0.04,
@@ -25,10 +25,10 @@
     "Arsenal": -0.158,
     "Liverpool": -0.152,
     "Bournemouth": -0.142,
-    "Everton": -0.126,
     "Aston Villa": -0.125,
+    "Everton": -0.123,
     "Sunderland": -0.111,
-    "Brighton": -0.087,
+    "Brighton": -0.088,
     "Coventry": 0.0,
     "Hull": 0.0,
     "Ipswich": 0.0,
@@ -52,7 +52,7 @@
     {
       "team": "Brighton",
       "d_xPts": 3.26,
-      "d_title": 7.41,
+      "d_title": 7.44,
       "d_releg": 0.0,
       "reason": "beat Fulham 4-0 away"
     },
@@ -60,21 +60,21 @@
       "team": "Sunderland",
       "d_xPts": 2.99,
       "d_title": 0.0,
-      "d_releg": -13.09,
+      "d_releg": -13.12,
       "reason": "beat Everton 2-0 away"
     },
     {
       "team": "Everton",
-      "d_xPts": -2.83,
+      "d_xPts": -2.81,
       "d_title": 0.0,
-      "d_releg": 8.01,
+      "d_releg": 7.93,
       "reason": "lost 0-2 at home to Sunderland"
     },
     {
       "team": "Fulham",
-      "d_xPts": -2.74,
+      "d_xPts": -2.73,
       "d_title": 0.0,
-      "d_releg": 17.13,
+      "d_releg": 17.29,
       "reason": "lost 0-4 at home to Brighton"
     },
     {
