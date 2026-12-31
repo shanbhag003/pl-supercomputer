@@ -1,7 +1,7 @@
 PREMIER LEAGUE PREDICTIONS — AFTER GAMEWEEK 17  ·  TEAM NEWS UPDATE
 ==========================================================
 
-Arsenal are favourites for the title, with a 65.2% chance.
+Arsenal are favourites for the title, with a 72.1% chance.
 
 We simulated the rest of the season 20,000 times. These are the
 percentages of those runs in which each thing happened.
@@ -9,31 +9,31 @@ percentages of those runs in which each thing happened.
 TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
-1  Arsenal                   78    65.2%    98.2%
-2  Manchester City           72    17.9%    87.2%
-3  Brighton                  70    12.0%    79.0%
-4  Liverpool                 65     2.9%    51.2%
-5  Aston Villa               60     0.8%    21.4%
-6  Brentford                 59     0.6%    19.8%
+1  Arsenal                   80    72.1%    98.6%
+2  Manchester City           71    11.3%    79.7%
+3  Brighton                  69     8.0%    71.3%
+4  Liverpool                 68     5.9%    66.2%
+5  Leeds                     63     1.4%    32.1%
+6  Brentford                 61     0.7%    20.7%
 
 MOST LIKELY TO GO DOWN
 ----------------------------------------------------------
-   Ipswich                 89.8%
-   Coventry                73.7%
-   Crystal Palace          44.6%
+   Ipswich                 94.5%
+   Coventry                78.4%
+   Crystal Palace          52.0%
 
 WHAT CHANGED SINCE LAST GAMEWEEK
 ----------------------------------------------------------
-  Brighton: 3.3 expected points up, title chance +7.4 points
-      beat Fulham 4-0 away
-  Sunderland: 3.0 expected points up, relegation risk -13.1 points
-      beat Everton 2-0 away
-  Everton: 2.8 expected points down, relegation risk +7.9 points
-      lost 0-2 at home to Sunderland
-  Fulham: 2.7 expected points down, relegation risk +17.3 points
-      lost 0-4 at home to Brighton
-  Manchester United: 2.6 expected points up, relegation risk -12.8 points
-      beat Nottingham Forest 2-0 at home
+  Hull: 4.7 expected points down, title chance -0.1 points, relegation risk +1.5 points
+      lost 0-5 at home to Leeds
+  Manchester United: 4.6 expected points up, relegation risk -23.1 points
+      beat Sunderland 2-0 at home
+  Chelsea: 4.0 expected points up, title chance +0.2 points, relegation risk -0.4 points
+      beat Ipswich 4-0 away
+  Fulham: 3.5 expected points down, relegation risk +15.9 points
+      lost 1-2 at home to Arsenal
+  Coventry: 2.9 expected points down, relegation risk +13.8 points
+      lost 1-3 at home to Brentford
 
   Numbers move for three reasons: results, how well teams
   actually played underneath those results, and any change
@@ -41,11 +41,11 @@ WHAT CHANGED SINCE LAST GAMEWEEK
 
 HOW ACCURATE HAS THIS BEEN?
 ----------------------------------------------------------
-  Matches predicted so far: 170
+  Matches predicted so far: 180
   Results called correctly: 48%
-  Sharpness score: 0.204 (lower is better)
-  Bookmakers on the same matches: 0.207
-  So we are 1.0% ahead of the betting market.
+  Sharpness score: 0.202 (lower is better)
+  Bookmakers on the same matches: 0.203
+  So we are 0.3% ahead of the betting market.
 
   Nothing here is graded with hindsight.
 
