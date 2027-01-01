@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T17:55:13",
+  "updated": "2027-01-01T14:15:34",
   "gameweek": 18,
   "matches_played": 180,
   "drift": 0.04,
   "n_sims": 20000,
-  "gate": "GW18 settled at 2026-12-31 01:15 UTC, 16.7h ago",
+  "gate": "GW18 already published",
   "xg_source": "understat",
   "squad_layer": "on (weight 0.25, 20 clubs, 0 unmatched with PL minutes, 4317 players valued from European leagues)",
   "manager_layer": "on (weight 0.25, spells cached, 4 scored)",
@@ -22,13 +22,13 @@
     "Brentford": -0.221,
     "Leeds": -0.204,
     "Arsenal": -0.159,
-    "Liverpool": -0.157,
     "Crystal Palace": -0.156,
+    "Liverpool": -0.14,
     "Bournemouth": -0.14,
     "Aston Villa": -0.127,
     "Everton": -0.123,
     "Brighton": -0.089,
-    "Sunderland": -0.066,
+    "Sunderland": -0.067,
     "Coventry": 0.0,
     "Hull": 0.0,
     "Ipswich": 0.0,
@@ -51,7 +51,7 @@
   "biggest_moves": [
     {
       "team": "Hull",
-      "d_xPts": -4.38,
+      "d_xPts": -4.39,
       "d_title": -0.11,
       "d_releg": 1.56,
       "reason": "lost 0-5 at home to Leeds"
@@ -59,20 +59,20 @@
     {
       "team": "Leeds",
       "d_xPts": 4.06,
-      "d_title": 1.05,
+      "d_title": 1.03,
       "d_releg": -0.01,
       "reason": "beat Hull 5-0 away"
     },
     {
       "team": "Liverpool",
-      "d_xPts": 3.17,
-      "d_title": 3.02,
+      "d_xPts": 3.24,
+      "d_title": 3.14,
       "d_releg": 0.0,
       "reason": "beat Aston Villa 5-2 away"
     },
     {
       "team": "Aston Villa",
-      "d_xPts": -2.56,
+      "d_xPts": -2.57,
       "d_title": -0.57,
       "d_releg": 0.0,
       "reason": "lost 2-5 at home to Liverpool"

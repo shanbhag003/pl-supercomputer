@@ -1,7 +1,7 @@
-PREMIER LEAGUE PREDICTIONS — AFTER GAMEWEEK 18
+PREMIER LEAGUE PREDICTIONS — AFTER GAMEWEEK 18  ·  TEAM NEWS UPDATE
 ==========================================================
 
-Arsenal are favourites for the title, with a 72.1% chance.
+Arsenal are favourites for the title, with a 72.0% chance.
 
 We simulated the rest of the season 20,000 times. These are the
 percentages of those runs in which each thing happened.
@@ -9,26 +9,26 @@ percentages of those runs in which each thing happened.
 TOP OF THE TABLE
 ----------------------------------------------------------
    TEAM                  POINTS    TITLE    TOP 4
-1  Arsenal                   80    72.1%    98.6%
-2  Manchester City           71    11.3%    79.7%
-3  Brighton                  69     8.0%    71.3%
-4  Liverpool                 68     5.9%    66.2%
-5  Leeds                     63     1.4%    32.1%
+1  Arsenal                   80    72.0%    98.6%
+2  Manchester City           71    11.2%    79.7%
+3  Brighton                  69     8.0%    71.2%
+4  Liverpool                 68     6.0%    66.6%
+5  Leeds                     63     1.4%    32.0%
 6  Brentford                 61     0.7%    20.7%
 
 MOST LIKELY TO GO DOWN
 ----------------------------------------------------------
    Ipswich                 94.6%
    Coventry                78.5%
-   Crystal Palace          51.7%
+   Crystal Palace          51.6%
 
 WHAT CHANGED SINCE LAST GAMEWEEK
 ----------------------------------------------------------
   Hull: 4.4 expected points down, title chance -0.1 points, relegation risk +1.6 points
       lost 0-5 at home to Leeds
-  Leeds: 4.1 expected points up, title chance +1.1 points
+  Leeds: 4.1 expected points up, title chance +1.0 points
       beat Hull 5-0 away
-  Liverpool: 3.2 expected points up, title chance +3.0 points
+  Liverpool: 3.2 expected points up, title chance +3.1 points
       beat Aston Villa 5-2 away
   Aston Villa: 2.6 expected points down, title chance -0.6 points
       lost 2-5 at home to Liverpool
