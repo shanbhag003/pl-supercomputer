@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:59:03",
+  "updated": "2027-01-01T21:53:47",
   "gameweek": 18,
   "matches_played": 180,
   "drift": 0.04,
@@ -26,7 +26,7 @@
     "Liverpool": -0.14,
     "Bournemouth": -0.14,
     "Aston Villa": -0.127,
-    "Everton": -0.123,
+    "Everton": -0.125,
     "Brighton": -0.089,
     "Sunderland": -0.067,
     "Coventry": 0.0,
@@ -66,14 +66,14 @@
     {
       "team": "Liverpool",
       "d_xPts": 3.24,
-      "d_title": 3.14,
+      "d_title": 3.15,
       "d_releg": 0.0,
       "reason": "beat Aston Villa 5-2 away"
     },
     {
       "team": "Aston Villa",
       "d_xPts": -2.57,
-      "d_title": -0.57,
+      "d_title": -0.56,
       "d_releg": 0.0,
       "reason": "lost 2-5 at home to Liverpool"
     },
@@ -81,7 +81,7 @@
       "team": "Ipswich",
       "d_xPts": -2.39,
       "d_title": 0.0,
-      "d_releg": 4.8,
+      "d_releg": 4.79,
       "reason": "lost 0-4 at home to Chelsea"
     }
   ],
