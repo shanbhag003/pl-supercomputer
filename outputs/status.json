@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:53:47",
+  "updated": "2027-01-02T12:51:32",
   "gameweek": 18,
   "matches_played": 180,
   "drift": 0.04,
@@ -21,14 +21,14 @@
     "Manchester City": -0.229,
     "Brentford": -0.221,
     "Leeds": -0.204,
-    "Arsenal": -0.159,
     "Crystal Palace": -0.156,
+    "Arsenal": -0.15,
     "Liverpool": -0.14,
     "Bournemouth": -0.14,
     "Aston Villa": -0.127,
     "Everton": -0.125,
     "Brighton": -0.089,
-    "Sunderland": -0.067,
+    "Sunderland": -0.068,
     "Coventry": 0.0,
     "Hull": 0.0,
     "Ipswich": 0.0,
@@ -51,37 +51,37 @@
   "biggest_moves": [
     {
       "team": "Hull",
-      "d_xPts": -4.39,
+      "d_xPts": -4.4,
       "d_title": -0.11,
-      "d_releg": 1.56,
+      "d_releg": 1.55,
       "reason": "lost 0-5 at home to Leeds"
     },
     {
       "team": "Leeds",
       "d_xPts": 4.06,
-      "d_title": 1.03,
+      "d_title": 1.02,
       "d_releg": -0.01,
       "reason": "beat Hull 5-0 away"
     },
     {
       "team": "Liverpool",
       "d_xPts": 3.24,
-      "d_title": 3.15,
+      "d_title": 3.13,
       "d_releg": 0.0,
       "reason": "beat Aston Villa 5-2 away"
     },
     {
       "team": "Aston Villa",
       "d_xPts": -2.57,
-      "d_title": -0.56,
+      "d_title": -0.57,
       "d_releg": 0.0,
       "reason": "lost 2-5 at home to Liverpool"
     },
     {
       "team": "Ipswich",
-      "d_xPts": -2.39,
+      "d_xPts": -2.38,
       "d_title": 0.0,
-      "d_releg": 4.79,
+      "d_releg": 4.8,
       "reason": "lost 0-4 at home to Chelsea"
     }
   ],
